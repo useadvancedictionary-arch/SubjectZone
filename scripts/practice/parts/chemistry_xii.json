@@ -1,0 +1,174 @@
+{
+  "subjectId": "chemistry_xii",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "Lithium and magnesium resemble each other in many properties even though they belong to different groups. This diagonal relationship is mainly the result of their similar:",
+      "options": [
+        "number of occupied electron shells",
+        "charge-to-radius ratio",
+        "first ionization energies",
+        "number of valence electrons"
+      ],
+      "correctAnswer": "(b) charge-to-radius ratio",
+      "answer": "Li (Group IA, Period 2) and Mg (Group IIA, Period 3) are diagonal neighbours; the higher nuclear charge of Mg is largely offset by its larger size, so the two ions have a similar charge-to-radius ratio and therefore similar polarising power, oxide behaviour and thermal stability of their carbonates.",
+      "explanation": "Tests the cause of the diagonal relationship rather than its examples; a common mistake is to assume diagonal neighbours must have the same number of valence electrons."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "For Group IA the following data are given: atomic radii Li 152 pm, Na 186 pm, K 227 pm, Rb 248 pm, Cs 265 pm; first ionization energies Li 520, Na 496, K 419, Rb 403, Cs 376 kJ/mol. (i) Calculate the percentage increase in atomic radius from Li to Cs. (ii) Calculate the percentage decrease in first ionization energy from Li to Cs. (iii) Account for both changes in terms of shielding.",
+      "answer": "(i) Radius increase = (265 − 152)/152 × 100 = 113/152 × 100 = 74.3%. (ii) Ionization-energy decrease = (520 − 376)/520 × 100 = 144/520 × 100 = 27.7%. (iii) Each step down the group adds a new electron shell, so the valence electron lies farther from the nucleus, while the inner shells shield it more effectively and the effective nuclear charge it feels is reduced. The same increasing size and shielding make the outer electron easier to remove, so the ionization energy falls as the radius grows.",
+      "explanation": "Applies the group trend quantitatively; the common error is to divide by the final value or to quote the change without linking it to added shells and shielding."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "Fe³⁺ is a 3d⁵ ion and Cr³⁺ is a 3d³ ion. Using μ = sqrt(n(n + 2)) BM, calculate the magnetic moment of each ion and decide which one is more paramagnetic.",
+      "answer": "For Fe³⁺, n = 5 unpaired 3d electrons, so μ = sqrt(5 × 7) = sqrt(35) = 5.92 BM. For Cr³⁺, n = 3 unpaired 3d electrons, so μ = sqrt(3 × 5) = sqrt(15) = 3.87 BM. Fe³⁺ therefore has the larger magnetic moment and is the more paramagnetic ion, because paramagnetism increases with the number of unpaired electrons.",
+      "explanation": "Tests the spin-only formula and the link between unpaired electrons and paramagnetism; a common slip is to use n instead of sqrt(n(n + 2)) or to pair the d electrons."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "In acidified solution permanganate oxidises oxalic acid: 2KMnO4 + 3H2SO4 + 5H2C2O4 → K2SO4 + 2MnSO4 + 10CO2 + 8H2O. Calculate the volume of 0.100 mol/dm³ KMnO4 solution needed to oxidise completely 25.0 cm³ of 0.200 mol/dm³ oxalic acid.",
+      "answer": "Amount of oxalic acid = 0.200 × 25.0/1000 = 5.00 × 10^-3 mol. The equation shows that 2 mol KMnO4 react with 5 mol H2C2O4, so amount of KMnO4 = (2/5) × 5.00 × 10^-3 = 2.00 × 10^-3 mol. Volume = amount/concentration = 2.00 × 10^-3/0.100 = 0.0200 dm³ = 20.0 cm³. Hence 20.0 cm³ of 0.100 mol/dm³ KMnO4 is required.",
+      "explanation": "Tests use of the 2:5 stoichiometric ratio taken from the balanced equation; the usual mistake is to assume a 1:1 reaction and obtain 50.0 cm³."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "Benzene reacts with bromine only in the presence of a Lewis acid catalyst and gives bromobenzene, not a dibromide. The best explanation is that:",
+      "options": [
+        "the π electrons of benzene are too firmly held to react at all",
+        "addition would destroy the delocalised π system and lose the resonance stabilisation of the ring",
+        "benzene contains only single bonds between its carbon atoms",
+        "the C–Br bond formed by addition would be too weak to survive"
+      ],
+      "correctAnswer": "(b) addition would destroy the delocalised π system and lose the resonance stabilisation of the ring",
+      "answer": "In benzene the six p electrons are delocalised over the ring, which gives a resonance energy of about 152 kJ/mol; an addition would turn two sp² carbons into sp³ and break that delocalisation. Electrophilic substitution is preferred because aromaticity is restored when H⁺ is lost from the intermediate.",
+      "explanation": "Probes why aromatic hydrocarbons substitute rather than add; a common misconception is that benzene has three isolated double bonds that should add readily."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "In the free-radical chlorination of methane, which step is a propagation step?",
+      "options": [
+        "Cl2 → 2Cl• under ultraviolet light",
+        "CH4 + Cl• → CH3• + HCl",
+        "CH3• + Cl• → CH3Cl",
+        "CH3• + CH3• → C2H6"
+      ],
+      "correctAnswer": "(b) CH4 + Cl• → CH3• + HCl",
+      "answer": "This step consumes one radical and produces another (CH3•), so the chain continues; the CH3• then reacts with Cl2 in the second propagation step to give CH3Cl and a new Cl•. Option (a) is initiation, while options (c) and (d) combine radicals and are termination steps.",
+      "explanation": "Distinguishes chain-propagating steps from initiation and termination; students often label any product-forming step as propagation."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "Which combination of substrate, nucleophile and solvent favours an SN1 reaction?",
+      "options": [
+        "Primary alkyl halide, strong nucleophile, polar aprotic solvent",
+        "Tertiary alkyl halide, weak nucleophile, polar protic solvent",
+        "Methyl halide, strong nucleophile, polar aprotic solvent",
+        "Primary alkyl halide, strong base, high temperature"
+      ],
+      "correctAnswer": "(b) Tertiary alkyl halide, weak nucleophile, polar protic solvent",
+      "answer": "SN1 is unimolecular: the slow step is ionisation of the substrate to a carbocation, so a 3° halide is favoured because it gives the most stable carbocation. A polar protic solvent stabilises the carbocation and the leaving group, and a weak nucleophile is sufficient because the nucleophile does not appear in the rate law.",
+      "explanation": "Contrasts the SN1 and SN2 requirements; a common error is to think a strong nucleophile always speeds up substitution, which is true only for SN2."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "A Grignard reagent must be prepared in dry ether because water destroys it. When CH3MgBr is shaken with water, the organic product is:",
+      "options": [
+        "Methanol",
+        "Methane",
+        "Ethane",
+        "Methyl bromide"
+      ],
+      "correctAnswer": "(b) Methane",
+      "answer": "The alkyl group of a Grignard reagent is carbanion-like (CH3⁻), so it behaves as a base and takes H⁺ from water: CH3MgBr + H2O → CH4 + Mg(OH)Br. Methanol would require oxidation of the methyl group, ethane would require coupling of two methyl groups, and methyl bromide would require a bromine source.",
+      "explanation": "Tests the acid-base reaction that destroys Grignard reagents; the common mistake is to expect an alcohol from a reaction described as hydrolysis."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "Three unknown alcohols are shaken separately with Lucas reagent at room temperature. Which result identifies the tertiary alcohol?",
+      "options": [
+        "No cloudiness even after heating",
+        "Cloudiness appearing only after about five minutes",
+        "Immediate cloudiness",
+        "Steady evolution of hydrogen gas"
+      ],
+      "correctAnswer": "(c) Immediate cloudiness",
+      "answer": "Lucas reagent (anhydrous ZnCl2 in concentrated HCl) converts the alcohol into an alkyl chloride, and turbidity appears when the chloride separates. The 3° alcohol forms the most stable carbocation, so it clouds at once; a 2° alcohol clouds in about five minutes, while a 1° alcohol shows no cloudiness at room temperature.",
+      "explanation": "Tests interpretation of the Lucas test rather than its composition; a common error is to expect the primary alcohol to react fastest."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "Phenol dissolves in aqueous sodium hydroxide to give sodium phenoxide, but ethanol does not react with sodium hydroxide. Explain this difference in terms of the two conjugate bases.",
+      "answer": "Phenol is a much stronger acid (pKa about 10) than ethanol (pKa about 16–18) because its conjugate base, the phenoxide ion, is stabilised by resonance: the negative charge is delocalised into the aromatic ring. The ethoxide ion has no such delocalisation, so its negative charge remains on a single oxygen and ethanol is too weak an acid to be deprotonated by OH⁻. Hence C6H5OH + NaOH → C6H5ONa + H2O occurs, whereas C2H5OH + NaOH gives no reaction. Both compounds still react with sodium metal, releasing hydrogen, so reaction with sodium does not distinguish them.",
+      "explanation": "Links acid strength to conjugate-base stability; students often say phenol is acidic because of the ring without explaining the resonance stabilisation of phenoxide."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "Which compound gives a silver mirror with Tollen's reagent but no brick-red precipitate with Fehling's solution?",
+      "options": [
+        "Methanal",
+        "Ethanal",
+        "Benzaldehyde",
+        "Propanone"
+      ],
+      "correctAnswer": "(c) Benzaldehyde",
+      "answer": "Tollen's reagent oxidises aldehydes, including aromatic ones, so benzaldehyde gives the silver mirror. Fehling's solution oxidises aliphatic aldehydes only, so benzaldehyde gives no brick-red Cu2O precipitate, whereas methanal and ethanal give both tests and propanone gives neither.",
+      "explanation": "Tests the one difference between Tollen's and Fehling's tests; a common mistake is to assume every aldehyde responds to both reagents."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "Both the Clemmensen and the Wolff–Kishner reductions convert a carbonyl group into a CH2 group. Compare the two methods by giving the reagents and the acidic or basic conditions used, and write the product obtained from propanone in each case.",
+      "answer": "Clemmensen reduction uses zinc amalgam with concentrated hydrochloric acid, that is, acidic conditions: CH3COCH3 + 4[H] → CH3CH2CH3 + H2O. Wolff–Kishner reduction uses hydrazine with potassium hydroxide, that is, basic conditions, and also converts propanone into propane. Both methods therefore replace C=O by CH2, but the choice between them depends on whether the rest of the molecule can tolerate acid or base.",
+      "explanation": "Tests the contrast between two reductions that give the same product; students often mix up the reagent pairs or the medium in which each is used."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "sq",
+      "question": "Ethanoic acid reacts with SOCl2, with NH3 on heating, and with ethanol in the presence of concentrated H2SO4. In each reaction the same group is lost from the –COOH unit. Identify that group and name the three products formed.",
+      "answer": "In each case the hydroxyl (–OH) group of the carboxyl unit is replaced, while the C=O group stays intact. With SOCl2 the –OH is replaced by –Cl, giving ethanoyl chloride (acetyl chloride) together with SO2 and HCl. With NH3 the ammonium salt first formed loses water on heating to give ethanamide (acetamide), and with ethanol the –OH is replaced by –OC2H5 to give ethyl ethanoate (ethyl acetate). These compounds, together with the anhydride, are the carboxylic acid derivatives.",
+      "explanation": "Tests the common pattern behind acyl chloride, amide and ester formation; a frequent error is to say that the whole carboxyl group or its hydrogen is replaced."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "sq",
+      "question": "Ethanoic acid (Mr = 60) reacts with ethanol in the presence of concentrated sulphuric acid: CH3COOH + C2H5OH → CH3COOC2H5 + H2O. When 30.0 g of ethanoic acid is heated with excess ethanol, 35.2 g of ethyl ethanoate (Mr = 88) is obtained. Calculate the theoretical mass of the ester and the percentage yield.",
+      "answer": "Amount of ethanoic acid = 30.0/60 = 0.500 mol. The equation shows a 1:1 mole ratio, so the theoretical amount of ethyl ethanoate is also 0.500 mol, with mass = 0.500 × 88 = 44.0 g. Percentage yield = (35.2/44.0) × 100 = 80.0%. Thus four-fifths of the acid was converted into ester.",
+      "explanation": "Tests mole-mass conversion together with the yield formula; the common error is to divide the actual mass by the mass of acid rather than by the theoretical mass of ester."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "mcq",
+      "question": "The mass spectrum of ethanol shows a molecular ion peak at m/z = 46 and a fragment peak at m/z = 31. The fragment at m/z = 31 is formed by loss of:",
+      "options": [
+        "a methyl group, CH3 (15)",
+        "a hydroxyl group, OH (17)",
+        "a water molecule, H2O (18)",
+        "an ethyl group, C2H5 (29)"
+      ],
+      "correctAnswer": "(a) a methyl group, CH3 (15)",
+      "answer": "The molecular ion has m/z 46, so a fragment at 31 corresponds to a loss of 46 − 31 = 15 mass units, which is CH3. The ion that remains at m/z 31 is CH2OH+, matching the fragmentation of ethanol.",
+      "explanation": "Tests reading a fragmentation pattern by mass difference; a common error is to match m/z 31 to the group that is lost rather than to the ion that remains."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "sq",
+      "question": "The fingerprint region of an IR spectrum is quoted as 1500–500 cm⁻¹. (i) Convert both limits into wavelengths in μm. (ii) A carbonyl stretching band appears at 1720 cm⁻¹; calculate its wavelength in μm and state whether it falls in the functional-group region or the fingerprint region.",
+      "answer": "Wavenumber is the reciprocal of wavelength, so λ = 1/wavenumber. (i) 1500 cm⁻¹ gives λ = 1/1500 cm = 6.67 × 10^-4 cm = 6.67 μm, and 500 cm⁻¹ gives λ = 1/500 cm = 2.00 × 10^-3 cm = 20.0 μm. (ii) 1720 cm⁻¹ gives λ = 1/1720 cm = 5.81 × 10^-4 cm = 5.81 μm. Because 1720 cm⁻¹ lies above 1500 cm⁻¹, the band belongs to the functional-group region (4000–1500 cm⁻¹), not the fingerprint region.",
+      "explanation": "Tests the reciprocal relation between wavenumber and wavelength and the conversion 1 cm = 10^4 μm; the common error is to multiply by the wavenumber or to place 1720 cm⁻¹ in the fingerprint region."
+    }
+  ]
+}

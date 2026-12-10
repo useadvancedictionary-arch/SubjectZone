@@ -18,10 +18,8 @@
   <!-- PWA Manifest -->
   <link rel="manifest" href="/manifest.json" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Self-hosted fonts (no third-party requests) -->
+  <link rel="stylesheet" href="/src/css/fonts.css" />
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="/src/css/style.css" />
@@ -63,7 +61,11 @@
 
     <!-- Voice Actions & Audio Controls -->
     <div class="header-actions">
-      <button class="header-icon-btn" id="btnVoiceSearch" title="Voice Search & Commands (Speak 'Unit 2', 'Next', 'Show answers', etc.)">
+      <button class="header-icon-btn" id="btnOpenInfo" title="Help, About & Legal (F1)" aria-label="Help, About and Legal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+      </button>
+
+      <button class="header-icon-btn" id="btnVoiceSearch" title="Voice search & commands — try 'Class IX', 'Chemistry', 'Unit 4' or 'Next'">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
       </button>
 
@@ -99,6 +101,8 @@
       </div>
     </aside>
 
+    <div class="sidebar-scrim" id="sidebarScrim" aria-hidden="true"></div>
+
     <!-- Main Solutions Panel: Exercises, Questions & Verified Solutions -->
     <aside class="solutions-drawer" id="solutionsDrawer">
       <div class="solutions-header">
@@ -110,6 +114,10 @@
         </div>
 
         <div class="solutions-controls">
+          <button class="solutions-font-btn" id="btnOpenFontSettings" title="Reading & Font Settings" aria-label="Reading and font settings">
+            <span class="aa-icon" aria-hidden="true">Aa</span>
+          </button>
+
           <button class="master-toggle-btn" id="btnMasterToggleAnswers" title="Show or hide all answers in this unit">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
             <span>Show All Answers</span>
@@ -208,6 +216,112 @@
             SubjectZone automatically selects the most natural English voice installed on your device (Windows, Android, iOS, or macOS).
           </p>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reading & Font Settings Modal -->
+  <div class="modal-backdrop" id="fontModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="fontModalTitle" aria-hidden="true">
+    <div class="modal-card font-settings-card">
+      <div class="modal-header">
+        <div class="modal-title" id="fontModalTitle">Reading &amp; Font Settings</div>
+        <button class="modal-close-btn" id="btnCloseFontModal" type="button" aria-label="Close font settings">&times;</button>
+      </div>
+      <div class="modal-body font-settings-body">
+
+        <div class="font-preview" id="fontPreview">
+          <div class="font-preview-label">Live preview</div>
+          <div class="font-preview-question">Q1 &middot; Explain the difference between aerobic and anaerobic respiration.</div>
+          <div class="font-preview-answer">Aerobic respiration uses oxygen and releases more energy, while anaerobic respiration happens without oxygen and produces less energy along with lactic acid in muscles.</div>
+        </div>
+
+        <div class="font-control-group">
+          <div class="font-control-label">
+            <span>Typeface</span>
+            <span class="font-control-value" id="fontFamilyValue">Default</span>
+          </div>
+          <div class="segmented five-up" role="group" aria-label="Typeface">
+            <button type="button" class="seg-btn active" data-family="body" aria-pressed="true">Default</button>
+            <button type="button" class="seg-btn" data-family="display" aria-pressed="false">Outfit</button>
+            <button type="button" class="seg-btn" data-family="serif" aria-pressed="false">Serif</button>
+            <button type="button" class="seg-btn" data-family="mono" aria-pressed="false">Mono</button>
+            <button type="button" class="seg-btn" data-family="system" aria-pressed="false">System</button>
+          </div>
+        </div>
+
+        <div class="font-control-group">
+          <div class="font-control-label">
+            <span>Text size</span>
+            <span class="font-control-value" id="fontSizeValue">100%</span>
+          </div>
+          <div class="font-size-row">
+            <button type="button" class="font-step-btn" id="btnFontSmaller" aria-label="Decrease text size">A&minus;</button>
+            <input type="range" id="fontSizeRange" min="85" max="160" step="5" value="100" aria-label="Text size percentage" />
+            <button type="button" class="font-step-btn" id="btnFontLarger" aria-label="Increase text size">A+</button>
+          </div>
+        </div>
+
+        <div class="font-control-group">
+          <div class="font-control-label"><span>Weight</span></div>
+          <div class="segmented" role="group" aria-label="Font weight">
+            <button type="button" class="seg-btn active" data-weight="default" aria-pressed="true">Default</button>
+            <button type="button" class="seg-btn" data-weight="400" aria-pressed="false">Regular</button>
+            <button type="button" class="seg-btn" data-weight="500" aria-pressed="false">Medium</button>
+            <button type="button" class="seg-btn" data-weight="600" aria-pressed="false">Semibold</button>
+            <button type="button" class="seg-btn" data-weight="700" aria-pressed="false">Bold</button>
+          </div>
+        </div>
+
+        <div class="font-control-group">
+          <div class="font-control-label"><span>Style &amp; spacing</span></div>
+          <div class="font-style-row">
+            <button type="button" class="font-toggle-btn" id="btnFontItalic" aria-pressed="false"><em>Italic</em></button>
+            <div class="segmented" role="group" aria-label="Line spacing">
+              <button type="button" class="seg-btn" data-line="1.4" aria-pressed="false">Compact</button>
+              <button type="button" class="seg-btn active" data-line="1.55" aria-pressed="true">Normal</button>
+              <button type="button" class="seg-btn" data-line="1.8" aria-pressed="false">Relaxed</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="font-control-group">
+          <div class="font-control-label"><span>Text colour</span></div>
+          <div class="font-color-row">
+            <button type="button" class="color-swatch active" data-color="default" aria-pressed="true" aria-label="Default colour" style="--swatch:#e2e8f0;"></button>
+            <button type="button" class="color-swatch" data-color="#ffffff" aria-pressed="false" aria-label="White" style="--swatch:#ffffff;"></button>
+            <button type="button" class="color-swatch" data-color="#cbd5e1" aria-pressed="false" aria-label="Mist grey" style="--swatch:#cbd5e1;"></button>
+            <button type="button" class="color-swatch" data-color="#f5e6c8" aria-pressed="false" aria-label="Sepia" style="--swatch:#f5e6c8;"></button>
+            <label class="font-color-custom" title="Pick a custom colour">
+              <span>Custom</span>
+              <input type="color" id="fontColorInput" value="#e2e8f0" aria-label="Custom text colour" />
+            </label>
+          </div>
+        </div>
+
+        <div class="font-settings-footer">
+          <span class="font-saved-note">Saved on this device only</span>
+          <button type="button" class="font-reset-btn" id="btnResetFontSettings">Reset to defaults</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Help, About & Legal Overlay -->
+  <div class="info-overlay" id="infoOverlay" role="dialog" aria-modal="true" aria-labelledby="infoTopbarTitle" aria-hidden="true">
+    <header class="info-topbar">
+      <button class="info-back-btn" id="btnCloseInfo" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span>Back to library</span>
+      </button>
+      <div class="info-topbar-title" id="infoTopbarTitle">Help &amp; About</div>
+      <div class="info-topbar-meta">v1.0.0</div>
+    </header>
+
+    <div class="info-layout">
+      <nav class="info-nav" id="infoNav" aria-label="Help and legal sections"></nav>
+      <div class="info-scroll" id="infoScroll">
+        <article class="info-article" id="infoArticle"></article>
       </div>
     </div>
   </div>

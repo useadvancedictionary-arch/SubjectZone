@@ -1,0 +1,960 @@
+{
+ "subjectId": "sindhi_x",
+ "grade": "class_x",
+ "subject": "Asan Sindhi",
+ "dataFile": "/data/class_x_sindhi.json",
+ "totalChapters": 26,
+ "totalQuestionsSolved": 104,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "حجۃ الوداع و ارو خطبو",
+   "totalQuestions": 7,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 4
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "Word Meanings / Fill Blanks (د)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "ڇاپي سگسرن صلي الله عليه وآله وسلم آخر حج ڪهڙي ڪئي؟",
+     "answer": "ڇاپي سگسرن صلي الله عليه وآله وسلم آخر حج حجۃ الوداع ڪئي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"نرين هيهان لاتاڻ\" - لفظ \"لاتاڻ\" جو مطلب بيان ڪريو.",
+     "answer": "لاتاڻ جو مطلب آهي وسارڻ يا ڇڏي ڏيڻ."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "درندي - پٽانهن - رندمان - لجن - پچاڙي - پچاڙي: هنن لفظن جا هم معنيٰ لفظ لکو.",
+     "answer": "درندي = وحشي، پٽانهن = ميداني، رندمان = خوش، لجن = شرمندا، پچاڙي = پکي."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "D",
+     "question": "آقاي - جمعي - انتها - مارح - پچاڙي: هنن لفظن جا متضاد لفظ لکو.",
+     "answer": "آقاي ≠ غلام، جمعي ≠ جدا، انتها ≠ ابتدا، مارح ≠ مرحبا، پچاڙي ≠ شام."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "حضرت سلمان فارسي رضي الله تعاليٰ عنه",
+   "totalQuestions": 5,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "حضرت سلمان فارسي رضه ڪهڙي ملڪ جا رهواسي هئا؟",
+     "answer": "حضرت سلمان فارسي رضه ايران جي فارس صوبي جا رهواسي هئا."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"آتشڪدي\" جو مطلب بيان ڪريو.",
+     "answer": "آتشڪدي جو مطلب آهي باهه جو مندر جتي پارسي باهه جي پوڄا ڪندا هئا."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "هن درس مان اسان کي ڪهڙي سبق ملي ٿي؟",
+     "answer": "هن درس مان اسان کي سبق ملي ٿي ته سچائي ۽ لگن سان ڪم ڪندڙ کي ضرور ڪاميابي ملي ٿي."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "حضرت امام جعفر صادق عليه السلام",
+   "totalQuestions": 4,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "امام جعفر صادق عليہ السلام ڪهڙي سال ۽ ڪٿي پيدا ٿيا؟",
+     "answer": "امام جعفر صادق عليہ السلام 80 هجري ۾ مدينه منوره ۾ پيدا ٿيا."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"عبادين\" جو مطلب بيان ڪريو.",
+     "answer": "عبادين جو مطلب آهي عبادت ڪندڙ يا پرستش ڪندڙ."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "قائداعظم رحمة الله عليه جا ارشاد",
+   "totalQuestions": 4,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "قائداعظم محمد علي جناح ڪهڙا ٽي اصول پيش ڪيا؟",
+     "answer": "قائداعظم ٽي اصول پيش ڪيا: اتحاد، تنظيم، ۽ يقين محكم."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"نمازم يراڪرس\" جو مطلب بيان ڪريو.",
+     "answer": "نمازم يراڪرس جو مطلب آهي قومي ترقي جا اصول."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "اتحاد، تنظيم ۽ يقين محكم",
+   "totalQuestions": 5,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "اتحاد و ضروري آهي؟",
+     "answer": "اتحاد ضروري آهي ڇاڪاڻ ته متحد قوم ڪڏهن به غلام نٿي ٿي سگهي ۽ ترقي ڪري سگهي ٿي."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "اولا - رامان - يراهيم - يرگا - وکاڻ: هنن لفظن جا هم معنيٰ لفظ لکو.",
+     "answer": "اولا = ابتدا، رامان = آرام، يراهيم = بزرگ، يرگا = رستو، وکاڻ = وڪرو."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "ڪامل ≠ ناقص، انتها ≠ ابتدا، ڦلاخ ≠ ڦل، بداخ ≠ بداخل: متضاد لفظ لکو.",
+     "answer": "ڪامل ≠ ناقص، انتها ≠ ابتدا، ڦلاخ ≠ ڦل، بداخ ≠ بداخل."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "مولانا دين محمد وفائي",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "مولانا دين محمد وفائي ڪهڙي دور جا عالم هئا؟",
+     "answer": "مولانا دين محمد وفائي جديد دور جا نامور عالم ۽ مصنف هئا."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"يريخ يام\" جو مطلب بيان ڪريو.",
+     "answer": "يريخ يام جو مطلب آهي تاريخي جاءِ يا قديم مقام."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "مائي خيري",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "مائي خيري ڪهي حيثيت رکي ٿي؟",
+     "answer": "مائي خيري سن جي مشهور لوڪ ڪهاي آهي جنهن ۾ هڪ عورت جي قرباني جو ذڪر آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"يدازهش\" جو مطلب بيان ڪريو.",
+     "answer": "يدازهش جو مطلب آهي يادگيري يا خاطره."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "هنر دولت آهي",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "هنر ڇو دولت آهي؟",
+     "answer": "هنر دولت آهي ڇاڪاڻ ته هنر سان انسان روزگار حاصل ڪري سگهي و ۽ معاشي طور مضبوط ٿي سگهي ٿو."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "داب ڪر وٽ: هن عبارت جو مطلب بيان ڪريو.",
+     "answer": "داب ڪر وٽ جو مطلب آهي غور ڪريو ۽ سوچيو."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "خط",
+   "totalQuestions": 5,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "خط ڇا آهي؟",
+     "answer": "خط هڪ تحريري ذريعو آهي جنهن ذريعي اسان پنهنجا خيال ۽ احساسات ٻين تائين پهچايون ٿا."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "ناجش - يزڪوس - ناجيها - گنو - ڻام - رواسيڻ: هم معنيٰ لفظ لکو.",
+     "answer": "ناجش = ناڪام، يزڪوس = ڪوشش، ناجيها = ناکامي، گنو = ڳالهه، ڻام = نالو، رواسيڻ = روانو ڪرڻ."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "ڪرجا - نوٿيروم - رداچ - نوتملاع - اکلھ - وزيڪ - اهنس - وهزاگ: هم معنيٰ لفظ لکو.",
+     "answer": "ڪرجا = ڪم، نوٿيروم = نظريو، رداچ = ردعمل، نوتملاع = تعلم، اکلھ = کل، وزيڪ = وزيت، اهنس = احساس، وهزاگ = وهڪرو."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "بين الاقوامي عدالت",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "بين الاقوامي عدالت ڪٿي واقع آهي؟",
+     "answer": "بين الاقوامي عدالت هيگ، نيدرلينڊز ۾ واقع آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"عدالت\" جو مطلب بيان ڪريو.",
+     "answer": "عدالت جو مطلب آهي انصاف جو ادارو جتي قانون مطابق فيصلا ڪيا وڃن."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "اجرڪ",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "اجرڪ ا آهي؟",
+     "answer": "اجرڪ سنڌ جو روايتي ٽيڪسٽائل آرٽ آهي جنهن ۾ خاص رنگن ۽ نقشن سان ڪپڙو ڇاپيو ويندو آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"ڪينجههر دند\" جو مطلب بيان ڪريو.",
+     "answer": "ڪينجههر دند جو مطلب آهي ڪينجههر جهيل جو ڪنارو."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "ميرن جي دربار",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "ميرن جي دربار ڪي هوندي هئي؟",
+     "answer": "ميرن جي دربار حيدرآباد ۾ هوندي هئي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"درٻار\" جو مطلب بيان ڪريو.",
+     "answer": "درار جو مطلب آهي بادشاهه يا حڪمران جو درٻار جتي مهمانن جو استقبال ٿيندو هو."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "ڪينجههر دند",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "ڪينجههر جهيل ڪٿي واقع آهي؟",
+     "answer": "ڪينجههر جهيل ضلعي دادو ۾ واقع آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"رڏ پچاءُ\" جو مطلب بيان ڪريو.",
+     "answer": "رڏ پچاءُ جو مطلب آهي پڪارڻ ۽ جواب ڏيڻ."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "سنڌي ادب جي مختصر تاريخ",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "سنڌي ادب جي تاريخ ڪيتري پراڻي آهي؟",
+     "answer": "سنڌي ادب جي تاريخ اٽڪل هزار سال پراڻي آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"پٽ بارهن\" جو مطلب بيان ڪريو.",
+     "answer": "پٽ بارهن جو مطلب آهي ٻارهن مهينا يا سال جو هر مهينو."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "رڏ پچاءُ",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "رڏ پچاءُ ڇا آهي؟",
+     "answer": "رڏ پچاءُ هڪ لوڪ ادبي صنف آهي جنهن ۾ هڪ شخص پڪاري ٿو ۽ ٻيو جواب ڏئي ٿو."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"نصرپور\" جو مطلب بيان ڪريو.",
+     "answer": "نصرپور سنڌ جو هڪ تاريخي شهر آهي جيڪو پنهنجي دستڪاري لاءِ مشهور آهي."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "پٽ بارهن",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "پٽ بارهن ڇا آهي؟",
+     "answer": "پٽ بارهن هڪ لوڪ گيت آهي جنهن ۾ سال جي ٻارهن مهينن جو ذڪر هوندو آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"جهڙو راج تهڙو پراڳ\" جو مطلب بيان ڪريو.",
+     "answer": "جهڙو راج تهڙو پراڳ جو مطلب آهي جيئن حڪمران هوندو آهي تيئن ئي رعایا هوندي آهي."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "نصرپور",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "نصرپور ڪٿي واقع آهي؟",
+     "answer": "نصرپور ضلعي نوشهرو فيروز ۾ واقع آهي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"آهيون الف آسري\" جو مطلب بيان ڪريو.",
+     "answer": "آهيون الف آسري جو مطلب آهي اسان الف کان شروع ڪريون ا."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "جهڙو راج تهڙو پراڳ",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "Word Meanings / Fill Blanks (د)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "\"جهڙو راج تهڙو پراڳ\" جو مطلب ڇا آهي؟",
+     "answer": "هن ضرب المثل جو مطلب آهي ته جيئن حڪمران هوندو آهي تيئن ئي رعایا هوندي آهي."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "هن نظم جا اهم لفظ بيان ڪريو.",
+     "answer": "راج = حڪومت، پراڳ = رعایا، جهڙو = جيان، تهڙو = تيان."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "هن نظم جا هم معنيٰ لفظ لکو.",
+     "answer": "ڪا = آقا، پآ = پيءُ، يلپ = پٽ، هنوپ = هن، اراسپ = اراس."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "D",
+     "question": "خالي جڳهون ڀريو: ____________ يج، ناڪ نهج ينايزوج",
+     "answer": "جواب: اڙيڪ يج، ناڪ نهج ينايزوج."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "آهيون الف آسري، محمد ميجوبوسون",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "Word Meanings / Fill Blanks (د)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "هي نظم ڪهڙي موضوع تي آهي؟",
+     "answer": "هي نظم تعليم ۽ الف ب باري ۾ آهي."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "هن نظم جا هم معنيٰ لفظ لکو.",
+     "answer": "يؤخ = روشني، يلپ = پ، هنوپ = هن."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "هن نظم جا متضاد لفظ لکو.",
+     "answer": "يڙؤخ ≠ اونداهي، يلپ ≠ ڌيءُ."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "D",
+     "question": "خالي جڳهون ڀريو: ____________ يج، ناڪ نهج ينايزوج",
+     "answer": "جواب: اڙيڪ يج، ناڪ نهج ينايزوج."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "نيڪي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "Word Meanings / Fill Blanks (د)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "نيڪي ڇا آهي؟",
+     "answer": "نيڪي جو مطلب آهي چڱائي ڪرڻ ۽ ٻين جي مدد ڪرڻ."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "هن نظم جا هم معنيٰ لفظ لکو.",
+     "answer": "يڙؤخ = روشني، يدنجرا = يادگيري."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "هن نظم جا متضاد لفظ لكو.",
+     "answer": "مرڪ ≠ روئڻ، يدلب ≠ وسارڻ."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "D",
+     "question": "\"نه\" ۽ \"وه\" جو فرق بيان ڪريو.",
+     "answer": "\"نه\" جو مطلب آهي انڪار \"وه\" جو مطلب آهي تعجب."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "دعا",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "دعا ڇا آهي؟",
+     "answer": "دعا جو مطلب آهي الله تعالیٰ کان خير طلب ڪرڻ."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"سچل سرمست\" جو مطلب بيان ڪريو.",
+     "answer": "سچل سرمست جو مطلب آهي هميشه مست ۽ خوش رہڻ وارو."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "سچل سرمست",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "سچل سرمست ڪهڙي دور جا شاعر هئا؟",
+     "answer": "سچل سرمست اٺارهن صدي عيسوي جا نامور شاعر هئا."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"ڊيئو\" جو مطلب بيان ڪريو.",
+     "answer": "ڊيئو جو مطلب آهي چراغ يا روشني."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "ڊيئو",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "ڊيئو ا آهي؟",
+     "answer": "ڊيئو جو مطلب آهي چراغ يا روشني جو ذريعو."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"ٺاٺيون سڪ جو ڪو سنسار\" جو مطلب بيان ڪريو.",
+     "answer": "هن جو مطلب آهي ته دنيا عارضي آهي ۽ هتي ڪجهه به دائمی ناهي."
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "اٺيون سڪ جو ڪو سنسار",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "هن نظم جو بنيادي پيغام ڇا آهي؟",
+     "answer": "هن نظم جو بنيادي پيغام آهي ته دنيا عارضي آهي ۽ اسان کي آخرت جي تياري ڪرڻ گهرجي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"پيارا وطن\" جو مطلب بيان ڪريو.",
+     "answer": "پيارا وطن جو مطلب آهي پنهنجو پيارو ديس يا مادر وطن."
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "پيارا وطن",
+   "totalQuestions": 3,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 2
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "وطن سان محبت ڇو ضروري آهي؟",
+     "answer": "وطن سان محبت ضروري آهي ڇاڪاڻ ته اها اسان کي قومي سڃاڻپ ڏئي ٿي."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "B",
+     "question": "\"هاري\" جو مطلب بيان ڪريو.",
+     "answer": "هاري جو مطلب آهي زرعي ڪم ڪند يا ڪسان."
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "هاري",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Answer the Following Questions (فلا)",
+     "count": 4
+    },
+    {
+     "code": "B",
+     "name": "Explain Phrases / Synonyms (ب)",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "Antonyms / Fill Blanks (ج)",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "Word Meanings / Fill Blanks (د)",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "A",
+     "question": "هاري ڪهڙي حيثيت رکي ٿو؟",
+     "answer": "هاري ملڪ جي معيشت جو اهم ستون آهي اڪاڻ ته هو خوراڪ پيدا ڪري ٿو."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "B",
+     "question": "هن نظم جا اهم لفظ بيان ڪريو.",
+     "answer": "هاري = ڪسان، يراھ = وطن، اراسيپ = امداد."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C",
+     "question": "هن نظم جا هم معنيٰ لفظ لکو.",
+     "answer": "اراهڪس = مدد، رھجاس = رستو، لھم = گھر."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "D",
+     "question": "خالي جڳهون ريو: يراھ پيارا، اراسيپ ____________",
+     "answer": "جواب: يراھ پيارا، اراسيپ امداد."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

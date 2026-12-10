@@ -1,0 +1,174 @@
+{
+  "subjectId": "biology_xii",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 15,
+      "type": "mcq",
+      "question": "A freshwater fish and a marine bony fish are kept in water that matches their normal habitats. Which pair of osmoregulatory strategies would you expect to observe?",
+      "options": [
+        "The freshwater fish drinks seawater and produces concentrated urine, while the marine fish absorbs ions through ionocytes and produces dilute urine.",
+        "The freshwater fish absorbs ions through ionocytes and produces dilute urine, while the marine fish drinks seawater and excretes excess salts through its gills and kidneys.",
+        "Both fish absorb ions through ionocytes and produce dilute urine, because both live in water.",
+        "Both fish retain urea in the blood so that their body fluids match the osmotic pressure of the medium."
+      ],
+      "correctAnswer": "(b) The freshwater fish absorbs ions through ionocytes and produces dilute urine, while the marine fish drinks seawater and excretes excess salts through its gills and kidneys.",
+      "answer": "Freshwater fish gain water by osmosis, so they actively take up Na+, Cl- and Ca2+ through ionocytes in the gills and skin and get rid of the excess water as dilute urine. Marine bony fish lose water to the sea, so they drink seawater to replace it, excrete the surplus salts through the gills and kidneys and produce concentrated urine. Cartilaginous marine fish such as sharks are the group that retains urea to match the osmotic pressure of seawater, not bony fish. The two habitats therefore demand opposite strategies for water and salt balance.",
+      "explanation": "Tests a habitat-to-strategy comparison; a common error is to assume all aquatic animals osmoregulate in the same way or that bony fish retain urea."
+    },
+    {
+      "chapterNumber": 15,
+      "type": "sq",
+      "question": "A diuretic drug blocks the active pumping of NaCl out of the ascending limb of the loop of Henle. Predict the effect on the osmotic gradient of the renal medulla and on the concentration of the urine formed, and explain your reasoning.",
+      "answer": "The ascending limb normally pumps NaCl into the interstitial fluid of the medulla, and together with urea this creates the high osmotic gradient needed to draw water out of the collecting duct. If the pump is blocked, the gradient collapses, so water cannot be reabsorbed from the collecting duct even when ADH is present. The result is a large volume of dilute urine rather than a small volume of concentrated urine. The loop of Henle therefore works as a counter current multiplier, and the vasa recta maintain the gradient it establishes.",
+      "explanation": "Tests prediction from the counter current mechanism; students often think urine concentration depends only on ADH and forget the medullary gradient it acts across."
+    },
+    {
+      "chapterNumber": 16,
+      "type": "mcq",
+      "question": "After death, muscles become stiff because the myosin heads stay attached to actin. Which step of the cross-bridge cycle is blocked when ATP is no longer available?",
+      "options": [
+        "Calcium binding to troponin",
+        "Detachment of the myosin head from actin",
+        "Movement of tropomyosin away from the myosin-binding sites",
+        "Release of acetylcholine at the neuromuscular junction"
+      ],
+      "correctAnswer": "(b) Detachment of the myosin head from actin",
+      "answer": "In the cross-bridge cycle, binding of a new ATP molecule to the myosin head is what allows the head to detach from actin. ATP is then hydrolysed to ADP and Pi, which cocks the head back into its high-energy position for another stroke. Without ATP, neither detachment nor cocking can occur, so the heads remain locked to actin and the muscle cannot relax, producing the stiffness of rigor mortis. Calcium and troponin are not the limiting factor here, because the block is at the detachment step.",
+      "explanation": "Tests understanding that ATP is needed for detachment as well as for the power stroke; a common error is to say ATP is used only to pull the filaments."
+    },
+    {
+      "chapterNumber": 16,
+      "type": "sq",
+      "question": "A patient with a very low blood calcium level develops twitching and cramping of the hands, while a gardener with a deep puncture wound later develops lockjaw. Explain why both conditions involve sustained muscle contraction even though their causes are different.",
+      "answer": "Low blood calcium (hypocalcaemia) makes neurons more excitable, so they fire spontaneously and produce sustained contractions known as tetany, which is treated by giving calcium. Tetanus is instead an infection by Clostridium tetani, whose toxin tetanospasmin blocks the inhibitory neurotransmitters GABA and glycine in the spinal cord. With inhibition removed, motor neurons fire uncontrollably and cause severe spasms and lockjaw. The first condition is a calcium imbalance, while the second is a bacterial toxin acting on the nervous system, and only tetanus is prevented by vaccination.",
+      "explanation": "Tests a comparison of two similarly named conditions; students often confuse the metabolic tetany of hypocalcaemia with the infectious disease tetanus."
+    },
+    {
+      "chapterNumber": 17,
+      "type": "mcq",
+      "question": "GABA is released at an inhibitory synapse on a postsynaptic neuron. Which immediate change would an electrode recording from that neuron show?",
+      "options": [
+        "Sodium channels open and the membrane potential moves toward threshold.",
+        "Chloride channels open and the inside of the membrane becomes more negative.",
+        "Potassium ions enter the cell and the membrane potential rises toward +30 mV.",
+        "Calcium enters the axon terminal and causes further transmitter release."
+      ],
+      "correctAnswer": "(b) Chloride channels open and the inside of the membrane becomes more negative.",
+      "answer": "GABA is the major inhibitory neurotransmitter of the brain and works by opening chloride channels in the postsynaptic membrane. Chloride ions enter and make the inside more negative, producing an inhibitory postsynaptic potential, or hyperpolarisation. This moves the membrane potential further from the threshold, so an action potential becomes less likely. An excitatory transmitter such as glutamate would instead depolarise the membrane toward threshold.",
+      "explanation": "Tests the link between ion permeability and inhibitory postsynaptic potentials; students often assume every neurotransmitter depolarises the postsynaptic cell."
+    },
+    {
+      "chapterNumber": 17,
+      "type": "sq",
+      "question": "A single axon is stimulated first with a weak pulse that raises the membrane potential from -70 mV to -60 mV, and then with a stronger pulse that raises it to -50 mV. Only the second pulse produces an action potential. Explain this result.",
+      "answer": "The threshold potential of the axon is about -55 mV, so the weak pulse, which reaches only -60 mV, is subthreshold and does not open enough voltage-gated sodium channels. The stronger pulse crosses -55 mV, so voltage-gated sodium channels open rapidly and sodium rushes in, carrying the membrane to about +30 mV. Because the response is all-or-none, the action potential from the stronger pulse has the same amplitude regardless of how far above threshold the stimulus goes. A stimulus below threshold therefore produces only a local change and no impulse.",
+      "explanation": "Tests the all-or-none principle and the meaning of threshold; a common error is to expect a bigger stimulus to produce a bigger action potential."
+    },
+    {
+      "chapterNumber": 18,
+      "type": "mcq",
+      "question": "A patient has a thyroid tumour that secretes large amounts of calcitonin. Which change in the blood would you expect?",
+      "options": [
+        "Calcium rises, because calcitonin stimulates the release of PTH.",
+        "Calcium falls, because calcitonin has the opposite effect to parathyroid hormone.",
+        "Glucose rises, because calcitonin stimulates gluconeogenesis in the liver.",
+        "Calcium is unchanged, because calcitonin acts only on the kidneys and not on blood calcium."
+      ],
+      "correctAnswer": "(b) Calcium falls, because calcitonin has the opposite effect to parathyroid hormone.",
+      "answer": "Calcitonin is secreted by the thyroid gland and lowers the calcium concentration of the blood, whereas parathyroid hormone raises it, so the two hormones are antagonistic. Excess calcitonin therefore drives blood calcium below its normal level. Gluconeogenesis is promoted by glucocorticoids such as cortisol, not by calcitonin, and the effect on calcium is a change in the blood, which is what a clinician would measure.",
+      "explanation": "Tests the antagonism between calcitonin and PTH and asks students to predict the direction of change rather than recall a definition."
+    },
+    {
+      "chapterNumber": 18,
+      "type": "sq",
+      "question": "Oxytocin acts during childbirth and again during breastfeeding, yet it is stored in the posterior pituitary rather than made there. Explain where oxytocin is produced and how it reaches the cells it affects in these two situations.",
+      "answer": "Oxytocin is produced by neurons whose cell bodies lie in the hypothalamus and is carried down their axons to the posterior pituitary, or neurohypophysis, where it is stored and released. During childbirth it travels in the blood to the uterine muscle and stimulates the contractions that push the baby out. During breastfeeding it causes the ejection of milk from the mammary glands. The posterior pituitary is therefore a storage and release site, not the site of synthesis.",
+      "explanation": "Tests the hypothalamic control of the posterior pituitary and the dual role of oxytocin; a common error is to say the posterior pituitary manufactures the hormone."
+    },
+    {
+      "chapterNumber": 22,
+      "type": "mcq",
+      "question": "In the Meselson-Stahl experiment, bacteria grown in heavy nitrogen were transferred to light nitrogen, and after one generation all their DNA formed a single band of intermediate density. Which replication model does this observation rule out?",
+      "options": [
+        "Semiconservative replication, in which each daughter molecule keeps one parental strand.",
+        "Conservative replication, in which the parental double helix remains intact and a completely new one is made.",
+        "Replication that requires an RNA primer before DNA synthesis.",
+        "Replication that begins at an origin and proceeds in both directions."
+      ],
+      "correctAnswer": "(b) Conservative replication, in which the parental double helix remains intact and a completely new one is made.",
+      "answer": "Conservative replication would keep the original heavy double helix intact and make a separate light double helix, so after one generation the DNA would give two bands, one heavy and one light. The single intermediate band shows that every molecule contained one heavy strand and one light strand, which is the semiconservative result. The experiment therefore supports semiconservative replication and rules out the conservative model. The need for a primer and the direction of replication are separate questions that this density result does not test.",
+      "explanation": "Tests interpretation of a classic labelling experiment; students often remember the conclusion but cannot say which alternative model the data exclude."
+    },
+    {
+      "chapterNumber": 22,
+      "type": "sq",
+      "question": "A bacterial gene and a human gene are both switched on at the same time. The bacterial protein appears almost at once, while the human protein appears only after an RNA intermediate has left the nucleus. Explain the structural and processing differences that account for this.",
+      "answer": "Prokaryotic genes are continuous, with no introns, and are often grouped in operons that give a polycistronic mRNA. Their mRNA needs no 5' cap or 3' poly-A tail, and because there is no nuclear envelope, transcription and translation can proceed together in the cytoplasm. Eukaryotic genes are split into exons and introns, and the primary transcript must be capped, polyadenylated and spliced in the nucleus before the mature mRNA is exported for translation. These processing steps, together with the separation of the two processes by the nuclear envelope, delay the appearance of the human protein.",
+      "explanation": "Tests a structural comparison of prokaryotic and eukaryotic genes and links it to the timing of protein appearance."
+    },
+    {
+      "chapterNumber": 23,
+      "type": "mcq",
+      "question": "In Labrador retrievers, B gives black pigment and b gives brown, while E allows pigment to be deposited in the hair and ee produces a yellow coat whatever the B gene. A yellow dog of genotype Bbee is crossed with a brown dog of genotype bbEe. What phenotypic ratio is expected among the puppies?",
+      "options": [
+        "9 black : 3 brown : 4 yellow",
+        "1 black : 1 brown : 2 yellow",
+        "1 black : 2 brown : 1 yellow",
+        "3 black : 1 brown"
+      ],
+      "correctAnswer": "(b) 1 black : 1 brown : 2 yellow",
+      "answer": "The yellow parent Bbee produces gametes Be and be, and the brown parent bbEe produces bE and be. The four combinations are BbEe (black), Bbee (yellow, because ee blocks deposition), bbEe (brown) and bbee (yellow). This gives 1 black : 1 brown : 2 yellow. The familiar 9 : 3 : 4 ratio would require a cross between two double heterozygotes, BbEe x BbEe.",
+      "explanation": "Tests applying the epistatic rule to a new cross rather than recalling the standard 9 : 3 : 4 ratio."
+    },
+    {
+      "chapterNumber": 23,
+      "type": "sq",
+      "question": "A colour-blind man marries a woman with normal colour vision whose father was colour-blind. State the genotypes of the couple and predict the proportion of their sons and daughters who will be colour-blind.",
+      "answer": "Colour blindness is X-linked recessive, so the man is X^n Y and the woman, who has normal vision but received X^n from her colour-blind father, must be a carrier X^N X^n. Their daughters receive X^N or X^n from the mother and X^n from the father, so half are carriers with normal vision and half are colour-blind. Their sons receive Y from the father and either X^N or X^n from the mother, so half have normal vision and half are colour-blind. Overall, half of all the children are colour-blind, and no son can inherit the trait from his father because the father gives him Y.",
+      "explanation": "Tests a two-generation X-linked cross and the criss-cross pattern; a common error is to give the father's X chromosome to a son."
+    },
+    {
+      "chapterNumber": 26,
+      "type": "mcq",
+      "question": "A plasmid carries an ampicillin-resistance gene and a lacZ gene. A foreign gene is inserted into lacZ, and the bacteria are plated on ampicillin medium containing X-gal. Which result identifies a bacterium carrying a recombinant plasmid?",
+      "options": [
+        "It fails to grow, because insertion of the foreign gene destroys the ampicillin-resistance gene.",
+        "It grows and forms a white colony, because the lacZ gene has been disrupted.",
+        "It grows and forms a blue colony, because the lacZ gene is still intact.",
+        "It grows only after the ampicillin is removed from the medium."
+      ],
+      "correctAnswer": "(b) It grows and forms a white colony, because the lacZ gene has been disrupted.",
+      "answer": "The ampicillin-resistance gene is not cut, so a cell carrying the recombinant plasmid survives on the ampicillin medium. Insertion of the foreign gene into lacZ stops the production of functional beta-galactosidase, so the cell cannot convert the X-gal substrate and the colony stays white. Non-recombinant plasmids keep an intact lacZ gene and give blue colonies. Ampicillin selects for transformed cells, while the white or blue colour screens which of them carry a recombinant plasmid.",
+      "explanation": "Tests interpretation of blue-white screening; students often think the antibiotic marker and the colour marker report the same thing."
+    },
+    {
+      "chapterNumber": 26,
+      "type": "sq",
+      "question": "Two DNA samples are cut with the same restriction enzyme, separated by gel electrophoresis and stained. Sample A gives three bands and sample B gives two. Explain what can produce this difference and name one practical use of the technique.",
+      "answer": "Small differences in DNA sequence can create or remove a recognition site for the restriction enzyme, so the same enzyme cuts the two samples at different positions. The fragments therefore differ in length, and because gel electrophoresis separates DNA by size, the band patterns differ. This variation is called restriction fragment length polymorphism, or RFLP. It is used in forensic DNA fingerprinting, paternity testing and the diagnosis of genetic disease.",
+      "explanation": "Tests the link between sequence variation, restriction sites and band patterns, which students often memorise as an isolated technique."
+    },
+    {
+      "chapterNumber": 27,
+      "type": "mcq",
+      "question": "A sewage sample taken after secondary treatment has a BOD reduced by about 85-90%, but pathogens are still present. Which processes are needed before the effluent is safe to discharge?",
+      "options": [
+        "Screening and grit removal, to take out large objects and sand.",
+        "Aeration and recycling of activated sludge, to remove more organic matter.",
+        "Filtration, disinfection with chlorine, ozone or UV, and nutrient removal.",
+        "Anaerobic sludge digestion alone, because it kills all pathogens."
+      ],
+      "correctAnswer": "(c) Filtration, disinfection with chlorine, ozone or UV, and nutrient removal.",
+      "answer": "Secondary treatment uses aerobic bacteria in the aeration tank and activated sludge to break down dissolved organic matter, which is why BOD falls by about 85-90%. Pathogens may still survive, so tertiary treatment is needed: filtration removes remaining particles, disinfection with chlorine, ozone or UV kills pathogens, and excess nitrogen and phosphorus are removed. Sludge digestion treats the sludge, not the effluent, and does not by itself make the water safe. Tertiary treatment can raise purification to about 95-99%.",
+      "explanation": "Tests which treatment stage performs which job and asks students to justify the next step from a measured result."
+    },
+    {
+      "chapterNumber": 27,
+      "type": "sq",
+      "question": "A breeder has a high-yielding hybrid animal but wants to strengthen a trait that came from one of its parents. Name the breeding method involved, describe it, and explain how it differs from hybridisation and from selection.",
+      "answer": "The method is a back cross, in which the hybrid is crossed with one of its parents, or with an individual of the same genotype, to reinforce the desired parental traits. It gives results faster than selection and produces offspring that resemble that parent more closely. Hybridisation is the crossing of two different varieties or species, which creates new genetic combinations and hybrid vigour rather than fixing an existing parental trait. Selection simply chooses the best individuals from the existing population and improves the stock gradually over many generations.",
+      "explanation": "Tests discrimination among three breeding methods that are often confused because all of them are used to improve stock."
+    }
+  ]
+}

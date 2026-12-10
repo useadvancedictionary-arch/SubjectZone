@@ -43,7 +43,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 211,
-        "totalChapters": 9,
+        "totalChapters": 10,
         "totalQuestionsSolved": 370,
         "dataFile": "/data/class_ix_biology.json",
         "pagesDir": "/books/class_ix/biology/pages",
@@ -51,7 +51,8 @@
         "status": "ready",
         "icon": "dna",
         "accentColor": "#10b981",
-        "description": "Class IX Biology textbook with 211 pages covering cell biology, tissues, biodiversity, cells & tissues, bioenergetics, nutrition, transport, respiration, homeostasis, and coordination & control."
+        "description": "Class IX Biology textbook with 211 pages covering cell biology, tissues, biodiversity, cells & tissues, bioenergetics, nutrition, transport, respiration, homeostasis, and coordination & control.",
+        "practiceFile": "/data/practice/biology_ix.json"
       },
       {
         "id": "chemistry_ix",
@@ -61,7 +62,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 187,
-        "totalChapters": 8,
+        "totalChapters": 9,
         "totalQuestionsSolved": 237,
         "dataFile": "/data/class_ix_chemistry.json",
         "pagesDir": "/books/class_ix/chemistry/pages",
@@ -69,7 +70,8 @@
         "status": "ready",
         "icon": "flask",
         "accentColor": "#06b6d4",
-        "description": "Class IX Chemistry textbook with 187 pages covering fundamentals of chemistry, structure of atoms, periodic table, chemical bonding, physical states of matter, solutions, electrochemistry, and chemical reactivity."
+        "description": "Class IX Chemistry textbook with 187 pages covering fundamentals of chemistry, structure of atoms, periodic table, chemical bonding, physical states of matter, solutions, electrochemistry, and chemical reactivity.",
+        "practiceFile": "/data/practice/chemistry_ix.json"
       },
       {
         "id": "physics_ix",
@@ -79,7 +81,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 223,
-        "totalChapters": 9,
+        "totalChapters": 10,
         "totalQuestionsSolved": 172,
         "dataFile": "/data/class_ix_physics.json",
         "pagesDir": "/books/class_ix/physics/pages",
@@ -87,7 +89,8 @@
         "status": "ready",
         "icon": "atom",
         "accentColor": "#8b5cf6",
-        "description": "Class IX Physics textbook with 223 pages covering physical quantities, kinematics, dynamics, turning effect of forces, gravitation, work & energy, properties of matter, thermal properties, and transfer of heat."
+        "description": "Class IX Physics textbook with 223 pages covering physical quantities, kinematics, dynamics, turning effect of forces, gravitation, work & energy, properties of matter, thermal properties, and transfer of heat.",
+        "practiceFile": "/data/practice/physics_ix.json"
       },
       {
         "id": "math_ix",
@@ -97,7 +100,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 312,
-        "totalChapters": 16,
+        "totalChapters": 17,
         "totalQuestionsSolved": 1105,
         "dataFile": "/data/class_ix_math.json",
         "pagesDir": "/books/class_ix/math/pages",
@@ -105,7 +108,8 @@
         "status": "ready",
         "icon": "calculator",
         "accentColor": "#f59e0b",
-        "description": "Class IX Mathematics textbook with 312 pages covering 16 units: real and complex numbers, logarithms, algebraic expressions and formulas, factorization, algebraic manipulation, linear equations and inequalities, linear graphs, quadratic equations, congruent triangles, parallelograms and triangles, line bisectors and angle bisectors, sides and angles of a triangle, practical geometry (triangles), theorems related with area, projection of a side of a triangle, and introduction to coordinate/analytical geometry."
+        "description": "Class IX Mathematics textbook with 312 pages covering 16 units: real and complex numbers, logarithms, algebraic expressions and formulas, factorization, algebraic manipulation, linear equations and inequalities, linear graphs, quadratic equations, congruent triangles, parallelograms and triangles, line bisectors and angle bisectors, sides and angles of a triangle, practical geometry (triangles), theorems related with area, projection of a side of a triangle, and introduction to coordinate/analytical geometry.",
+        "practiceFile": "/data/practice/math_ix.json"
       },
       {
         "id": "cs_ix",
@@ -115,7 +119,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 168,
-        "totalChapters": 7,
+        "totalChapters": 8,
         "totalQuestionsSolved": 220,
         "dataFile": "/data/class_ix_cs.json",
         "pagesDir": "/books/class_ix/cs/pages",
@@ -123,7 +127,8 @@
         "status": "ready",
         "icon": "monitor",
         "accentColor": "#3b82f6",
-        "description": "Class IX Computer Science textbook (Sindh Textbook Board, Jamshoro) with 7 units fully solved: Fundamentals of Computer; Fundamentals of Operating System; Office Automation; Data Communication and Computer Networks; Computer Security and Ethics; Web Development; and Introduction to Database System. 220 solved items covering MCQs, short questions, match-the-columns and activities with explanations."
+        "description": "Class IX Computer Science textbook (Sindh Textbook Board, Jamshoro) with 7 units fully solved: Fundamentals of Computer; Fundamentals of Operating System; Office Automation; Data Communication and Computer Networks; Computer Security and Ethics; Web Development; and Introduction to Database System. 220 solved items covering MCQs, short questions, match-the-columns and activities with explanations.",
+        "practiceFile": "/data/practice/cs_ix.json"
       },
       {
         "id": "english_ix",
@@ -133,7 +138,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 228,
-        "totalChapters": 8,
+        "totalChapters": 9,
         "totalQuestionsSolved": 802,
         "dataFile": "/data/class_ix_english.json",
         "pagesDir": "/books/class_ix/english/pages",
@@ -141,7 +146,8 @@
         "status": "ready",
         "icon": "book-open",
         "accentColor": "#ef4444",
-        "description": "Class IX My English textbook (Sindh Textbook Board, Jamshoro) with 8 units fully solved: Ethics – Character Building; Role Model; Education and Careers; Pakistan and National Pride; Healthy Life Style; Gender Equity; Life Skills; and People and Places. 802 solved items across Reading Comprehension, Listening and Speaking, Language Practice, Writing, Study Skills and Fun sections, with model answers and explanations."
+        "description": "Class IX My English textbook (Sindh Textbook Board, Jamshoro) with 8 units fully solved: Ethics – Character Building; Role Model; Education and Careers; Pakistan and National Pride; Healthy Life Style; Gender Equity; Life Skills; and People and Places. 802 solved items across Reading Comprehension, Listening and Speaking, Language Practice, Writing, Study Skills and Fun sections, with model answers and explanations.",
+        "practiceFile": "/data/practice/english_ix.json"
       },
       {
         "id": "islamiyat_ix",
@@ -151,7 +157,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 176,
-        "totalChapters": 23,
+        "totalChapters": 24,
         "totalQuestionsSolved": 283,
         "dataFile": "/data/class_ix_islamiyat.json",
         "pagesDir": "/books/class_ix/islamiyat/pages",
@@ -159,7 +165,8 @@
         "status": "ready",
         "icon": "moon",
         "accentColor": "#22c55e",
-        "description": "Class IX Islamiyat (Compulsory) textbook (Sindh Textbook Board, Jamshoro) with 23 lessons fully solved across 4 chapters — The Holy Quran; The Blessed Hadith; Thematic Study (Faith, Worship, Seerah, Morals & Manners); and Pearls of Guidance & Personalities of Islam. 283 solved items covering descriptive, short-answer and multiple-choice questions with model answers and explanations."
+        "description": "Class IX Islamiyat (Compulsory) textbook (Sindh Textbook Board, Jamshoro) with 23 lessons fully solved across 4 chapters — The Holy Quran; The Blessed Hadith; Thematic Study (Faith, Worship, Seerah, Morals & Manners); and Pearls of Guidance & Personalities of Islam. 283 solved items covering descriptive, short-answer and multiple-choice questions with model answers and explanations.",
+        "practiceFile": "/data/practice/islamiyat_ix.json"
       },
       {
         "id": "sindhi_ix",
@@ -169,7 +176,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 90,
-        "totalChapters": 26,
+        "totalChapters": 27,
         "totalQuestionsSolved": 417,
         "dataFile": "/data/class_ix_sindhi.json",
         "pagesDir": "/books/class_ix/sindhi/pages",
@@ -177,7 +184,8 @@
         "status": "ready",
         "icon": "book",
         "accentColor": "#14b8a6",
-        "description": "Class IX Asaan Sindhi (IX-X combined volume) — 26 lessons solved: short answers, idioms, word meanings, antonyms, grammar & poem-completion."
+        "description": "Class IX Asaan Sindhi (IX-X combined volume) — 26 lessons solved: short answers, idioms, word meanings, antonyms, grammar & poem-completion.",
+        "practiceFile": "/data/practice/sindhi_ix.json"
       },
       {
         "id": "sindhi_lazmi_ix",
@@ -187,7 +195,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 209,
-        "totalChapters": 43,
+        "totalChapters": 44,
         "totalQuestionsSolved": 731,
         "dataFile": "/data/class_ix_sindhi_lazmi.json",
         "pagesDir": "/books/class_ix/sindhi_lazmi/pages",
@@ -195,7 +203,8 @@
         "status": "ready",
         "icon": "book",
         "accentColor": "#14b8a6",
-        "description": "Class IX Sindhi Lazmi (Compulsory) textbook (IX-X combined volume). 43 lessons with fully solved exercises."
+        "description": "Class IX Sindhi Lazmi (Compulsory) textbook (IX-X combined volume). 43 lessons with fully solved exercises.",
+        "practiceFile": "/data/practice/sindhi_lazmi_ix.json"
       },
       {
         "id": "urdu_ix",
@@ -205,7 +214,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 108,
-        "totalChapters": 30,
+        "totalChapters": 31,
         "totalQuestionsSolved": 538,
         "dataFile": "/data/class_ix_urdu.json",
         "pagesDir": "/books/class_ix/urdu/pages",
@@ -213,7 +222,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#ec4899",
-        "description": "Class IX Urdu Lazmi (Compulsory) textbook (IX-X combined volume). 30 lessons (prose, letters, poems and ghazals) with fully solved exercises."
+        "description": "Class IX Urdu Lazmi (Compulsory) textbook (IX-X combined volume). 30 lessons (prose, letters, poems and ghazals) with fully solved exercises.",
+        "practiceFile": "/data/practice/urdu_ix.json"
       },
       {
         "id": "asan_urdu_ix",
@@ -223,7 +233,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 52,
-        "totalChapters": 17,
+        "totalChapters": 18,
         "totalQuestionsSolved": 331,
         "dataFile": "/data/class_ix_asan_urdu.json",
         "pagesDir": "/books/class_ix/asan_urdu/pages",
@@ -231,7 +241,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#ec4899",
-        "description": "17 lessons (prose, letters and drama) with fully solved exercises."
+        "description": "17 lessons (prose, letters and drama) with fully solved exercises.",
+        "practiceFile": "/data/practice/asan_urdu_ix.json"
       }
     ],
     "class_x": [
@@ -243,7 +254,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Test Edition",
         "totalPages": 203,
-        "totalChapters": 9,
+        "totalChapters": 10,
         "totalQuestionsSolved": 212,
         "dataFile": "/data/class_x_biology.json",
         "pagesDir": "/books/class_x/biology/pages",
@@ -251,7 +262,8 @@
         "status": "ready",
         "icon": "dna",
         "accentColor": "#10b981",
-        "description": "Complete Class X Biology textbook with 100% exact page extraction, zoom controls, and full exercise solutions."
+        "description": "Complete Class X Biology textbook with 100% exact page extraction, zoom controls, and full exercise solutions.",
+        "practiceFile": "/data/practice/biology_x.json"
       },
       {
         "id": "chemistry_x",
@@ -261,7 +273,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Test Edition",
         "totalPages": 139,
-        "totalChapters": 8,
+        "totalChapters": 9,
         "totalQuestionsSolved": 183,
         "dataFile": "/data/class_x_chemistry.json",
         "pagesDir": "/books/class_x/chemistry/pages",
@@ -269,7 +281,8 @@
         "status": "ready",
         "icon": "flask",
         "accentColor": "#06b6d4",
-        "description": "Complete Class X Chemistry textbook with 100% exact page extraction, zoom controls, and 183 verified solutions (MCQs, Short Questions, Detailed Questions & Numericals)."
+        "description": "Complete Class X Chemistry textbook with 100% exact page extraction, zoom controls, and 183 verified solutions (MCQs, Short Questions, Detailed Questions & Numericals).",
+        "practiceFile": "/data/practice/chemistry_x.json"
       },
       {
         "id": "physics_x",
@@ -279,7 +292,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 242,
-        "totalChapters": 11,
+        "totalChapters": 12,
         "totalQuestionsSolved": 226,
         "dataFile": "/data/class_x_physics.json",
         "pagesDir": "/books/class_x/physics/pages",
@@ -287,7 +300,8 @@
         "status": "ready",
         "icon": "atom",
         "accentColor": "#8b5cf6",
-        "description": "Complete Class X Physics textbook with 100% exact page extraction, zoom controls, and 226 verified solutions (MCQs, Structured Questions & Numericals)."
+        "description": "Complete Class X Physics textbook with 100% exact page extraction, zoom controls, and 226 verified solutions (MCQs, Structured Questions & Numericals).",
+        "practiceFile": "/data/practice/physics_x.json"
       },
       {
         "id": "math_x",
@@ -297,7 +311,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 316,
-        "totalChapters": 14,
+        "totalChapters": 15,
         "totalQuestionsSolved": 832,
         "dataFile": "/data/class_x_math.json",
         "pagesDir": "/books/class_x/math/pages",
@@ -305,7 +319,8 @@
         "status": "ready",
         "icon": "calculator",
         "accentColor": "#f59e0b",
-        "description": "Complete Class X Mathematics textbook (14 units, 17-30) with 832 verified exercise solutions."
+        "description": "Complete Class X Mathematics textbook (14 units, 17-30) with 832 verified exercise solutions.",
+        "practiceFile": "/data/practice/math_x.json"
       },
       {
         "id": "cs_x",
@@ -315,7 +330,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 151,
-        "totalChapters": 7,
+        "totalChapters": 8,
         "totalQuestionsSolved": 157,
         "dataFile": "/data/class_x_cs.json",
         "pagesDir": "/books/class_x/cs/pages",
@@ -323,7 +338,8 @@
         "status": "ready",
         "icon": "laptop-code",
         "accentColor": "#3b82f6",
-        "description": "Complete Class X Computer Science textbook with 157 verified solutions across 7 chapters (MCQs, Short Questions & Lab Activities)."
+        "description": "Complete Class X Computer Science textbook with 157 verified solutions across 7 chapters (MCQs, Short Questions & Lab Activities).",
+        "practiceFile": "/data/practice/cs_x.json"
       },
       {
         "id": "english_x",
@@ -333,7 +349,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 194,
-        "totalChapters": 6,
+        "totalChapters": 7,
         "totalQuestionsSolved": 84,
         "dataFile": "/data/class_x_english.json",
         "pagesDir": "/books/class_x/english/pages",
@@ -341,7 +357,8 @@
         "status": "ready",
         "icon": "book-open",
         "accentColor": "#ec4899",
-        "description": "Complete Class X Secondary Stage English textbook with 84 verified solutions across 6 units (Reading Comprehension, Oral Communication, Language Practice, Writing, Study Skills & Fun)."
+        "description": "Complete Class X Secondary Stage English textbook with 84 verified solutions across 6 units (Reading Comprehension, Oral Communication, Language Practice, Writing, Study Skills & Fun).",
+        "practiceFile": "/data/practice/english_x.json"
       },
       {
         "id": "pak_studies_x",
@@ -351,7 +368,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 192,
-        "totalChapters": 13,
+        "totalChapters": 14,
         "totalQuestionsSolved": 189,
         "dataFile": "/data/class_x_pak_studies.json",
         "pagesDir": "/books/class_x/pakistan_studies/pages",
@@ -359,7 +376,8 @@
         "status": "ready",
         "icon": "landmark",
         "accentColor": "#14b8a6",
-        "description": "Class X Pakistan Studies — 13 chapters, 189 solved exercises covering Ideology, History, Constitution, Geography, Resources, Industry, Population, Culture, Education, Welfare State, Civic Life, Human Rights, and Citizen's Rights."
+        "description": "Class X Pakistan Studies — 13 chapters, 189 solved exercises covering Ideology, History, Constitution, Geography, Resources, Industry, Population, Culture, Education, Welfare State, Civic Life, Human Rights, and Citizen's Rights.",
+        "practiceFile": "/data/practice/pak_studies_x.json"
       },
       {
         "id": "sindhi_x",
@@ -369,7 +387,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 90,
-        "totalChapters": 26,
+        "totalChapters": 27,
         "totalQuestionsSolved": 104,
         "dataFile": "/data/class_x_sindhi.json",
         "pagesDir": "/books/class_x/sindhi/pages",
@@ -377,7 +395,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#f97316",
-        "description": "Class IX-X Asan Sindhi textbook. 26 lessons (18 Prose + 8 Poetry), 104 solved exercise items across all lessons."
+        "description": "Class IX-X Asan Sindhi textbook. 26 lessons (18 Prose + 8 Poetry), 104 solved exercise items across all lessons.",
+        "practiceFile": "/data/practice/sindhi_x.json"
       }
     ],
     "class_xi": [
@@ -389,7 +408,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 338,
-        "totalChapters": 14,
+        "totalChapters": 15,
         "totalQuestionsSolved": 329,
         "dataFile": "/data/class_xi_biology.json",
         "pagesDir": "/books/class_xi/biology/pages",
@@ -397,7 +416,8 @@
         "status": "ready",
         "icon": "dna",
         "accentColor": "#10b981",
-        "description": "Class XI Biology textbook with 338 pages. All 14 chapters solved (329 answers), covering biological molecules, enzymes, cell structure, bioenergetics, acellular life, prokaryotes, protoctists and fungi, plant and animal diversity, plant form and function, holozoic nutrition, circulation, immunity, and gaseous exchange."
+        "description": "Class XI Biology textbook with 338 pages. All 14 chapters solved (329 answers), covering biological molecules, enzymes, cell structure, bioenergetics, acellular life, prokaryotes, protoctists and fungi, plant and animal diversity, plant form and function, holozoic nutrition, circulation, immunity, and gaseous exchange.",
+        "practiceFile": "/data/practice/biology_xi.json"
       },
       {
         "id": "chemistry_xi",
@@ -407,7 +427,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 275,
-        "totalChapters": 12,
+        "totalChapters": 13,
         "totalQuestionsSolved": 267,
         "dataFile": "/data/class_xi_chemistry.json",
         "pagesDir": "/books/class_xi/chemistry/pages",
@@ -415,7 +435,8 @@
         "status": "ready",
         "icon": "flask",
         "accentColor": "#06b6d4",
-        "description": "Class XI Chemistry textbook with 275 pages. All 12 chapters solved (267 answers), covering stoichiometry, atomic structure, theories of covalent bonding, states of matter (gas, liquids, solids), chemical equilibrium, acids/bases/salts, chemical kinetics, solutions and colloids, thermochemistry, and electrochemistry."
+        "description": "Class XI Chemistry textbook with 275 pages. All 12 chapters solved (267 answers), covering stoichiometry, atomic structure, theories of covalent bonding, states of matter (gas, liquids, solids), chemical equilibrium, acids/bases/salts, chemical kinetics, solutions and colloids, thermochemistry, and electrochemistry.",
+        "practiceFile": "/data/practice/chemistry_xi.json"
       },
       {
         "id": "physics_xi",
@@ -425,7 +446,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 325,
-        "totalChapters": 14,
+        "totalChapters": 15,
         "totalQuestionsSolved": 433,
         "dataFile": "/data/class_xi_physics.json",
         "pagesDir": "/books/class_xi/physics/pages",
@@ -433,7 +454,8 @@
         "status": "ready",
         "icon": "atom",
         "accentColor": "#8b5cf6",
-        "description": "Class XI Physics textbook (Sindh Textbook Board) covering all 14 units — measurements, kinematics, dynamics, rotational and circular motion, work/energy/power, fluid statics, fluid dynamics, electric fields, capacitors, D.C. circuits, oscillations, acoustics, physical optics and communication. Every exercise is fully solved: 140 MCQs, 103 structured questions, 68 extensive-response questions and 122 numericals."
+        "description": "Class XI Physics textbook (Sindh Textbook Board) covering all 14 units — measurements, kinematics, dynamics, rotational and circular motion, work/energy/power, fluid statics, fluid dynamics, electric fields, capacitors, D.C. circuits, oscillations, acoustics, physical optics and communication. Every exercise is fully solved: 140 MCQs, 103 structured questions, 68 extensive-response questions and 122 numericals.",
+        "practiceFile": "/data/practice/physics_xi.json"
       },
       {
         "id": "math_xi",
@@ -443,7 +465,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 424,
-        "totalChapters": 12,
+        "totalChapters": 13,
         "totalQuestionsSolved": 1491,
         "dataFile": "/data/class_xi_math.json",
         "pagesDir": "/books/class_xi/math/pages",
@@ -451,7 +473,8 @@
         "status": "ready",
         "icon": "calculator",
         "accentColor": "#f59e0b",
-        "description": "Class XI Mathematics textbook with 424 pages. All 12 units solved (1,491 answers, 207 MCQs) — complex numbers, matrices and determinants, vectors, sequences and series, miscellaneous series, permutation/combination/probability, mathematical induction and binomial theorem, functions and graphs, linear programming, trigonometric identities of sum and difference of angles, application of trigonometry, and graphs of trigonometric/inverse trigonometric functions and trigonometric equations."
+        "description": "Class XI Mathematics textbook with 424 pages. All 12 units solved (1,491 answers, 207 MCQs) — complex numbers, matrices and determinants, vectors, sequences and series, miscellaneous series, permutation/combination/probability, mathematical induction and binomial theorem, functions and graphs, linear programming, trigonometric identities of sum and difference of angles, application of trigonometry, and graphs of trigonometric/inverse trigonometric functions and trigonometric equations.",
+        "practiceFile": "/data/practice/math_xi.json"
       },
       {
         "id": "cs_xi",
@@ -461,7 +484,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 240,
-        "totalChapters": 6,
+        "totalChapters": 7,
         "totalQuestionsSolved": 178,
         "dataFile": "/data/class_xi_cs.json",
         "pagesDir": "/books/class_xi/cs/pages",
@@ -469,7 +492,8 @@
         "status": "ready",
         "icon": "monitor",
         "accentColor": "#3b82f6",
-        "description": "Class XI Computer Science textbook with 240 pages. All 6 units solved (178 answers, 60 MCQs) — computer systems, computational thinking and algorithms, programming fundamentals in Python, data and analysis with databases, applications and impacts of computing, and digital literacy."
+        "description": "Class XI Computer Science textbook with 240 pages. All 6 units solved (178 answers, 60 MCQs) — computer systems, computational thinking and algorithms, programming fundamentals in Python, data and analysis with databases, applications and impacts of computing, and digital literacy.",
+        "practiceFile": "/data/practice/cs_xi.json"
       },
       {
         "id": "english_xi",
@@ -479,15 +503,16 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 262,
-        "totalChapters": 12,
+        "totalChapters": 13,
         "totalQuestionsSolved": 852,
         "dataFile": "/data/class_xi_english.json",
         "pagesDir": "/books/class_xi/english/pages",
-        "pdfFile": "/Books and Solutions/Class XI/English XI.pdf",
+        "pdfFile": "/Books and Solutions/Class XI/English EM 11-STBB.pdf",
         "status": "ready",
         "icon": "book-open",
         "accentColor": "#ef4444",
-        "description": "Class XI English: 10 units, poetry and the play, with 852 solved exercises."
+        "description": "Class XI English: 10 units, poetry and the play, with 852 solved exercises.",
+        "practiceFile": "/data/practice/english_xi.json"
       },
       {
         "id": "urdu_xi_gulzar",
@@ -497,7 +522,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 192,
-        "totalChapters": 44,
+        "totalChapters": 45,
         "totalQuestionsSolved": 692,
         "dataFile": "/data/class_xi_urdu.json",
         "pagesDir": "/books/class_xi/urdu_gulzar/pages",
@@ -505,7 +530,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#ec4899",
-        "description": "Class XI Gulzar-E-Urdu textbook with 192 pages."
+        "description": "Class XI Gulzar-E-Urdu textbook with 192 pages.",
+        "practiceFile": "/data/practice/urdu_xi_gulzar.json"
       },
       {
         "id": "asan_urdu_xi",
@@ -515,7 +541,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 88,
-        "totalChapters": 24,
+        "totalChapters": 25,
         "totalQuestionsSolved": 225,
         "dataFile": "/data/class_xi_asan_urdu.json",
         "pagesDir": "/books/class_xi/asan_urdu_xi/pages",
@@ -523,7 +549,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#ec4899",
-        "description": "Class XI Asan Urdu textbook, 88 pages. 24 lessons (prose, letters, poems and grammar exercises) with fully solved مشق sections."
+        "description": "Class XI Asan Urdu textbook, 88 pages. 24 lessons (prose, letters, poems and grammar exercises) with fully solved مشق sections.",
+        "practiceFile": "/data/practice/asan_urdu_xi.json"
       },
       {
         "id": "islamiyat_xi",
@@ -533,7 +560,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 190,
-        "totalChapters": 5,
+        "totalChapters": 6,
         "totalQuestionsSolved": 145,
         "dataFile": "/data/class_xi_islamiyat.json",
         "pagesDir": "/books/class_xii/islamiyat/pages",
@@ -541,7 +568,8 @@
         "status": "ready",
         "icon": "moon",
         "accentColor": "#22c55e",
-        "description": "Class XI-XII Islamiyat (Compulsory), shared textbook: 5 chapters, 145 solved exercises covering Quran, Hadith, Faith, Worship, Ethics and Islamic History."
+        "description": "Class XI-XII Islamiyat (Compulsory), shared textbook: 5 chapters, 145 solved exercises covering Quran, Hadith, Faith, Worship, Ethics and Islamic History.",
+        "practiceFile": "/data/practice/islamiyat_xi.json"
       }
     ],
     "class_xii": [
@@ -553,7 +581,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 440,
-        "totalChapters": 12,
+        "totalChapters": 13,
         "totalQuestionsSolved": 489,
         "dataFile": "/data/class_xii_math.json",
         "pagesDir": "/books/class_xii/math/pages",
@@ -561,7 +589,8 @@
         "status": "ready",
         "icon": "calculator",
         "accentColor": "#f59e0b",
-        "description": "Complete Class XII Mathematics textbook (12 units) with verified exercise solutions (all exercises and review exercises of Units 1-12 integrated)."
+        "description": "Complete Class XII Mathematics textbook (12 units) with verified exercise solutions (all exercises and review exercises of Units 1-12 integrated).",
+        "practiceFile": "/data/practice/math_xii.json"
       },
       {
         "id": "physics_xii",
@@ -571,14 +600,15 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 306,
-        "totalChapters": 14,
+        "totalChapters": 15,
         "totalQuestionsSolved": 448,
         "dataFile": "/data/class_xii_physics.json",
         "pdfFile": "/Books and Solutions/Class XII/Physics XII.pdf",
         "status": "ready",
         "icon": "atom",
         "accentColor": "#8b5cf6",
-        "description": "Class XII Physics textbook (14 units, 15-28) with verified exercise solutions (448 items integrated; Units 15-28 complete)."
+        "description": "Class XII Physics textbook (14 units, 15-28) with verified exercise solutions (448 items integrated; Units 15-28 complete).",
+        "practiceFile": "/data/practice/physics_xii.json"
       },
       {
         "id": "chemistry_xii",
@@ -588,7 +618,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Test Edition",
         "totalPages": 298,
-        "totalChapters": 13,
+        "totalChapters": 14,
         "totalQuestionsSolved": 330,
         "dataFile": "/data/class_xii_chemistry.json",
         "pagesDir": "/books/class_xii/chemistry/pages",
@@ -596,7 +626,8 @@
         "status": "ready",
         "icon": "flask",
         "accentColor": "#06b6d4",
-        "description": "Complete Class XII Chemistry textbook (13 units) with 330 verified exercise solutions (MCQs, Short Questions & Descriptive Questions)."
+        "description": "Complete Class XII Chemistry textbook (13 units) with 330 verified exercise solutions (MCQs, Short Questions & Descriptive Questions).",
+        "practiceFile": "/data/practice/chemistry_xii.json"
       },
       {
         "id": "biology_xii",
@@ -606,7 +637,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Test Edition",
         "totalPages": 425,
-        "totalChapters": 13,
+        "totalChapters": 14,
         "totalQuestionsSolved": 289,
         "dataFile": "/data/class_xii_biology.json",
         "pagesDir": "/books/class_xii/biology/pages",
@@ -614,7 +645,8 @@
         "status": "ready",
         "icon": "dna",
         "accentColor": "#10b981",
-        "description": "Complete Class XII Biology textbook (13 chapters, 15-27) with 289 verified exercise solutions (MCQs, Short Questions & Descriptive Questions)."
+        "description": "Complete Class XII Biology textbook (13 chapters, 15-27) with 289 verified exercise solutions (MCQs, Short Questions & Descriptive Questions).",
+        "practiceFile": "/data/practice/biology_xii.json"
       },
       {
         "id": "sindhi_xii",
@@ -624,7 +656,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 248,
-        "totalChapters": 49,
+        "totalChapters": 50,
         "totalQuestionsSolved": 297,
         "dataFile": "/data/class_xii_sindhi.json",
         "pagesDir": "/books/class_xii/sindhi/pages",
@@ -632,7 +664,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#f97316",
-        "description": "Class XII Sindhi Lazmi textbook. 49 lessons across Prose (9), Short Stories (5), Drama (1), Literary Criticism (1), Humor (1), Travelogue (1), Literary Line (1), and Poetry (30). 297 solved exercise items."
+        "description": "Class XII Sindhi Lazmi textbook. 49 lessons across Prose (9), Short Stories (5), Drama (1), Literary Criticism (1), Humor (1), Travelogue (1), Literary Line (1), and Poetry (30). 297 solved exercise items.",
+        "practiceFile": "/data/practice/sindhi_xii.json"
       },
       {
         "id": "islamiyat_xii",
@@ -642,7 +675,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 190,
-        "totalChapters": 5,
+        "totalChapters": 6,
         "totalQuestionsSolved": 145,
         "dataFile": "/data/class_xii_islamiyat.json",
         "pagesDir": "/books/class_xii/islamiyat/pages",
@@ -650,7 +683,8 @@
         "status": "ready",
         "icon": "book-open",
         "accentColor": "#22c55e",
-        "description": "Class XI-XII Islamiyat (Compulsory), shared textbook: 5 chapters, 145 solved exercises covering Quran, Hadith, Faith, Worship, Ethics and Islamic History."
+        "description": "Class XI-XII Islamiyat (Compulsory), shared textbook: 5 chapters, 145 solved exercises covering Quran, Hadith, Faith, Worship, Ethics and Islamic History.",
+        "practiceFile": "/data/practice/islamiyat_xii.json"
       },
       {
         "id": "urdu_xii",
@@ -660,7 +694,7 @@
         "board": "Sindh Textbook Board, Jamshoro",
         "edition": "Official Edition",
         "totalPages": 152,
-        "totalChapters": 40,
+        "totalChapters": 41,
         "totalQuestionsSolved": 71,
         "dataFile": "/data/class_xii_urdu.json",
         "pagesDir": "/books/class_xii/urdu/pages",
@@ -668,7 +702,8 @@
         "status": "ready",
         "icon": "feather-alt",
         "accentColor": "#ec4899",
-        "description": "Class XII Gulzar-E-Urdu (Lazmi) textbook. 40 lessons across Prose (17), Poetry (13), and Ghazals (10) sections with 71 fully transcribed solved items."
+        "description": "Class XII Gulzar-E-Urdu (Lazmi) textbook. 40 lessons across Prose (17), Poetry (13), and Ghazals (10) sections with 71 fully transcribed solved items.",
+        "practiceFile": "/data/practice/urdu_xii.json"
       }
     ]
   }

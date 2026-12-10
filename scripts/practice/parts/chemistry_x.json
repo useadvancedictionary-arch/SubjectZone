@@ -1,0 +1,174 @@
+{
+  "subjectId": "chemistry_x",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "In a closed vessel at 350 K, dinitrogen tetroxide is in equilibrium with nitrogen dioxide: N2O4(g) <=> 2NO2(g). If [N2O4] = 0.40 mol dm^-3 and [NO2] = 0.20 mol dm^-3 at equilibrium, what is Kc for this reaction?",
+      "options": [
+        "0.10 mol dm^-3",
+        "0.50 mol dm^-3",
+        "0.20 mol dm^-3",
+        "10 mol^-1 dm^3"
+      ],
+      "correctAnswer": "(a) 0.10 mol dm^-3",
+      "answer": "Kc = [NO2]^2 / [N2O4] = (0.20)^2 / 0.40 = 0.040 / 0.40 = 0.10. The unit is (mol dm^-3)^2 / (mol dm^-3) = mol dm^-3, because two moles of gas are produced from one mole of gas, so Delta n = +1.",
+      "explanation": "Tests numerical evaluation of Kc from equilibrium concentrations; a common mistake is to divide [NO2] by [N2O4] without squaring it, which gives 0.50."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "When calcium carbonate is heated in a closed vessel it reaches equilibrium: CaCO3(s) <=> CaO(s) + CO2(g). Write the Kc expression for this system, state why the solids are left out, and predict the effect on Qc and on the net reaction if some CO2 is removed at constant temperature.",
+      "answer": "For this heterogeneous equilibrium Kc = [CO2], because the active masses of the pure solids CaCO3 and CaO are taken as 1 and are therefore omitted from the expression. Removing CO2 lowers the value of Qc below Kc. Since Qc < Kc, the net reaction shifts in the forward direction and more CaCO3 decomposes until Qc again equals Kc. The value of Kc itself does not change, because it depends only on temperature.",
+      "explanation": "Tests heterogeneous equilibrium expressions and the Qc versus Kc test; a common error is to write [CaO][CO2]/[CaCO3] and to think that Kc changes when a substance is removed."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "In the reversible reaction NH3 + H2O <=> NH4+ + OH-, which pair of species forms a conjugate acid-base pair?",
+      "options": [
+        "NH3 and NH4+",
+        "NH3 and OH-",
+        "H2O and NH4+",
+        "NH4+ and OH-"
+      ],
+      "correctAnswer": "(a) NH3 and NH4+",
+      "answer": "A conjugate acid-base pair consists of two species that differ by one proton. NH3 accepts H+ from water to form NH4+, so NH3 is the base and NH4+ is its conjugate acid, making them one pair. The other pair in this reaction is H2O as the acid and OH- as its conjugate base.",
+      "explanation": "Tests identification of conjugate pairs from a proton-transfer equation; a common mistake is to pair the two products, NH4+ and OH-, which do not differ by a single proton."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A solution of nitric acid has a concentration of 0.002 mol dm^-3. Assuming the acid is completely ionized at 25°C, calculate [H+], the pH, and the pOH of the solution.",
+      "answer": "Because HNO3 is completely ionized, [H+] = 0.002 mol dm^-3 = 2.0 x 10^-3 mol dm^-3. pH = -log[H+] = -log(2.0 x 10^-3) = 3 - log 2 = 3 - 0.30 = 2.70. At 25°C, pH + pOH = 14, so pOH = 14 - 2.70 = 11.30. The low pH confirms that the solution is acidic.",
+      "explanation": "Tests the relation pH = -log[H+] together with pH + pOH = 14; a common error is to subtract the concentration from 14 instead of first taking the logarithm."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "An alkane molecule contains six carbon atoms. How many hydrogen atoms does the molecule contain?",
+      "options": [
+        "12",
+        "14",
+        "10",
+        "16"
+      ],
+      "correctAnswer": "(b) 14",
+      "answer": "For an alkane the general formula is CnH2n+2, where n is the number of carbon atoms. Substituting n = 6 gives 2(6) + 2 = 14 hydrogen atoms, so the molecular formula is C6H14. The presence of only carbon-carbon single bonds is what makes the hydrocarbon saturated.",
+      "explanation": "Tests use of the alkane general formula; a common mistake is to use CnH2n, the alkene formula, and answer 12."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "The structure of a hydrocarbon is CH3-CH(CH3)-CH2-CH3. Give its molecular formula, state whether it is saturated or unsaturated, and give its IUPAC name, explaining how the parent chain and the branch position are chosen.",
+      "answer": "The structure has 5 carbon atoms and 12 hydrogen atoms, so its molecular formula is C5H12. It contains only carbon-carbon single bonds, so it is a saturated hydrocarbon belonging to the alkanes. The longest continuous chain has 4 carbon atoms, giving the parent name butane, and numbering from the end nearer the branch places the methyl group at position 2. The IUPAC name is therefore 2-methylbutane.",
+      "explanation": "Tests applying the IUPAC rules for branched alkanes; a common mistake is to number the chain from the left, which would wrongly place the branch at position 3."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "Which statement correctly compares butter, a fat, with olive oil, an oil?",
+      "options": [
+        "Butter is solid at room temperature and contains a higher proportion of saturated fatty acids.",
+        "Butter is liquid at room temperature and contains a higher proportion of unsaturated fatty acids.",
+        "Olive oil is solid at room temperature and has a higher melting point than butter.",
+        "Both are liquid at room temperature, but olive oil contains more saturated fatty acids."
+      ],
+      "correctAnswer": "(a) Butter is solid at room temperature and contains a higher proportion of saturated fatty acids.",
+      "answer": "Fats such as butter are solid at room temperature, come mainly from animal sources and contain a high proportion of saturated fatty acids, which gives them higher melting points. Oils such as olive oil are liquid at room temperature, come mainly from plant seeds and contain a high proportion of unsaturated fatty acids, which gives them lower melting points.",
+      "explanation": "Tests the structural reason behind the physical difference between fats and oils; a common mistake is to associate solid fats with unsaturation."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "Vitamins A, C, D and K are placed in two groups according to how they behave in the body. Sort the four vitamins into these groups, state where each group is dissolved or stored, and explain why a very large dose of vitamin D is more dangerous than a very large dose of vitamin C.",
+      "answer": "Vitamins A, D and K are fat-soluble: they dissolve in fats and are stored in the liver and adipose tissue. Vitamin C is water-soluble: it dissolves in water, is not stored in the body and is excreted in urine, so it must be supplied regularly in the diet. Because the fat-soluble vitamins are retained in body tissues, they can accumulate when taken in excess and cause hypervitaminosis, whereas excess vitamin C is largely excreted, so a large dose of vitamin D is the more dangerous.",
+      "explanation": "Tests the link between vitamin solubility, storage and toxicity; a common mistake is to assume that all vitamins are equally safe in large doses."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A 500 cm^3 sample of dry clean air is taken at room conditions. Using the composition of dry clean air given in the textbook, what volume of nitrogen does the sample contain?",
+      "options": [
+        "390 cm^3",
+        "105 cm^3",
+        "4.7 cm^3",
+        "78 cm^3"
+      ],
+      "correctAnswer": "(a) 390 cm^3",
+      "answer": "Nitrogen makes up 78.09% by volume of dry clean air. Volume of nitrogen = (78.09/100) x 500 cm^3 = 0.7809 x 500 = 390.45 cm^3, which rounds to 390 cm^3. For comparison, 105 cm^3 corresponds to oxygen at 20.95% and 4.7 cm^3 corresponds to argon at 0.93%.",
+      "explanation": "Tests applying a percentage composition to a gas volume; a common mistake is to quote 78 cm^3 regardless of the sample size."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "Explain why the temperature of the atmosphere decreases with increasing altitude in the troposphere but increases with increasing altitude in the stratosphere.",
+      "answer": "In the troposphere the air is heated from below by the Earth's surface, which absorbs solar energy, so the temperature falls with height at about 6.5°C per km. The stratosphere contains the ozone layer, which absorbs ultraviolet radiation from the Sun and heats the air from within, so the temperature rises with altitude there. This difference in heating mechanism also explains why weather and clouds are confined to the troposphere, while the stratosphere is stable and dry.",
+      "explanation": "Tests the cause of the opposite temperature trends in two atmospheric layers; a common mistake is to assume that temperature always falls as altitude increases."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "Temporary hardness of water is caused by the presence of dissolved:",
+      "options": [
+        "calcium and magnesium bicarbonates",
+        "calcium and magnesium sulfates",
+        "calcium and magnesium chlorides",
+        "sodium and potassium chlorides"
+      ],
+      "correctAnswer": "(a) calcium and magnesium bicarbonates",
+      "answer": "Temporary hardness is due to calcium bicarbonate and magnesium bicarbonate, which decompose on boiling to give insoluble carbonates and can therefore be removed by boiling or by Clark's method. Sulfates and chlorides of calcium and magnesium cause permanent hardness, which is not removed by boiling. Sodium and potassium chlorides do not produce hardness at all.",
+      "explanation": "Tests the distinction between temporary and permanent hardness; a common mistake is to class all calcium and magnesium salts as causing temporary hardness."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "Explain, with equations, why boiling removes temporary hardness but does not remove permanent hardness of water.",
+      "answer": "On boiling, the soluble bicarbonates responsible for temporary hardness decompose: Ca(HCO3)2 --heat--> CaCO3(s) + H2O + CO2(g), and the insoluble calcium carbonate precipitates and is filtered off. Permanent hardness is caused by soluble sulfates and chlorides of calcium and magnesium, which are not decomposed by boiling, so they remain in solution. Such water must be treated with washing soda, which precipitates the ions as carbonates, or passed through a sodium zeolite column that exchanges them for sodium ions.",
+      "explanation": "Tests the chemistry behind two hardness-removal methods; a common mistake is to claim that boiling removes hardness caused by sulfates as well."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "A student titrates the same solution five times and records 24.90, 24.91, 24.91, 24.92 and 24.93 cm^3, while the accepted value is 25.40 cm^3. How should these results be described?",
+      "options": [
+        "Precise but not accurate",
+        "Accurate but not precise",
+        "Both accurate and precise",
+        "Neither accurate nor precise"
+      ],
+      "correctAnswer": "(a) Precise but not accurate",
+      "answer": "The five readings lie within 0.03 cm^3 of one another, so the measurements are highly reproducible, that is, precise. However, every reading is about 0.5 cm^3 below the accepted value of 25.40 cm^3, which points to a systematic error such as an uncalibrated burette. A set of results can therefore be precise without being accurate.",
+      "explanation": "Tests the distinction between precision and accuracy; a common mistake is to treat closely agreeing readings as automatically accurate."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "In a titration, 25.0 cm^3 of 0.10 mol dm^-3 sodium hydroxide solution is exactly neutralized by 20.0 cm^3 of hydrochloric acid. Calculate the concentration of the hydrochloric acid. The reaction is HCl + NaOH -> NaCl + H2O.",
+      "answer": "Convert the volumes to dm^3: 25.0 cm^3 = 0.0250 dm^3 and 20.0 cm^3 = 0.0200 dm^3. Moles of NaOH = 0.0250 x 0.10 = 2.50 x 10^-3 mol. The equation shows a 1:1 mole ratio, so moles of HCl = 2.50 x 10^-3 mol. Concentration of HCl = moles / volume = (2.50 x 10^-3) / 0.0200 = 0.125 mol dm^-3.",
+      "explanation": "Tests the volumetric calculation used in titrimetric analysis; a common mistake is to divide by the volume in cm^3 instead of converting it to dm^3 first."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "In the industrial preparation of soap, which substance is added to the boiled mixture to precipitate the soap as curd?",
+      "options": [
+        "Sodium chloride",
+        "Calcium hydroxide",
+        "Sulfur dioxide",
+        "Carbon dioxide"
+      ],
+      "correctAnswer": "(a) Sodium chloride",
+      "answer": "After saponification is complete, sodium chloride is added in the salting-out step. The high concentration of sodium ions reduces the solubility of the soap, so it separates from the glycerol-water layer as a curd that can be removed. Calcium hydroxide, sulfur dioxide and carbon dioxide are used in the purification of sugar, not in soap making.",
+      "explanation": "Tests the salting-out step of soap manufacture; a common mistake is to confuse soap making with the reagents used in sugar refining."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "Crude oil is separated into fractions by fractional distillation. Name the fraction that boils below 20°C and its main use, and the fraction that boils between 180°C and 260°C and its main use.",
+      "answer": "The fraction boiling below 20°C is refinery gas, made of hydrocarbons with 1 to 4 carbon atoms; it is used as domestic LPG for heating and cooking. The fraction boiling between 180°C and 260°C is kerosene, containing hydrocarbons with about 10 to 16 carbon atoms; it is used as aviation jet fuel and for domestic heating. The fractions are separated in a fractionating tower on the basis of their different boiling point ranges.",
+      "explanation": "Tests knowledge of petroleum fractions and their uses; a common mistake is to assign kerosene to motor vehicles instead of petrol."
+    }
+  ]
+}

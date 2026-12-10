@@ -1,0 +1,174 @@
+{
+  "subjectId": "islamiyat_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "The Quran was revealed gradually over about 23 years. How long did the Makkan phase of revelation last before the Hijrah?",
+      "options": [
+        "10 years",
+        "13 years",
+        "20 years",
+        "23 years"
+      ],
+      "correctAnswer": "(b) 13 years",
+      "answer": "According to the chapter, revelation continued in Makkah for 13 years and in Madinah for 10 years, making a total of about 23 years. The first revelation came in Cave Hira, and the Prophet (PBUH) memorised and dictated each revelation to his scribes as it came.",
+      "explanation": "Tests the internal split of the 23-year period; a common error is to assume the whole period was spent in Madinah."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "What event prompted Hazrat Umar (RA) to suggest that the Quran be collected into a single written manuscript?",
+      "options": [
+        "The martyrdom of many Huffaz at the Battle of Yamama",
+        "The death of the Prophet (PBUH) in 632 CE",
+        "The conquest of Makkah in 630 CE",
+        "The appearance of recitation differences in non-Arab lands"
+      ],
+      "correctAnswer": "(a) The martyrdom of many Huffaz at the Battle of Yamama",
+      "answer": "After the Battle of Yamama, many Huffaz (memorizers) of the Quran had been martyred. Hazrat Umar (RA) feared for the loss of the text and urged Hazrat Abu Bakr (RA) to have it compiled in book form, and Hazrat Zaid bin Thabit (RA) was appointed to collect the written fragments and oral testimonies into one manuscript.",
+      "explanation": "Separates the cause of the first compilation under Hazrat Abu Bakr (RA) from the later standardization under Hazrat Uthman (RA)."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "A man is insulted in a gathering and is about to strike back. Which Hadith from the chapter most directly addresses his situation?",
+      "options": [
+        "Actions are judged by intentions",
+        "The strong person is not the one who can wrestle others down, but the one who controls himself when angry",
+        "The best of people are those who are most beneficial to people",
+        "Part of the perfection of one's Islam is leaving that which does not concern him"
+      ],
+      "correctAnswer": "(b) The strong person is not the one who can wrestle others down, but the one who controls himself when angry",
+      "answer": "The Hadith of the strong person, narrated by Abu Hurairah (RA), teaches that strength is measured by self-control, especially in anger, and not by physical power. The chapter adds that when a man asked the Prophet (PBUH) for advice, he repeated 'Do not be angry' each time the request was made.",
+      "explanation": "Applies the anger Hadith to a concrete situation and separates it from the Hadith on intentions and service."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "A student spends his evenings prying into the private quarrels of classmates and into matters that are none of his business. Which Hadith from the chapter most directly corrects this habit?",
+      "options": [
+        "Actions are judged by intentions",
+        "None of you truly believes until he loves for his brother what he loves for himself",
+        "Part of the perfection of one's Islam is leaving that which does not concern him",
+        "The best of people are those who are most beneficial to people"
+      ],
+      "correctAnswer": "(c) Part of the perfection of one's Islam is leaving that which does not concern him",
+      "answer": "This Hadith, narrated by Abu Hurairah (RA), teaches that a sign of good Islam is to leave matters that do not concern a person, whether in speech, action or curiosity about others. It promotes mindfulness, focus on self-improvement and avoiding gossip; it does not teach withdrawal from society.",
+      "explanation": "Distinguishes mindfulness from isolation, the misconception the chapter's explanation warns against."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A Muslim has owned wealth above the Nisab for eleven lunar months. According to the conditions of Zakat given in the chapter, what is still outstanding before Zakat becomes payable?",
+      "options": [
+        "Nothing, because Zakat is due as soon as Nisab is reached",
+        "The wealth must complete one full lunar year (Hawl)",
+        "The wealth must be held for two full years",
+        "The owner must first complete a month of fasting"
+      ],
+      "correctAnswer": "(b) The wealth must complete one full lunar year (Hawl)",
+      "answer": "Zakat becomes obligatory only when a Muslim who is free possesses wealth above the Nisab and has held it for one lunar year, called the Hawl. The rate given in the chapter is 2.5% of eligible wealth, distributed to the eight categories mentioned in the Quran.",
+      "explanation": "Applies the Hawl condition to a near-miss case; students often confuse reaching the Nisab with completing the year."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A young man begins praying five times a day and reciting the Quran, but within a few weeks he abandons both. Which concept from the chapter does his behaviour most directly contradict?",
+      "options": [
+        "Adl",
+        "Istiqamat",
+        "Huqooq-ul-Ibad",
+        "Khalifah"
+      ],
+      "correctAnswer": "(b) Istiqamat",
+      "answer": "Istiqamat means remaining firm and consistent on the right path in faith, worship and moral conduct. The Quran commands, 'So remain steadfast as you have been commanded' (11:112), and the Prophet (PBUH) advised, 'Say I believe in Allah and then remain steadfast.' Abandoning good deeds after beginning them is the opposite of this consistency.",
+      "explanation": "Applies the definition of Istiqamat to a situation; it is active consistency, not only patience in hardship, which is the common misconception."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "Which of these achievements belongs to the Abbasid period rather than the Umayyad period?",
+      "options": [
+        "Building the Dome of the Rock in Jerusalem",
+        "Establishing the House of Wisdom (Bayt-ul-Hikmah) in Baghdad",
+        "Conquering Sindh under Muhammad bin Qasim",
+        "Making Arabic the official language of the empire"
+      ],
+      "correctAnswer": "(b) Establishing the House of Wisdom (Bayt-ul-Hikmah) in Baghdad",
+      "answer": "The House of Wisdom in Baghdad was a major centre of learning and translation during the Abbasid period, which the chapter calls the Islamic Golden Age. The Dome of the Rock, the conquest of Sindh in 712 CE and the adoption of Arabic as the official language are all listed as Umayyad achievements.",
+      "explanation": "Requires sorting achievements by dynasty; the chapter presents the two lists separately, so mixing them is a common error."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "The Ottoman conquest of Constantinople in 1453 is credited to which ruler?",
+      "options": [
+        "Osman I",
+        "Suleiman the Magnificent",
+        "Mehmed II (Al-Fatih)",
+        "Selim I"
+      ],
+      "correctAnswer": "(c) Mehmed II (Al-Fatih)",
+      "answer": "Constantinople was conquered in 1453 by Mehmed II, known as Al-Fatih, and the conquest ended the Byzantine Empire. The chapter names Osman I as the founder of the Ottoman dynasty and Suleiman the Magnificent as the lawgiving ruler whose reign is remembered for codified laws.",
+      "explanation": "Tests association of the 1453 conquest with the ruler; Osman I is the common trap because the dynasty carries his name."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "Why did Hazrat Uthman (RA) order standard copies of the Quran to be prepared, and how did he ensure that one text would be used?",
+      "answer": "As Islam spread to non-Arab lands, differences in recitation emerged among Muslims. Hazrat Uthman (RA) therefore ordered standard copies (Mushaf-e-Uthmani) to be prepared based on the Quraysh dialect and sent them to major cities such as Makkah, Madinah, Kufa, Basra, Damascus and Egypt. Other versions were burned so that the community would follow a single, uniform text.",
+      "explanation": "Tests the reason for Uthman's standardization and its method; a common mistake is to confuse it with the earlier compilation of the Suhuf under Hazrat Abu Bakr (RA)."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "What does Ayat-ul-Kursi teach about Allah, and what practice does the chapter attach to reciting it?",
+      "answer": "Ayat-ul-Kursi is verse 255 of Surah Al-Baqarah. It describes Allah's absolute sovereignty, knowledge and power, and the Prophet (PBUH) called it the greatest verse in the Quran. The chapter states that reciting it provides protection and that it is recommended after every prayer and before sleeping.",
+      "explanation": "Links the content of the verse with the devotional practice attached to it; students often recall the verse number but not what it teaches."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "The Hadith 'None of you truly believes until he loves for his brother what he loves for himself' is treated as a statement about faith, not merely about good manners. Explain why.",
+      "answer": "The Hadith, narrated by Anas bin Malik (RA), makes empathy a condition of complete faith: a believer must wish for his brother what he wishes for himself. Because it is phrased as 'none of you truly believes', indifference to others is presented as a defect in Iman rather than a minor social fault. The chapter says that this Hadith establishes the principle of universal brotherhood in Islam.",
+      "explanation": "Tests why the Hadith is placed among faith-related items; a common mistake is to read it as optional courtesy."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "Name the four angels mentioned in the chapter and state the duty assigned to each.",
+      "answer": "Jibreel brings revelation, Mikail manages provision, Izrael takes souls at death, and Israfil will blow the trumpet on the Day of Judgment. The chapter adds that angels are created from light (Noor) and never disobey Allah, and that other angels record deeds, protect humans and carry Allah's throne.",
+      "explanation": "Checks the specific duty attached to each named angel; students often mix up Mikail and Israfil."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "How did the Charter of Madinah (Misaq-e-Madinah) organise relations among the communities of Madinah?",
+      "answer": "The Charter of Madinah was a constitution that set out the rights and duties of all citizens, including Muslims, Jews and other tribes, so that the city became a multi-religious state with rights for all citizens. It worked alongside the brotherhood (Mu'akhaat) between the Muhajireen and the Ansar, a just legal system based on Quranic principles, and economic justice through Zakat and the prohibition of interest (Riba). The system upheld equality before the law regardless of race, tribe or social status.",
+      "explanation": "Tests the pluralistic character of the Charter rather than its wording; a common error is to describe it as a purely Muslim document."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "The chapter says that violations of Huqooq-ul-Ibad are treated more seriously than violations of Huqooq-ullah. Explain this teaching with examples.",
+      "answer": "Huqooq-ul-Ibad are the rights of people, such as the rights of parents, children, spouses, neighbours, orphans, the poor and employees. The Prophet (PBUH) taught that these rights are even more serious than the rights of Allah, because Allah may forgive violations of His own rights, but He does not forgive violations of people's rights until the person concerned forgives. Examples include treating parents with kindness, bringing up children fairly, not harming neighbours, protecting orphans' wealth and paying employees fairly.",
+      "explanation": "Tests the reasoning behind the priority given to people's rights; a common mistake is to assume that worship alone compensates for injustice."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "Show how a Muslim's duties towards Allah, himself, his family and society are connected rather than separate.",
+      "answer": "The chapter lists duties towards Allah (worship, obedience, gratitude and trust in Him), towards oneself (self-improvement, health, education and spiritual growth), towards family (care, guidance, financial support and love) and towards society (justice, charity, enjoining good and forbidding evil), as well as stewardship of the environment. These responsibilities are interconnected, so fulfilling one often helps fulfil others, and a Muslim is accountable for all of them on the Day of Judgment.",
+      "explanation": "Tests the integrated view of responsibility in the chapter; students often treat worship and social duty as unrelated compartments."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "Compare the main reasons for the decline of the Umayyad and the Abbasid dynasties.",
+      "answer": "The Umayyads (661-750 CE, capital Damascus) fell because hereditary rule departed from the Rashideen model, tribal favouritism placed Arabs above non-Arab Muslims, several groups including the Abbasids opposed them, and internal divisions and weak later rulers weakened the state; the Abbasid revolution of 750 CE ended their rule in the east, though one branch survived in Spain until 1031 CE. The Abbasids (750-1258 CE, capital Baghdad) declined through internal divisions and weak caliphs and the rise of independent dynasties, and their caliphate ended when Hulagu Khan destroyed Baghdad in 1258 CE. In short, the Umayyads were overthrown by an internal revolt, while the Abbasids were finally destroyed by an outside invasion.",
+      "explanation": "Tests comparison rather than recall of one dynasty; a common mistake is to give the same causes for both declines."
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+ "subjectId": "cs_xi",
+ "grade": "class_xi",
+ "subject": "Computer Science",
+ "dataFile": "/data/class_xi_cs.json",
+ "totalChapters": 6,
+ "totalQuestionsSolved": 178,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Computer Systems",
+   "totalQuestions": 33,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 — MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 — Fill in the Blanks",
+     "count": 5
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 — Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX1D",
+     "name": "Exercise 1 — Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "EX1E",
+     "name": "Exercise 1 — Activities",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "A digital signal has:",
+     "options": [
+      "Infinite values",
+      "Only two values",
+      "Three values",
+      "Ten values"
+     ],
+     "answer": "(b) Only two values"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "An ____________ gate gives output 1 only when both the inputs are same.",
+     "answer": "XNOR (Exclusive-NOR) gate"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1C",
+     "question": "Define digital logic and give two examples of digital devices.",
+     "answer": "Digital logic is the branch of electronics that processes information represented by discrete binary values (0 and 1) using logic gates and Boolean algebra. Examples of digital devices: a computer (laptop/desktop) and a smartphone. Other valid examples: digital watch, calculator, digital camera, smart TV."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1D",
+     "question": "Explain all seven logic gates with their symbols, Boolean expressions, and truth tables.",
+     "answer": "1. AND gate — Boolean expression Y = A·B. Output is 1 only when both inputs are 1. Truth table (inputs A B → Y): 00→0, 01→0, 10→0, 11→1. Symbol: a D-shaped body with two inputs. 2. OR gate — Y = A + B. Output is 1 when at least one input is 1. Truth table: 00→0, 01→1, 10→1, 11→1. Symbol: a curved shield with two inputs. 3. NOT gate (inverter) — Y = A′. Output is the complement of the input. Truth table: 0→1, 1→0. Symbol: a triangle with a small circle (bubble) at the output. 4. NAND gate — Y = …"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Computational Thinking & Algorithm",
+   "totalQuestions": 28,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 — MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 — Fill in the Blanks",
+     "count": 5
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 — Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX2D",
+     "name": "Exercise 2 — Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "EX2E",
+     "name": "Exercise 2 — Activities",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "Which strategy involves ignoring the brand of a kettle when learning how to make tea?",
+     "options": [
+      "Decomposition",
+      "Pattern Recognition",
+      "Abstraction",
+      "Sorting"
+     ],
+     "answer": "(c) Abstraction"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "____________ is a step-by-step logical procedure to solve a problem.",
+     "answer": "Algorithm"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2C",
+     "question": "Define pattern recognition.",
+     "answer": "Pattern recognition is the computational-thinking skill of identifying similarities, regularities or repeated structures in problems and data, so that a solution found for one case can be reused for the others. Example: noticing that every student record has the same fields (name, roll number, marks) lets one table structure serve for all records; recognizing that a series of numbers grows by a constant difference suggests a loop with a step."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2D",
+     "question": "What is the difference between an algorithm and pseudocode?",
+     "answer": "An algorithm is the abstract, language-independent solution: a finite ordered list of unambiguous steps that solves a problem. It states the logic, e.g. \"repeat for each element: if it equals the target, report its position\". Pseudocode is a written representation of that algorithm using structured English and programming-like keywords (IF, WHILE, FOR, INPUT, OUTPUT). It is closer to code and easier to translate, but it still ignores the syntax of any particular language. Example algorithm for …"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Programming Fundamentals",
+   "totalQuestions": 28,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 — MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 — Fill in the Blanks",
+     "count": 5
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 — Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX3D",
+     "name": "Exercise 3 — Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "EX3E",
+     "name": "Exercise 3 — Activities",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "Which is the correct statement to insert Comments in Python code?",
+     "options": [
+      "// This is comment",
+      "/* This is comment*/",
+      "# This is comment",
+      "-- This is comment"
+     ],
+     "answer": "(c) # This is comment"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "Remarks or notes added for the developer in the source code are called ____________.",
+     "answer": "comments"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3C",
+     "question": "What is a selection statement? Differentiate between if, elif, and else with an example.",
+     "answer": "A selection statement chooses which block of code to execute based on a condition. Python's selection statements are if, if-else and if-elif-else. if runs its block only when the condition is true. elif is checked only when all previous conditions were false; any number of elif branches may follow. else runs when none of the above conditions is true; it has no condition of its own. Example: marks = int(input(\"Marks: \")) if marks >= 80: print(\"A\") elif marks >= 60: print(\"B\") else: print(\"C\")"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3D",
+     "question": "What are control structures in Python? Explain Sequence, Selection (if, if-else, if-elif-else, Nested if), and Repetition (for loop, while loop, Nested loop) with syntax and code examples for each.",
+     "answer": "Control structures determine the order in which statements execute. Python has three: sequence, selection and repetition. 1. Sequence — statements run top to bottom. a = 5 b = 3 print(a + b) # 8 2. Selection — choose a block by condition. if condition: block if-else: if marks >= 40: print(\"Pass\") else: print(\"Fail\") if-elif-else: if marks >= 80: print(\"A\") elif marks >= 60: print(\"B\") else: print(\"C\") Nested if: if age >= 18: if citizen: print(\"Eligible to vote\") 3. Repetition — repeat a block.…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Data and Analysis",
+   "totalQuestions": 28,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 — MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 — Fill in the Blanks",
+     "count": 5
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 — Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX4D",
+     "name": "Exercise 4 — Detailed Questions",
+     "count": 3
+    },
+    {
+     "code": "EX4E",
+     "name": "Exercise 4 — Activities",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "Which of the following is a DBMS?",
+     "options": [
+      "MS Word",
+      "MS Excel",
+      "MS Access",
+      "MS Paint"
+     ],
+     "answer": "(c) MS Access"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "In a relational database, a ____________ key is used to establish a link between two tables by referring to the primary key of another table.",
+     "answer": "foreign"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4C",
+     "question": "Differentiate between a field and a record.",
+     "answer": "A field is a single column of a table: one attribute of the entity, with a defined data type (e.g. StudentName or Marks). It describes WHAT kind of data is stored. A record is a single row of a table: one complete entity instance, containing one value for each field (e.g. one student's name, roll number, class and marks). So a field is a property across many records, while a record is one item across many fields."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4D",
+     "question": "Define data and information with examples. Also explain the concept of a database and its advantages.",
+     "answer": "Data are raw, unprocessed facts and figures without context: 42, 75, \"Ali\", 2026-10-25. Information is data that has been processed, organized and interpreted so it has meaning: \"Ali scored 75 out of 100 in 2026\" or \"average marks = 68%\". Information supports decisions. Example: the individual marks 60, 70, 80 are data; the average 70 and the statement \"the class average is 70\" are information. A database is an organized collection of related data stored so that it can be accessed, managed and …"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Applications and Impacts of Computing",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 — MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 — Fill in the Blanks",
+     "count": 5
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 — Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX5D",
+     "name": "Exercise 5 — Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "EX5E",
+     "name": "Exercise 5 — Activities",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "A smartwatch records heart rate and sends it to a mobile phone. Which technology is mainly used here?",
+     "options": [
+      "Word Processing",
+      "Internet of Things",
+      "Printing Technology",
+      "Analog Technology"
+     ],
+     "answer": "(b) Internet of Things"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "A ____________ detects changes such as temperature, movement, light, or soil moisture.",
+     "answer": "sensor"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5C",
+     "question": "How does Artificial Intelligence help a mobile phone recognize a user's face?",
+     "answer": "The phone's camera captures the face, and an AI model trained on many face images converts the image into a mathematical pattern (facial features/embeddings). It compares that pattern with the stored pattern of the authorized user and accepts the match above a confidence threshold. The model also adapts to changes such as glasses or a beard. Liveness checks (blink, depth) help prevent a photograph from unlocking the phone."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5D",
+     "question": "Explain how IoT components work together in a smart irrigation system for a farmer in Sindh. Include sensors, actuators, connectivity, data processing, and user interface in your answer.",
+     "answer": "A smart irrigation system decides when and how much to water based on measurements rather than a fixed timetable. 1. Sensors — soil-moisture sensors placed in the field measure water content; temperature and humidity sensors measure evaporation conditions. They send readings continuously. 2. Connectivity — the controller sends the readings over a mobile network (GSM/4G) or Wi-Fi/LoRa to a cloud service. This lets the farmer monitor fields that are far from home. 3. Data processing — the cloud/c…"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Digital Literacy",
+   "totalQuestions": 29,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 — MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 — Fill in the Blanks",
+     "count": 5
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 — Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX6D",
+     "name": "Exercise 6 — Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "EX6E",
+     "name": "Exercise 6 — Activities",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "Which of the following best describes digital literacy?",
+     "options": [
+      "The ability to type quickly using a keyboard",
+      "The ability to use digital tools to find, evaluate, create, and communicate information responsibly",
+      "The ability to install software on a computer",
+      "The ability to use social media for entertainment"
+     ],
+     "answer": "(b) The ability to use digital tools to find, evaluate, create, and communicate information responsibly"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "A well-defined ____________ helps a student choose suitable data-collection methods and stay focused during research.",
+     "answer": "research question"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6C",
+     "question": "What is primary data? Give one example.",
+     "answer": "Primary data is original, first-hand data collected by the researcher specifically for the current study, using methods such as surveys, interviews, observations or experiments. Example: a student prepares a questionnaire and collects answers from 30 classmates about their daily study hours. Those responses are primary data because the student collected them directly."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6D",
+     "question": "Explain the concept of digital literacy. Why is it necessary for students in modern education?",
+     "answer": "Digital literacy is the ability to use digital tools and networks to find, evaluate, create, manage and communicate information responsibly and safely. It combines technical skills (using devices and software) with critical thinking (judging the reliability of information) and ethical behaviour (privacy, consent, citation, respectful communication). It includes: • finding information with effective search strategies; • evaluating sources for authority, accuracy, currency and bias; • creating co…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

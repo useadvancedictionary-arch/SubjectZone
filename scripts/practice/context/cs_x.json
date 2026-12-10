@@ -1,0 +1,347 @@
+{
+ "subjectId": "cs_x",
+ "grade": "class_x",
+ "subject": "Computer Science",
+ "dataFile": "/data/class_x_cs.json",
+ "totalChapters": 7,
+ "totalQuestionsSolved": 157,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Problem Solving and Algorithm Designing",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Lab Activities",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "To \"bake a cake\" is an example of:",
+     "options": [
+      "problem",
+      "strategy",
+      "algorithm",
+      "solution"
+     ],
+     "answer": "(c) algorithm"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "Describe the steps involved in problem solving.",
+     "answer": "The steps involved in problem solving are: (1) Identify and understand the problem, (2) Analyze the problem and break it into smaller parts, (3) Develop a plan/algorithm to solve it, (4) Implement the solution (write code), (5) Test and verify the solution, (6) Document and maintain the solution."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1C",
+     "question": "Design an algorithm to find the greater number by taking two numbers as input.",
+     "answer": "Algorithm: Step 1: Start Step 2: Read two numbers A and B Step 3: If A > B, then print \"A is greater\" Step 4: Else if B > A, then print \"B is greater\" Step 5: Else print \"Both numbers are equal\" Step 6: End"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Basics of Programming in C++",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 Lab Activities",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "A computer program is a collection of:",
+     "options": [
+      "Tasks",
+      "Instructions",
+      "Computers",
+      "Programmers"
+     ],
+     "answer": "(b) Instructions"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "What is computer program?",
+     "answer": "A computer program is a set of instructions written in a programming language that tells a computer what tasks to perform and how to perform them. These instructions are executed by the computer's processor to accomplish a specific goal or solve a problem."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2C",
+     "question": "In groups, students should learn to download, install and configure Dev C++.",
+     "answer": "Steps to download, install and configure Dev C++: (1) Visit the official Dev C++ website or a trusted source. (2) Download the latest version of Dev C++ installer. (3) Run the installer and follow the installation wizard. (4) Choose installation directory. (5) After installation, launch Dev C++. (6) Configure compiler settings if needed. (7) Create a new source file and write a simple \"Hello World\" program to verify installation."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Input/Output Handling in C++",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Lab Activities",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "The C++ header file ____________ contains function prototype for the standard Input and Output functions.",
+     "options": [
+      "<iomain.h>",
+      "<iostream>",
+      "<fstream.h>",
+      "<cstdio.h>"
+     ],
+     "answer": "(b) <iostream>"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "Use \\a and \\r both escape sequences in a program.",
+     "answer": "#include <iostream> using namespace std; int main() { cout << \"\\a\"; // produces a beep sound cout << \"\\r\"; // returns cursor to beginning of line cout << \"Hello\"; return 0; } \\a produces an alert/beep sound. \\r (carriage return) moves the cursor to the beginning of the current line without advancing to the next line."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3C",
+     "question": "Develop programs for manipulating the following formulas: (1) Calculating Speed of an Object: s=d/t, (2) Newton's second law of motion: F=ma, (3) Calculating acceleration: a=(vf-vi)/t, (4) Area of Triangle: a=½bh, (5) Convert the Celsius to Fahrenheit: F=(c*1.8)+32.",
+     "answer": "#include <iostream> using namespace std; int main() { // 1. Speed float d, t; cout << \"Enter distance: \"; cin >> d; cout << \"Enter time: \"; cin >> t; cout << \"Speed = \" << d/t << endl; // 2. Force float m, a; cout << \"Enter mass: \"; cin >> m; cout << \"Enter acceleration: \"; cin >> a; cout << \"Force = \" << m*a << endl; // 3. Acceleration float vf, vi; cout << \"Enter final velocity: \"; cin >> vf; cout << \"Enter initial velocity: \"; cin >> vi; cout << \"Enter time: \"; cin >> t; cout << \"Acceleratio…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Control Structure",
+   "totalQuestions": 28,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Lab Activities",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "Loop within a loop is called _______ loop.",
+     "options": [
+      "inner",
+      "outer",
+      "enclosed",
+      "nested"
+     ],
+     "answer": "(d) nested"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "What is the purpose of \"default\" statement in C++?",
+     "answer": "The default statement in a switch statement provides a fallback option when none of the case values match the switch expression. It is optional but recommended for handling unexpected values. It works like the else in an if-else chain."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4C",
+     "question": "Write a program that takes a number as input and print whether it is odd or even.",
+     "answer": "#include <iostream> using namespace std; int main() { int num; cout << \"Enter a number: \"; cin >> num; if (num % 2 == 0) cout << num << \" is even\" << endl; else cout << num << \" is odd\" << endl; return 0; }"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Functions",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 8
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Lab Activities",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "The functions that are defined by the programmer are called:",
+     "options": [
+      "Built-In function",
+      "User-defined-function",
+      "Subfunction",
+      "Function"
+     ],
+     "answer": "(b) User-defined-function"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "Differentiate between function declaration and function definition.",
+     "answer": "Function declaration (prototype) specifies the function's name, return type, and parameter types without the body. It ends with a semicolon. Example: void Table(void); Function definition includes the complete function body with the actual code. Example: void Table(void) { /* code */ } Declaration tells the compiler the function exists; definition provides the implementation."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5C",
+     "question": "Write a program on the following given series by using For loop: 0, 5, 10, 15, 20, 25, 30, 35. Apply the technique (no return value and no pass parameters) in program.",
+     "answer": "#include <iostream> using namespace std; void printSeries() { for (int i = 0; i <= 35; i += 5) { cout << i << \" \"; } cout << endl; } int main() { printSeries(); return 0; } Output: 0 5 10 15 20 25 30 35"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Digital Logic and Design",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 Lab Activities",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "The universal gate is __________.",
+     "options": [
+      "NAND Gate",
+      "AND Gate",
+      "OR Gate",
+      "None of these"
+     ],
+     "answer": "(a) NAND Gate"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "Explain all basic logic gates and their operations.",
+     "answer": "Basic logic gates: (1) AND gate: outputs 1 only when ALL inputs are 1. Boolean: Y = A.B. (2) OR gate: outputs 1 when ANY input is 1. Boolean: Y = A+B. (3) NOT gate (Inverter): outputs the complement of input. Boolean: Y = . (4) NAND gate: AND followed by NOT. Y = (A.B)̄. (5) NOR gate: OR followed by NOT. Y = (A+B)̄. (6) XOR gate: outputs 1 when inputs are different. Y = A⊕B."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6C",
+     "question": "Draw a Logic Circuit of 10th Law of Boolean Algebra.",
+     "answer": "The 10th law of Boolean Algebra (De Morgan's Theorem): (A+B)̄ = Ā.B̄ and (A.B)̄ = Ā+B̄. Circuit for (A+B)̄ = Ā.B̄: - Left side: A and B go into OR gate, output goes through NOT gate → (A+B)̄ - Right side: A goes through NOT gate → Ā, B goes through NOT gate → B̄, both go into AND gate → Ā.B̄ - Both sides produce the same output, proving the theorem."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Introduction to Scratch",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 Lab Activities",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "The feature of Scratch is __________.",
+     "options": [
+      "It is a visual",
+      "Its free forever",
+      "No need to remember codes",
+      "All of above"
+     ],
+     "answer": "(d) All of above"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7B",
+     "question": "Explain the following: (i) Script, (ii) Sprite, (iii) Backdrop.",
+     "answer": "(i) Script: A script is a set of code blocks (instructions) attached to a Sprite that tells it what to do. Scripts are created by dragging and connecting blocks from the Block Palette in the Script Area. (ii) Sprite: A sprite is a character or object in Scratch that can move, look different, and make sounds on the Stage. Sprites are the actors in a Scratch program. (iii) Backdrop: A backdrop is the background image of the Stage. It sets the scene for the program. Multiple backdrops can be used …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7C",
+     "question": "Divide the class into groups. Make two sprite using photos of two students and write scripts for them to do an activity of your choice. Use your imagination to make them do actions by using motion and control blocks.",
+     "answer": "Steps: (1) Take or select photos of two students. (2) In Scratch, delete the default cat sprite. (3) Upload both photos as new sprites using \"Upload Sprite\" button. (4) For each sprite, create a script using Motion blocks (move, turn, glide, go to x,y) and Control blocks (forever, repeat, if-then, wait). (5) Example activity: Two students dancing — use motion blocks to move sprites around the stage, control blocks to coordinate timing, and looks blocks to change costumes."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

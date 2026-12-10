@@ -1,0 +1,424 @@
+{
+ "subjectId": "cs_ix",
+ "grade": "class_ix",
+ "subject": "Computer Science",
+ "dataFile": "/data/class_ix_cs.json",
+ "totalChapters": 7,
+ "totalQuestionsSolved": 220,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Fundamentals of Computer",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Match the Columns",
+     "count": 7
+    },
+    {
+     "code": "EX1D",
+     "name": "Exercise 1 Activities",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "The device that converts hard copy into soft copy is:",
+     "options": [
+      "printer",
+      "plotter",
+      "scanner",
+      "barcode reader"
+     ],
+     "answer": "(c) scanner"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "Discuss the use of computer in any two fields of life.",
+     "answer": "Computers are used in almost every field of life. Two important fields are: • Education: computers help in teaching and learning through e-learning software, multimedia presentations, online classes, research, and preparing assignments and reports. • Business: computers are used for accounting, payroll, inventory, billing, e-commerce, email communication and maintaining records of customers and employees. Other fields include health, banking, engineering, transport and entertainment."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1C",
+     "question": "Match the columns: (i) ALU",
+     "answer": "(d) Perform arithmetic and logical operations"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1D",
+     "question": "Develop a timeline for major innovations in computer evolution.",
+     "answer": "Timeline of major innovations: • c. 3000 BC — Abacus (first calculating device). • 1617 — Napier's bones (logarithms). • 1642 — Pascaline (Pascal's adding machine). • 1837 — Analytical Engine (Charles Babbage; \"Father of the Computer\"). • 1890 — Hollerith punched-card tabulating machine. • 1946 — ENIAC, the first general-purpose electronic computer (vacuum tubes). • 1956 — Transistor computers (second generation). • 1964 — Integrated Circuit (IC) computers (third generation). • 1971 — Intel 400…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Fundamentals of Operating System",
+   "totalQuestions": 31,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 9
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 Match the Columns",
+     "count": 6
+    },
+    {
+     "code": "EX2D",
+     "name": "Exercise 2 Activities",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "The software which performs all basic tasks is:",
+     "options": [
+      "antivirus",
+      "start menu",
+      "operating system",
+      "office automation"
+     ],
+     "answer": "(c) operating system"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "Define Operating System. Give three examples of operating systems.",
+     "answer": "An operating system (OS) is system software that manages all the hardware and software resources of a computer and provides an interface between the user and the computer. It controls the processor, memory, files and input/output devices. Examples: Microsoft Windows, Linux, macOS (also Android and iOS for mobile devices)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2C",
+     "question": "Match the columns: (i) CLI",
+     "answer": "(f) Interface"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2D",
+     "question": "Teacher should demonstrate installation process of: Windows Operating System, Microsoft Office and any free antivirus software.",
+     "answer": "General installation steps (same for all three programs): 1. Insert the installation DVD or run the downloaded setup/ISO file. 2. If a licence/key is required, enter the product key. 3. Accept the licence agreement. 4. Choose the installation type (e.g., \"Custom\" for Windows) and select the drive/partition. 5. Follow the on-screen instructions and wait while files are copied. 6. Restart the computer if asked, then activate the product and install updates."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Office Automation",
+   "totalQuestions": 35,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 12
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Match the Columns",
+     "count": 6
+    },
+    {
+     "code": "EX3D",
+     "name": "Exercise 3 Activities",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "Which chart will be suitable to show the share of three partners in a business?",
+     "options": [
+      "line chart",
+      "bar chart",
+      "area chart",
+      "pie chart"
+     ],
+     "answer": "(d) pie chart"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "What is a word processor? Write any three applications of a word processor.",
+     "answer": "A word processor is application software used to create, edit, format, save and print text documents. Three applications: 1. Creating and formatting documents such as letters, reports and assignments. 2. Inserting tables, pictures, charts and page decorations (watermarks, borders, page colour). 3. Writing and printing mail-merge letters, résumés and newsletters."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3C",
+     "question": "Match the columns: (i) Wrap Text",
+     "answer": "(b) allows to arrange text around an image"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3D",
+     "question": "Compose a document in MS Word and apply Watermark, Page Color and Page Border.",
+     "answer": "Steps: 1. Open MS Word and type the text of the document. 2. Watermark: Design → Watermark → choose a preset (e.g., DRAFT/CONFIDENTIAL) or Custom Watermark to add your own text/picture. 3. Page Color: Design → Page Color → choose a colour from the palette. 4. Page Border: Design → Page Borders → in the Borders and Shading dialog select the border style, colour, width and apply to the whole document → OK."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Data Communication and Computer Networks",
+   "totalQuestions": 33,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Match the Columns",
+     "count": 6
+    },
+    {
+     "code": "EX4D",
+     "name": "Exercise 4 Activities",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "Wired Media is also called:",
+     "options": [
+      "targeted media",
+      "directed media",
+      "guided media",
+      "unguided media"
+     ],
+     "answer": "(c) guided media"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "List the properties of a good communication system. Explain any one.",
+     "answer": "Properties of a good communication system: 1. Delivery — data must reach the correct destination and user. 2. Accuracy — data must be delivered without errors. 3. Reliability — the system must work consistently. 4. Timeliness — data must arrive on time. 5. Jitter control — variation in delay must be kept within limits. • Accuracy: the system must deliver the data exactly as it was sent. If the received data differs from the sent data (because of noise, distortion or attenuation), the communicat…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4C",
+     "question": "Match the columns: (i) Parts of an IPV4 address",
+     "answer": "(b) Network and Host"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4D",
+     "question": "APSTNDP are the first characters of OSI Model's Layers. Make a sentence of seven words where each word starts with each character.",
+     "answer": "The seven OSI layers are: Application, Presentation, Session, Transport, Network, Data Link, Physical → A-P-S-T-N-D-P. A sample sentence (each word starting with A P S T N D P): \"All People Seem To Need Data Processing.\""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Computer Security and Ethics",
+   "totalQuestions": 31,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Match the Columns",
+     "count": 6
+    },
+    {
+     "code": "EX5D",
+     "name": "Exercise 5 Activities",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "The broad term that encompasses different harmful software is:",
+     "options": [
+      "Virus",
+      "Malware",
+      "Adware",
+      "Spyware"
+     ],
+     "answer": "(b) Malware"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "Why is computer security important? Write any three reasons.",
+     "answer": "Computer security is important because: 1. It protects valuable data and information from theft, loss or damage. 2. It prevents unauthorised access to our computer, accounts and network. 3. It protects our privacy and financial information (passwords, banking details) and keeps the system free from viruses and malware so that work can continue safely."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5C",
+     "question": "Match the columns: (i) Presenting someone's ideas as your own without acknowledging the author",
+     "answer": "(f) Plagiarism"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5D",
+     "question": "Organize a poster exhibition in which students suggest measures to use the computer and the internet safely. Topics: prevent viruses & malware; say no to cyber bullying and harassment; say no to piracy and plagiarism; how to cope with cyber crimes.",
+     "answer": "Task guidance — each group prepares a poster on one topic: • Prevent viruses and malware: use antivirus, update software, avoid suspicious links/attachments. • Say no to cyber bullying and harassment: be respectful online; block and report abusers. • Say no to piracy and plagiarism: buy legal software; always acknowledge sources. • How to cope with cyber crimes: save evidence, report to a trusted adult and to the authorities (helpline 9911)."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Web Development",
+   "totalQuestions": 27,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 Match the Columns",
+     "count": 6
+    },
+    {
+     "code": "EX6D",
+     "name": "Exercise 6 Activities",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "The service that is responsible for making websites publicly accessible through the internet is called:",
+     "options": [
+      "Web Server",
+      "Web Hosting",
+      "Web Site",
+      "Web Browser"
+     ],
+     "answer": "(b) Web Hosting"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "Differentiate between web hosting and web server.",
+     "answer": "• Web server: both the hardware (a powerful computer) and the software (e.g., Apache, IIS) that stores web pages and delivers them to users' browsers on request. • Web hosting: a service (provided by a hosting company) that provides space on a web server connected to the Internet so that a website becomes publicly accessible. In short: a web server is the machine/software, while web hosting is the paid service of storing your website on such a server."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6C",
+     "question": "Match the columns: (i) E-Commerce",
+     "answer": "(e) Business website"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6D",
+     "question": "Create three pages: home.html (title, heading \"Input and Output Devices\", unordered list with hyperlinks to inputs.html and outputs.html), inputs.html (title, table with names and 200-pixel images of input devices), outputs.html (same for output devices).",
+     "answer": "home.html: <html><head><title>Unit 6 – Activity – Home</title></head> <body> <h1>Input and Output Devices</h1> <ul> <li><a href=\"inputs.html\">Input Devices</a></li> <li><a href=\"outputs.html\">Output Devices</a></li> </ul> </body></html> inputs.html: <html><head><title>Unit 6 – Activity – Input Devices</title></head> <body> <table border=\"1\"> <tr><td>Keyboard</td><td><img src=\"keyboard.jpg\" width=\"200\"></td></tr> <tr><td>Mouse</td><td><img src=\"mouse.jpg\" width=\"200\"></td></tr> </table> </body><…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Introduction to Database System",
+   "totalQuestions": 31,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 Match the Columns",
+     "count": 7
+    },
+    {
+     "code": "EX7D",
+     "name": "Exercise 7 Activities",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "Which of the following Microsoft Office packages is a DBMS?",
+     "options": [
+      "MS-Word",
+      "MS-Excel",
+      "MS-Power Point",
+      "MS-Access"
+     ],
+     "answer": "(d) MS Access"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7B",
+     "question": "Why Database Management System is preferred over Flat File System?",
+     "answer": "A DBMS is preferred over a flat file system because it: 1. reduces data redundancy (duplication) by storing data in related tables; 2. avoids inconsistency, so the same data is not stored in many places; 3. allows data sharing among many users; 4. enforces data integrity, accuracy and security; 5. supports queries, reports and different views of the data; 6. makes updating and retrieving large data easy and reliable."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7C",
+     "question": "Match the columns: (i) Primary Key",
+     "answer": "(b) Always unique value in field"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7D",
+     "question": "Create few tables and practice adding, updating and deleting records in MS Access.",
+     "answer": "Steps: 1. Open MS Access and create a Blank Database. 2. Create → Table Design; add fields (e.g., Roll No, Name, Marks) with their data types and set a primary key. 3. Switch to Datasheet View. • Adding: type new data in the last empty row. • Updating: click in a cell and change its value. • Deleting: select the row (record) and press Delete (confirm the warning). 4. Save the table with a suitable name."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

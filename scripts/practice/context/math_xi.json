@@ -1,0 +1,760 @@
+{
+ "subjectId": "math_xi",
+ "grade": "class_xi",
+ "subject": "Mathematics",
+ "dataFile": "/data/class_xi_math.json",
+ "totalChapters": 12,
+ "totalQuestionsSolved": 1491,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Complex Numbers",
+   "totalQuestions": 159,
+   "sections": [
+    {
+     "code": "EX1.1",
+     "name": "Exercise 1.1",
+     "count": 46
+    },
+    {
+     "code": "EX1.2",
+     "name": "Exercise 1.2",
+     "count": 41
+    },
+    {
+     "code": "EX1.3",
+     "name": "Exercise 1.3",
+     "count": 15
+    },
+    {
+     "code": "REV1",
+     "name": "Review Exercise 1",
+     "count": 57
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX1.1",
+     "question": "Evaluate: i<sup>10</sup> · (−i<sup>12</sup>).",
+     "answer": "1"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1.2",
+     "question": "Let z₁ = 3 − 4i, z₂ = 4 + 5i and z₃ = −5 + 6i. Verify that addition of complex numbers is commutative.",
+     "answer": "Verified: z₁ + z₂ = z₂ + z₁ = 7 + i"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1.3",
+     "question": "Solve the simultaneous equations for w and z: 3z + (2 + i)w = 11 − i and (2 − i)z − w = −1 + i.",
+     "answer": "z = 1, w = 3 − 2i"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "REV1",
+     "question": "For any complex number z, |z| is equal to:",
+     "options": [
+      "|z̄|",
+      "|−z|",
+      "|−z̄|",
+      "All of these"
+     ],
+     "answer": "(d) All of these"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Matrices and Determinants",
+   "totalQuestions": 168,
+   "sections": [
+    {
+     "code": "EX2.1",
+     "name": "Exercise 2.1",
+     "count": 46
+    },
+    {
+     "code": "EX2.2",
+     "name": "Exercise 2.2",
+     "count": 19
+    },
+    {
+     "code": "EX2.3",
+     "name": "Exercise 2.3",
+     "count": 33
+    },
+    {
+     "code": "EX2.4",
+     "name": "Exercise 2.4",
+     "count": 12
+    },
+    {
+     "code": "EX2.5",
+     "name": "Exercise 2.5",
+     "count": 12
+    },
+    {
+     "code": "EX2.6",
+     "name": "Exercise 2.6",
+     "count": 12
+    },
+    {
+     "code": "REV2",
+     "name": "Review Exercise 2",
+     "count": 34
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX2.1",
+     "question": "Specify the type of the matrix [[√5,0,0],[0,−1/3,0],[0,0,2/5]].",
+     "answer": "Diagonal matrix."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.2",
+     "question": "If A = [[1+i,2,3i],[4i,5−i,2+3i],[0,5,1−i]] and B = [[2+i,3−i,4],[i,0,5−i],[6+i,2,2+3i]], find A + B. (I is the unit matrix of order 3.)",
+     "answer": "A + B = [[3+2i,5−i,4+3i],[5i,5−i,7+2i],[6+i,7,3+2i]]"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.3",
+     "question": "Evaluate the determinant |[[5,4,3],[3,−4,0],[2,3,1]]|.",
+     "answer": "19"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.4",
+     "question": "Let A = [[2,5,0],[3,4,6],[1,−5,1]]. Verify that |A| = |A<sup>t</sup>|.",
+     "answer": "|A| = |A<sup>t</sup>| = 83."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Vectors",
+   "totalQuestions": 160,
+   "sections": [
+    {
+     "code": "EX3.1",
+     "name": "Exercise 3.1",
+     "count": 44
+    },
+    {
+     "code": "EX3.2",
+     "name": "Exercise 3.2",
+     "count": 41
+    },
+    {
+     "code": "EX3.3",
+     "name": "Exercise 3.3",
+     "count": 8
+    },
+    {
+     "code": "EX3.4",
+     "name": "Exercise 3.4",
+     "count": 20
+    },
+    {
+     "code": "EX3.5",
+     "name": "Exercise 3.5",
+     "count": 11
+    },
+    {
+     "code": "EX3.6",
+     "name": "Exercise 3.6",
+     "count": 8
+    },
+    {
+     "code": "REV3",
+     "name": "Review Exercise 3",
+     "count": 28
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX3.1",
+     "question": "Classify the quantity Force as a scalar or a vector.",
+     "answer": "Vector."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.2",
+     "question": "Let u = i + 2j + k, v = 3i − 5j and w = −8i + 7j − 2k. Find 3u + 2v.",
+     "answer": "9i − 4j + 3k."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.3",
+     "question": "If a = −5i + 3j − 4k and b = 2i + 4j + 5k, verify that 0 + a = a + 0 = a.",
+     "answer": "0 + a = a + 0 = −5i + 3j − 4k = a."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.4",
+     "question": "If a = 2i + 3j + 5k, b = i − 2j − 3k and c = 5i + j − k, find a·b.",
+     "answer": "−19."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sequences and Series",
+   "totalQuestions": 181,
+   "sections": [
+    {
+     "code": "EX4.1",
+     "name": "Exercise 4.1",
+     "count": 18
+    },
+    {
+     "code": "EX4.2",
+     "name": "Exercise 4.2",
+     "count": 26
+    },
+    {
+     "code": "EX4.3",
+     "name": "Exercise 4.3",
+     "count": 12
+    },
+    {
+     "code": "EX4.4",
+     "name": "Exercise 4.4",
+     "count": 21
+    },
+    {
+     "code": "EX4.5",
+     "name": "Exercise 4.5",
+     "count": 12
+    },
+    {
+     "code": "EX4.6",
+     "name": "Exercise 4.6",
+     "count": 15
+    },
+    {
+     "code": "EX4.7",
+     "name": "Exercise 4.7",
+     "count": 25
+    },
+    {
+     "code": "EX4.8",
+     "name": "Exercise 4.8",
+     "count": 10
+    },
+    {
+     "code": "EX4.9",
+     "name": "Exercise 4.9",
+     "count": 15
+    },
+    {
+     "code": "REV4",
+     "name": "Review Exercise 4",
+     "count": 27
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX4.1",
+     "question": "Find the nth term (rule of formation) of the sequence: 2, 4, 6, ...",
+     "answer": "a<sub>n</sub> = 2n"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.2",
+     "question": "Find the indicated term of the A.P. 1, 5, 9, ... ; find a<sub>12</sub>.",
+     "answer": "a<sub>12</sub> = 45"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.3",
+     "question": "Find the arithmetic mean between 18 and 26.",
+     "answer": "A.M. = 22"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.4",
+     "question": "Sum the series 3 + 8 + 13 + ... to 16 terms.",
+     "answer": "S<sub>16</sub> = 648"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Miscellaneous Series",
+   "totalQuestions": 51,
+   "sections": [
+    {
+     "code": "EX5.1",
+     "name": "Exercise 5.1",
+     "count": 15
+    },
+    {
+     "code": "EX5.2",
+     "name": "Exercise 5.2",
+     "count": 10
+    },
+    {
+     "code": "EX5.3",
+     "name": "Exercise 5.3",
+     "count": 6
+    },
+    {
+     "code": "EX5.4",
+     "name": "Exercise 5.4",
+     "count": 8
+    },
+    {
+     "code": "REV5",
+     "name": "Review Exercise 5",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX5.1",
+     "question": "Sum the series up to the indicated terms: 1<sup>2</sup> + 2<sup>2</sup> + 3<sup>2</sup> + … + 10<sup>2</sup>.",
+     "answer": "385."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5.2",
+     "question": "Sum the series up to the indicated terms: 1·2 + 2·2<sup>2</sup> + 3·2<sup>3</sup> + 4·2<sup>4</sup> + … to 50 terms.",
+     "answer": "98·2<sup>50</sup> + 2."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5.3",
+     "question": "Find the sum of the series: 3 + 6 + 12 + 21 + 33 + … to n terms.",
+     "answer": "n(n<sup>2</sup> + 5)/2."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5.4",
+     "question": "Find the sum of the series: 1/(1·3) + 1/(3·5) + 1/(5·7) + … to n terms.",
+     "answer": "n/(2n + 1)."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Permutation, Combination and Probability",
+   "totalQuestions": 147,
+   "sections": [
+    {
+     "code": "EX6.1",
+     "name": "Exercise 6.1",
+     "count": 15
+    },
+    {
+     "code": "EX6.2",
+     "name": "Exercise 6.2",
+     "count": 39
+    },
+    {
+     "code": "EX6.3",
+     "name": "Exercise 6.3",
+     "count": 26
+    },
+    {
+     "code": "EX6.4",
+     "name": "Exercise 6.4",
+     "count": 40
+    },
+    {
+     "code": "REV6",
+     "name": "Review Exercise 6",
+     "count": 27
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX6.1",
+     "question": "Evaluate: 4!",
+     "answer": "24"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.2",
+     "question": "Evaluate: <sup>20</sup>P<sub>3</sub>",
+     "answer": "6840"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.3",
+     "question": "Evaluate: <sup>12</sup>C<sub>10</sub>",
+     "answer": "66"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.4",
+     "question": "Two fair coins are tossed. Find the probability of getting same faces.",
+     "answer": "1/2"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Mathematical Induction and Binomial Theorem",
+   "totalQuestions": 94,
+   "sections": [
+    {
+     "code": "EX7.1",
+     "name": "Exercise 7.1",
+     "count": 22
+    },
+    {
+     "code": "EX7.2",
+     "name": "Exercise 7.2",
+     "count": 31
+    },
+    {
+     "code": "EX7.3",
+     "name": "Exercise 7.3",
+     "count": 23
+    },
+    {
+     "code": "REV7",
+     "name": "Review Exercise 7",
+     "count": 18
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX7.1",
+     "question": "Prove by mathematical induction for every positive integer n: 1 + 3 + 5 + … + (2n − 1) = n².",
+     "answer": "Proof shown."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.2",
+     "question": "Expand by means of the binomial theorem: (a + b)<sup>8</sup>.",
+     "answer": "a<sup>8</sup> + 8a<sup>7</sup>b + 28a<sup>6</sup>b<sup>2</sup> + 56a<sup>5</sup>b<sup>3</sup> + 70a<sup>4</sup>b<sup>4</sup> + 56a<sup>3</sup>b<sup>5</sup> + 28a<sup>2</sup>b<sup>6</sup> + 8ab<sup>7</sup> + b<sup>8</sup>."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.3",
+     "question": "Find the first four terms in the expansion of ∛(8 − 16x).",
+     "answer": "2(1 − 2x/3 − 4x<sup>2</sup>/9 − 40x<sup>3</sup>/81 − …), i.e. 2 − 4x/3 − 8x<sup>2</sup>/9 − 80x<sup>3</sup>/81 − …"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "REV7",
+     "question": "The general term of the binomial expansion (a + x)<sup>n</sup>, where n ∈ ℕ, is:",
+     "options": [
+      "<sup>n</sup>C<sub>r</sub> a<sup>n</sup>x",
+      "<sup>n</sup>C<sub>r</sub> a<sup>n−r</sup>x<sup>r</sup>",
+      "<sup>n</sup>C<sub>r</sub> a<sup>r</sup>x<sup>n−r</sup>",
+      "<sup>n</sup>C<sub>r</sub> (ax)<sup>n−r</sup>"
+     ],
+     "answer": "(b) <sup>n</sup>C<sub>r</sub> a<sup>n−r</sup>x<sup>r</sup>"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Functions and Graphs",
+   "totalQuestions": 106,
+   "sections": [
+    {
+     "code": "EX8.1",
+     "name": "Exercise 8.1",
+     "count": 38
+    },
+    {
+     "code": "EX8.2",
+     "name": "Exercise 8.2",
+     "count": 26
+    },
+    {
+     "code": "EX8.3",
+     "name": "Exercise 8.3",
+     "count": 12
+    },
+    {
+     "code": "EX8.4",
+     "name": "Exercise 8.4",
+     "count": 10
+    },
+    {
+     "code": "REV8",
+     "name": "Review Exercise 8",
+     "count": 20
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX8.1",
+     "question": "Let X = {a, b, c} and Y = {1, 2, 3}. State whether or not the relation shown in figure (i) is a function from X to Y: a &rarr; 1, b has no image, c &rarr; 2.",
+     "answer": "Not a function."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.2",
+     "question": "If f(x) = &minus;5x + 1, find f<sup>&minus;1</sup>(36).",
+     "answer": "f<sup>&minus;1</sup>(36) = &minus;7."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.3",
+     "question": "Sketch the graph of y = 5x + 2.",
+     "answer": "Straight line with slope 5, y-intercept 2 and x-intercept &minus;2/5; it passes through (0, 2) and (&minus;0.4, 0). Domain &#8477;, range &#8477;."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.4",
+     "question": "Graphically find the points of intersection of the linear function f(x) = x + 7 with the coordinate axes.",
+     "answer": "P(&minus;7, 0) on the x-axis and Q(0, 7) on the y-axis."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Linear Programming",
+   "totalQuestions": 48,
+   "sections": [
+    {
+     "code": "EX9.1",
+     "name": "Exercise 9.1",
+     "count": 12
+    },
+    {
+     "code": "EX9.2",
+     "name": "Exercise 9.2",
+     "count": 6
+    },
+    {
+     "code": "EX9.3",
+     "name": "Exercise 9.3",
+     "count": 10
+    },
+    {
+     "code": "REV9",
+     "name": "Review Exercise 9",
+     "count": 20
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX9.1",
+     "question": "Solve the inequality 2x + 5 < 9, ∀ x ∈ ℝ, and represent the solution on the number line in each case.",
+     "answer": "x < 2, i.e. {x | x ∈ ℝ ∧ x < 2} = (−∞, 2)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.2",
+     "question": "Draw the graph of the system of linear inequalities 2x − 3y ≤ 8, 3x + 2y ≤ 10, x ≥ 0, y ≥ 0 and identify the feasible region and the corner points.",
+     "answer": "Feasible region: the triangle with corner points (0, 0), (0, 5) and (10/3, 0)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.3",
+     "question": "Solve the linear programming problem by the graphical method when x ≥ 0, y ≥ 0: Maximize Z(x, y) = 10x + 11y subject to 2x + 3y ≤ 8 and 6x + 3y ≤ 10.",
+     "answer": "Maximum Z = 92/3 ≈ 30.67 at (x, y) = (1/2, 7/3); corner points (0, 0), (0, 8/3), (1/2, 7/3), (5/3, 0)."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "REV9",
+     "question": "If 2x − 5 ≥ 3 then its solution set is ________, where x ∈ ℤ.",
+     "options": [
+      "{2, 3, 4, ...}",
+      "{4, 5, ...}",
+      "{2, 1, 0, ...}",
+      "{1, 0, −1, ...}"
+     ],
+     "answer": "(b) {4, 5, ...}"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Trigonometric Identities of Sum and Difference of Angles",
+   "totalQuestions": 124,
+   "sections": [
+    {
+     "code": "EX10.1",
+     "name": "Exercise 10.1",
+     "count": 35
+    },
+    {
+     "code": "EX10.2",
+     "name": "Exercise 10.2",
+     "count": 20
+    },
+    {
+     "code": "EX10.3",
+     "name": "Exercise 10.3",
+     "count": 33
+    },
+    {
+     "code": "EX10.4",
+     "name": "Exercise 10.4",
+     "count": 23
+    },
+    {
+     "code": "REV10",
+     "name": "Review Exercise 10",
+     "count": 13
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX10.1",
+     "question": "Prove that: cos(360° + θ) = cos θ.",
+     "answer": "cos(360° + θ) = cos θ."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.2",
+     "question": "Generate all allied angles if θ = 60°.",
+     "answer": "All angles of the form 90°n ± 60° (n ∈ ℤ): ±30°, ±60°, ±120°, ±150°, ±210°, ±240°, …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.3",
+     "question": "Prove the identity: sin 2θ/sin θ − cos 2θ/cos θ = sec θ.",
+     "answer": "The identity is true."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.4",
+     "question": "Express the following product as a sum or difference: 2 sin 6θ cos 3θ.",
+     "answer": "sin 9θ + sin 3θ"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Application of Trigonometry",
+   "totalQuestions": 100,
+   "sections": [
+    {
+     "code": "EX11.1",
+     "name": "Exercise 11.1",
+     "count": 13
+    },
+    {
+     "code": "EX11.2",
+     "name": "Exercise 11.2",
+     "count": 28
+    },
+    {
+     "code": "EX11.3",
+     "name": "Exercise 11.3",
+     "count": 12
+    },
+    {
+     "code": "EX11.4",
+     "name": "Exercise 11.4",
+     "count": 12
+    },
+    {
+     "code": "REV11",
+     "name": "Review Exercise 11",
+     "count": 35
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX11.1",
+     "question": "Solve the right angled triangle ABC in which γ = 90°, given a = 4 m, b = 3 m.",
+     "answer": "c = 5 m, α ≈ 53°8′, β ≈ 36°52′."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11.2",
+     "question": "Solve the triangle by using the law of sines: a = 70, b = 34, α = 79°.",
+     "answer": "β ≈ 28°29′, γ ≈ 72°31′, c ≈ 68.02."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11.3",
+     "question": "Find the area of triangle ABC when a = 8.6, b = 11.4, γ = 90°.",
+     "answer": "▲ = 49.02 square units."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11.4",
+     "question": "Find the values of R and r of ΔABC when a = 5 cm, b = 10 cm, c = 12 cm.",
+     "answer": "R ≈ 6.11 cm, r ≈ 1.82 cm."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Graphs of Trigonometric and Inverse Trigonometric Functions and Solution of Trigonometric Equations",
+   "totalQuestions": 153,
+   "sections": [
+    {
+     "code": "EX12.1",
+     "name": "Exercise 12.1",
+     "count": 30
+    },
+    {
+     "code": "EX12.2",
+     "name": "Exercise 12.2",
+     "count": 22
+    },
+    {
+     "code": "EX12.3",
+     "name": "Exercise 12.3",
+     "count": 16
+    },
+    {
+     "code": "EX12.4",
+     "name": "Exercise 12.4",
+     "count": 37
+    },
+    {
+     "code": "EX12.5",
+     "name": "Exercise 12.5",
+     "count": 18
+    },
+    {
+     "code": "REV12",
+     "name": "Review Exercise 12",
+     "count": 30
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX12.1",
+     "question": "Find the domain and range of the function 2 sin 3x.",
+     "answer": "Domain: ℝ; Range: [−2, 2]."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12.2",
+     "question": "Draw the graph of y = −sin x for 0 ≤ x ≤ 2π.",
+     "answer": "Period 2π, amplitude 1, domain [0, 2π], range [−1, 1]. The graph is the sine curve reflected in the x-axis: it starts at (0, 0), falls to (π/2, −1), returns to (π, 0), rises to (3π/2, 1) and ends at (2π, 0)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12.3",
+     "question": "Find the solution of sin x − 1/2 = 0 by using properties, when −π/2 ≤ x ≤ π/2.",
+     "answer": "General solution: x = π/6 + 2nπ or x = 5π/6 + 2nπ, n ∈ ℤ. In the printed interval [−π/2, π/2]: x = π/6."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12.4",
+     "question": "Without using a calculator, find the value of Sin⁻¹(1).",
+     "answer": "π/2."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

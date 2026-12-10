@@ -1,0 +1,676 @@
+{
+ "subjectId": "math_xii",
+ "grade": "class_xii",
+ "subject": "Mathematics",
+ "dataFile": "/data/class_xii_math.json",
+ "totalChapters": 12,
+ "totalQuestionsSolved": 489,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Symbolic Package: MAPLE",
+   "totalQuestions": 10,
+   "sections": [
+    {
+     "code": "EX1",
+     "name": "Exercise 1",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX1",
+     "question": "Expand the following expressions using the <b>expand</b> command in Maple: (i) (x + y)&sup3; (ii) cos(x + y) + sin(x &minus; y) (iii) (2a &minus; b)&sup2; + (a + 3b)&sup2; (iv) eˣ(x + y) &minus; eˣ(x &minus; y) (v) (x + 2)(x &minus; 3) (vi) sqrt(x + y)",
+     "answer": "(i) x&sup3; + 3x&sup2;y + 3xy&sup2; + y&sup3;<br>(ii) cos(x)cos(y) &minus; sin(x)sin(y) + sin(x)cos(y) &minus; cos(x)sin(y)<br>(iii) 5a&sup2; + 2ab + 10b&sup2;<br>(iv) 2eˣy<br>(v) x&sup2; &minus; x &minus; 6<br>(vi) &radic;(x + y) &mdash; unchanged"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Functions and Limits",
+   "totalQuestions": 46,
+   "sections": [
+    {
+     "code": "EX2.1",
+     "name": "Exercise 2.1",
+     "count": 7
+    },
+    {
+     "code": "EX2.2",
+     "name": "Exercise 2.2",
+     "count": 6
+    },
+    {
+     "code": "EX2.3",
+     "name": "Exercise 2.3",
+     "count": 8
+    },
+    {
+     "code": "EX2.4",
+     "name": "Exercise 2.4",
+     "count": 9
+    },
+    {
+     "code": "REV2",
+     "name": "Review Exercise 2",
+     "count": 16
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX2.1",
+     "question": "Identify the domain and range of the functions through the following graphs (figure below): (i) parabola y = x&sup2; with vertex at the origin, opening upward (ii) straight line y = x through the origin (iii) curve y = &radic;x starting at the origin (iv) curve y = 1/x&sup2; (two branches above the x-axis) (v) curve y = 1/x (branches in the first and third quadrants).",
+     "answer": "(i) Domain = &#8477;; Range = {y &isin; &#8477; : y &ge; 0}<br>(ii) Domain = &#8477;; Range = &#8477;<br>(iii) Domain = {x &isin; &#8477; : x &ge; 0}; Range = {y &isin; &#8477; : y &ge; 0}<br>(iv) Domain = {x &isin; &#8477; : x &ne; 0}; Range = {y &isin; &#8477; : y > 0}<br>(v) Domain = {x &isin; &#8477; : x &ne; 0}; Range = {y &isin; &#8477; : y &ne; 0}"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.2",
+     "question": "Which of the following are algebraic, exponential, logarithmic, trigonometric, inverse trigonometric, hyperbolic and inverse hyperbolic functions: (i) y = x&sup2; + 5x + 6 (ii) f(x) = tan&#8315;&sup1;x (iii) y = 2^(x+1) (iv) y = log&#8325;(x + 2) (v) f(x) = 3sin x (vi) y = a^(sin x) (vii) f(x) = (x&sup2; + 5x + 7)/(x + 9) (viii) f(x) = sin x / sec x (ix) y = log&#8345; sin x (x) f(x) = cosec&#831…",
+     "answer": "(i) algebraic<br>(ii) inverse trigonometric<br>(iii) exponential<br>(iv) logarithmic<br>(v) trigonometric<br>(vi) exponential<br>(vii) algebraic<br>(viii) trigonometric<br>(ix) logarithmic<br>(x) inverse trigonometric<br>(xi) trigonometric<br>(xii) algebraic<br>(xiii) hyperbolic<br>(xiv) logarithmic<br>(xv) inverse hyperbolic<br>(xvi) inverse trigonometric"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.3",
+     "question": "Solve the following: (i) [2, &infin;) &cup; (3, 5) (ii) [&minus;1, 1] &minus; (2, &infin;) (iii) (5, &infin;) &cap; (&minus;3, 6) (iv) [3, 5] &minus; (3, 5) (v) [1, 10] &cap; [3, 11] (vi) (&minus;&infin;, 5) &minus; (&minus;&infin;, 3)",
+     "answer": "(i) [2, &infin;)<br>(ii) [&minus;1, 1]<br>(iii) (5, 6)<br>(iv) {3, 5}<br>(v) [3, 10]<br>(vi) [3, 5)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.4",
+     "question": "Evaluate the following limits: (i) lim<sub>x&rarr;2&#8314;</sub> (x&minus;2)/|x&minus;2| (ii) lim<sub>x&rarr;1&#8315;</sub> (x&sup2;+2x&minus;3)/|x&minus;1| (iii) lim<sub>x&rarr;2</sub> (x&sup2;+4x&minus;12)/|x&minus;2|",
+     "answer": "(i) 1<br>(ii) &minus;4<br>(iii) does not exist"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Differentiation",
+   "totalQuestions": 47,
+   "sections": [
+    {
+     "code": "EX3.1",
+     "name": "Exercise 3.1",
+     "count": 4
+    },
+    {
+     "code": "EX3.2",
+     "name": "Exercise 3.2",
+     "count": 2
+    },
+    {
+     "code": "EX3.3",
+     "name": "Exercise 3.3",
+     "count": 6
+    },
+    {
+     "code": "EX3.4",
+     "name": "Exercise 3.4",
+     "count": 16
+    },
+    {
+     "code": "EX3.5",
+     "name": "Exercise 3.5",
+     "count": 5
+    },
+    {
+     "code": "EX3.6",
+     "name": "Exercise 3.6",
+     "count": 4
+    },
+    {
+     "code": "REV3",
+     "name": "Review Exercise 3",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX3.1",
+     "question": "Find the average rate of change of the function between the given values: (i) f(x) = x&sup2; + 4, a = 2, b = 2.3 (ii) f(x) = x&sup3; &minus; 4, a = 2, b = 2.3 (iii) f(x) = x&sup3; &minus; 8, a = 3, b = 2.5",
+     "answer": "(i) 4.3<br>(ii) 13.89<br>(iii) 22.75"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.2",
+     "question": "Find by definition (ab-initio) the derivatives of: (i) f(x) = 2x (ii) f(x) = 1 &minus; &radic;x (iii) f(x) = 1/&radic;x (iv) f(x) = 3 &minus; x&sup2; (v) f(x) = x(x+1) (vi) f(x) = x&sup2; &minus; 3 (vii) f(x) = x&sup3; + 5 (viii) f(x) = 4x&sup2; &minus; 3x (ix) f(x) = 1/(x+2) (x) f(x) = 3/(2x+5)",
+     "answer": "(i) 2<br>(ii) &minus;1/(2&radic;x)<br>(iii) &minus;1/(2x&radic;x)<br>(iv) &minus;2x<br>(v) 2x + 1<br>(vi) 2x<br>(vii) 3x&sup2;<br>(viii) 8x &minus; 3<br>(ix) &minus;1/(x+2)&sup2;<br>(x) &minus;6/(2x+5)&sup2;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.3",
+     "question": "Differentiate the following w.r.t. x: (i) 5x&#8309; (ii) (7/9)x&#8313; (iii) &minus;25x^(&minus;3/5) (iv) 124&radic;x (v) (1/22)x&sup2;&sup2; (vi) x^(&minus;100) (vii) 15&sup3;&radic;x (viii) 16&middot;&#8308;&radic;(x^(3/4)) (ix) &minus;4/x^(3/4) (x) 3/&sup3;&radic;(x&sup2;)",
+     "answer": "(i) 25x&#8308;<br>(ii) 7x&#8312;<br>(iii) 15x^(&minus;8/5)<br>(iv) 62/&radic;x<br>(v) x&sup2;&sup1;<br>(vi) &minus;100x^(&minus;101)<br>(vii) 5/x^(2/3)<br>(viii) 3/x^(13/4)<br>(ix) 3/x^(7/4)<br>(x) &minus;2/x^(5/3)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.4",
+     "question": "Find the derivatives using the chain rule: (i) y = (x&#8308;+5x&sup2;+6)^(3/2) (ii) y = ((x&minus;1)/(x+1))^(3/4) (iii) y = &radic;((2+x)/(3+x)) (iv) y = (x+&radic;(x&sup2;&minus;1))&#8345; (v) y = &sup3;&radic;((x&sup3;+1)/(x&sup3;&minus;1))",
+     "answer": "(i) 3x(2x&sup2;+5)(x&#8308;+5x&sup2;+6)^(1/2)<br>(ii) 3/[2(x&minus;1)^(1/4)(x+1)^(7/4)]<br>(iii) 1/[2(2+x)^(1/2)(3+x)^(3/2)]<br>(iv) n(x+&radic;(x&sup2;&minus;1))&#8345;/&radic;(x&sup2;&minus;1)<br>(v) &minus;2x&sup2;/[(x&sup3;+1)^(2/3)(x&sup3;&minus;1)^(4/3)]"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Higher Order Derivatives and Applications",
+   "totalQuestions": 40,
+   "sections": [
+    {
+     "code": "EX4.1",
+     "name": "Exercise 4.1",
+     "count": 10
+    },
+    {
+     "code": "EX4.2",
+     "name": "Exercise 4.2",
+     "count": 4
+    },
+    {
+     "code": "EX4.3",
+     "name": "Exercise 4.3",
+     "count": 6
+    },
+    {
+     "code": "EX4.4",
+     "name": "Exercise 4.4",
+     "count": 6
+    },
+    {
+     "code": "REV4",
+     "name": "Review Exercise 4",
+     "count": 14
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX4.1",
+     "question": "Calculate the first, second and third order derivatives of y = cos&sup2;x.",
+     "answer": "y&prime; = &minus;sin 2x, y&Prime; = &minus;2cos 2x, y&Prime;&prime; = 4 sin 2x"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.2",
+     "question": "Obtain the first three terms of the Maclaurin&#39;s series for: (i) cos x (ii) e&#739; (iii) ln(1+x) (iv) sin&sup2;x (v) e^(sin x) (vi) xe^(&minus;x) (vii) 1/(1+x)",
+     "answer": "(i) 1 &minus; x&sup2;/2! + x&#8308;/4!<br>(ii) 1 + x + x&sup2;/2!<br>(iii) x &minus; x&sup2;/2 + x&sup3;/3<br>(iv) x&sup2; &minus; x&#8308;/3 + 2x&#8310;/45<br>(v) 1 + x + x&sup2;/2!<br>(vi) x &minus; x&sup2; + x&sup3;/2<br>(vii) 1 &minus; x + x&sup2;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.3",
+     "question": "Determine the slope of the tangent to the curve y = x&sup3; at the point (3/2, 27/8).",
+     "answer": "27/4"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.4",
+     "question": "Show that the function f(x) = &minus;x&sup2; + 10x + 9 is increasing at x = 4.",
+     "answer": "Shown: f&prime;(4) = 2 &gt; 0, so f is increasing at x = 4"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Differentiation of Vector Functions",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "EX5.1",
+     "name": "Exercise 5.1",
+     "count": 6
+    },
+    {
+     "code": "EX5.2",
+     "name": "Exercise 5.2",
+     "count": 5
+    },
+    {
+     "code": "REV5",
+     "name": "Review Exercise 5",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX5.1",
+     "question": "Find the domain of the following vector functions: (i) r(t) = 2t i&#770; &minus; 3t j&#770; + (1/t) k&#770; (ii) r(t) = sin t i&#770; + cos t j&#770; + tan t k&#770; (iii) r(t) = (1 &minus; t) i&#770; + &radic;t j&#770; + (1/t&sup2;) k&#770; (iv) g(t) = cos t i&#770; &minus; cot t j&#770; + cosec t k&#770;",
+     "answer": "(i) &reals; &minus; {0}<br>(ii) &reals; &minus; {(2n+1)&pi;/2, n &isin; &integers;}<br>(iii) &reals;&plus; (t &gt; 0)<br>(iv) &reals; &minus; {n&pi;, n &isin; &integers;}"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5.2",
+     "question": "Find the derivative of the following vector functions: (i) f(t) = ln t&sup2; i&#770; + e^(2t) j&#770; + (2t&sup2; + 1) k&#770; (ii) f(t) = (t + 1) i&#770; + ln(t + 2) j&#770; (iii) f(t) = sec t i&#770; + cos t&sup2; j&#770; + (t&sup2; + t + 1) k&#770;",
+     "answer": "(i) (2/t) i&#770; + 2e^(2t) j&#770; + 4t k&#770;<br>(ii) i&#770; + 1/(t+2) j&#770;<br>(iii) sec t tan t i&#770; &minus; 2t sin t&sup2; j&#770; + (2t + 1) k&#770;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REV5",
+     "question": "Choose the correct answer: (i) domain of r(t) = t&sup3; i&#770; + 1/(t&minus;1) j&#770; + ln(t&minus;2) k&#770; is (a) {t &gt; 2} (b) {t &lt; 2} (c) {t &gt; 0} (d) {t &gt; 1} (ii) F(t) = cos t i&#770; + sin 2t k&#770; at t = &pi; is (a) not continuous (b) continuous (c) limit does not exist (d) none (iii) F(t) = 1/(t&minus;2) i&#770; + sin t j&#770; is continuous for (a) t &ne; 2 (b) t &gt; 2 (c)…",
+     "answer": "(i) (a) {t &gt; 2}<br>(ii) (b) is continuous<br>(iii) (a) t &ne; 2<br>(iv) (c) 2j&#770;<br>(v) (a) 0<br>(vi) (a) 2t i&#770; &minus; 2e^(2t) j&#770;<br>(vii) (c) (1/2&pi;) i&#770; &minus; 3 j&#770;<br>(viii) (b) 5<br>(ix) (a) &radic;(16&pi;&sup2;+9)/&pi;<br>(x) (c) 0"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Integration",
+   "totalQuestions": 76,
+   "sections": [
+    {
+     "code": "EX6.1",
+     "name": "Exercise 6.1",
+     "count": 5
+    },
+    {
+     "code": "EX6.2",
+     "name": "Exercise 6.2",
+     "count": 4
+    },
+    {
+     "code": "EX6.3",
+     "name": "Exercise 6.3",
+     "count": 20
+    },
+    {
+     "code": "EX6.4",
+     "name": "Exercise 6.4",
+     "count": 5
+    },
+    {
+     "code": "EX6.5",
+     "name": "Exercise 6.5",
+     "count": 16
+    },
+    {
+     "code": "EX6.6",
+     "name": "Exercise 6.6",
+     "count": 8
+    },
+    {
+     "code": "EX6.7",
+     "name": "Exercise 6.7",
+     "count": 16
+    },
+    {
+     "code": "REV6",
+     "name": "Review Exercise 6",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX6.1",
+     "question": "Evaluate by standard formulae: (i) &int;9x&#8309; dx (ii) &int;15/x&sup3; dx (iii) &int;a/&radic;(bx) dx (iv) &int;b y^(2/3) dy (v) &int;(3x&sup2;&minus;9x+5) dx (vi) &int;(2x&#8315;&#8309;+3x&#8315;&sup2;) dx (vii) &int;(x&#8309;+3x&sup3;&minus;5x+6)/x&#8308; dx (viii) &int;(cos x+3 sin x) dx (ix) &int;(3 sec x&minus;cosec x) dx (x) &int;(2 tan x&minus;5 sec x) dx (xi) &int;(9e&#739;&minus;3 cos…",
+     "answer": "(i) (3/2)x&#8310; + C<br>(ii) &minus;15/(2x&sup2;) + C<br>(iii) 2a&radic;(x/b) + C<br>(iv) (3/5)b y^(5/3) + C<br>(v) x&sup3; &minus; (9/2)x&sup2; + 5x + C<br>(vi) &minus;1/(2x&#8308;) &minus; 3/x + C<br>(vii) x&sup2;/2 + 3 ln|x| + 5/(2x&sup2;) &minus; 2/x&sup3; + C<br>(viii) sin x &minus; 3 cos x + C<br>(ix) ln|(sec x+tan x)&sup3;/(cosec x&minus;cot x)| + C<br>(x) ln|sec&sup2;x/(sec x+tan x)&#8309;| + C<br>(xi) 9e&#739; &minus; 3 sin x + 5 cos x + C<br>(xii) tan x &minus; cot x + C"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.2",
+     "question": "Evaluate by substitution: (i) &int;3x/&radic;(x&sup2;+7) dx (ii) &int;x^(4/3)(a^(7/3) &minus; x^(7/3))^(5/2) dx (iii) &int;(1+2x)/&radic;(1&minus;x) dx (iv) &int;(2x&sup2;+4x+5)^(3/2)(x+1) dx (v) &int;x/&radic;(1&minus;x&sup2;) dx (vi) &int;(x+1)/(x&sup2;+2x+5) dx (vii) &int;x&sup3;(9+x&sup2;)^(3/2) dx (viii) &int;(x&sup3;&minus;9)^(5/2) x&#8309; dx (ix) &int;x&#8313;(x&#8309;+3)^(2/5) dx (x) &in…",
+     "answer": "(i) 3&radic;(x&sup2;+7) + C<br>(ii) &minus;(6/49)(a^(7/3)&minus;x^(7/3))^(7/2) + C<br>(iii) (4/3)(1&minus;x)^(3/2) &minus; 6&radic;(1&minus;x) + C<br>(iv) (1/10)(2x&sup2;+4x+5)^(5/2) + C<br>(v) &minus;&radic;(1&minus;x&sup2;) + C<br>(vi) ln&radic;(x&sup2;+2x+5) + C<br>(vii) (1/7)(9+x&sup2;)^(7/2) &minus; (9/5)(9+x&sup2;)^(5/2) + C<br>(viii) (2/27)(x&sup3;&minus;9)^(9/2) + (6/7)(x&sup3;&minus;9)^(7/2) + C<br>(ix) (1/12)(x&#8309;+3)^(12/5) &minus; (3/7)(x&#8309;+3)^(7/5) + C<br>(x) ln|x&sup3;+x&s…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.3",
+     "question": "Evaluate &int;x&sup3;dx/&radic;(9&minus;x&sup2;).",
+     "answer": "(1/3)(9&minus;x&sup2;)^(3/2) &minus; 9&radic;(9&minus;x&sup2;) + C"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.4",
+     "question": "Integrate by parts: (i) &int;x&sup2;e&#739; dx (ii) &int;x&sup3;e&#739; dx (iii) &int;x cos x dx (iv) &int;ln x dx (v) &int;x&sup2; sin x dx (vi) &int;x cosec&sup2;x dx (vii) &int;x sec&sup2;x dx (viii) &int;(ln x)&sup2; dx.",
+     "answer": "(i) (x&sup2;&minus;2x+2)e&#739;+C (ii) (x&sup3;&minus;3x&sup2;+6x&minus;6)e&#739;+C (iii) x sin x+cos x+C (iv) x(ln x&minus;1)+C (v) 2(x sin x+cos x)&minus;x&sup2; cos x+C (vi) ln|sin x|&minus;x cot x+C (vii) x tan x+ln|cos x|+C (viii) x(ln x)&sup2;+2x(1&minus;ln x)+C"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Plane Analytic Geometry: Straight Line",
+   "totalQuestions": 83,
+   "sections": [
+    {
+     "code": "EX7.1",
+     "name": "Exercise 7.1",
+     "count": 18
+    },
+    {
+     "code": "EX7.2",
+     "name": "Exercise 7.2",
+     "count": 8
+    },
+    {
+     "code": "EX7.3",
+     "name": "Exercise 7.3",
+     "count": 13
+    },
+    {
+     "code": "EX7.4",
+     "name": "Exercise 7.4",
+     "count": 3
+    },
+    {
+     "code": "EX7.5",
+     "name": "Exercise 7.5",
+     "count": 12
+    },
+    {
+     "code": "EX7.6",
+     "name": "Exercise 7.6",
+     "count": 3
+    },
+    {
+     "code": "EX7.7",
+     "name": "Exercise 7.7",
+     "count": 4
+    },
+    {
+     "code": "EX7.8",
+     "name": "Exercise 7.8",
+     "count": 5
+    },
+    {
+     "code": "REV7",
+     "name": "Review Exercise 7",
+     "count": 17
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX7.1",
+     "question": "Find the distance between the following pairs of points: (i) A(&minus;1, 3) and B(5, &minus;5) (ii) C(&minus;1, 0) and D(0, &minus;1) (iii) E(1, &minus;1) and F(2, 7) (iv) G(&minus;1, &minus;4) and H(5, &minus;4)",
+     "answer": "(i) 10 units<br>(ii) &radic;2 units<br>(iii) &radic;65 units<br>(iv) 6 units"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.2",
+     "question": "Find the slope of the line passing through given pair of points: (i) A(3, 7) and B(2, 9) (ii) C(5, &minus;2) and D(3, 6) (iii) E(5, 3) and F(&minus;2, 3) (iv) G(0, 0) and H(a, b)",
+     "answer": "(i) &minus;2<br>(ii) &minus;4<br>(iii) 0<br>(iv) b/a"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.3",
+     "question": "Find the equations of the straight lines parallel to the coordinate axes and passing through the point (3, &minus;4).",
+     "answer": "y = &minus;4 (parallel to x-axis); x = 3 (parallel to y-axis)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.4",
+     "question": "Determine whether each of the specified points is above or below the given straight line: (i) 3x + 11y &minus; 44 = 0, (10, 1), (&minus;4, 6) and (5, 3) (ii) 10x &minus; 12y + 17 = 0, (&minus;20, &minus;15), (5, 5) and (100, 84) (iii) 29x &minus; 17y + 31 = 0, (0, 2), (&minus;3, &minus;3) and (20, 30)",
+     "answer": "(i) (10, 1) below; (&minus;4, 6) above; (5, 3) above<br>(ii) (&minus;20, &minus;15) above; (5, 5) below; (100, 84) below<br>(iii) (0, 2) above; (&minus;3, &minus;3) above; (20, 30) below"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Circle",
+   "totalQuestions": 44,
+   "sections": [
+    {
+     "code": "EX8.1",
+     "name": "Exercise 8.1",
+     "count": 7
+    },
+    {
+     "code": "EX8.2",
+     "name": "Exercise 8.2",
+     "count": 13
+    },
+    {
+     "code": "EX8.3",
+     "name": "Exercise 8.3",
+     "count": 15
+    },
+    {
+     "code": "EX8.4",
+     "name": "Exercise 8.4",
+     "count": 5
+    },
+    {
+     "code": "REV8",
+     "name": "Review Exercise 8",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX8.1",
+     "question": "Describe the condition under which a plane cuts a right circular cone to produce: (i) circle (ii) parabola (iii) ellipse (iv) hyperbola (v) a degenerate conic",
+     "answer": "(i) plane perpendicular to the axis<br>(ii) plane parallel to exactly one generator<br>(iii) plane cuts all generators of one nappe but is not perpendicular to the axis<br>(iv) plane parallel to the axis (cuts both nappes)<br>(v) plane passes through the vertex"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.2",
+     "question": "Find the equation of the circle through the given points: (i) (0, 0), (0, 3), (&minus;4, 0) (ii) (0, 10), (&minus;10, 0), (8, 6) (iii) (0, 3), (2, &minus;1), (1, 0) (iv) (7, &minus;3), (&minus;7, 5), (11, 5) (v) (1, 1), (2, &minus;1), (3, &minus;2)",
+     "answer": "(i) x&sup2; + y&sup2; + 4x &minus; 3y = 0<br>(ii) x&sup2; + y&sup2; = 100<br>(iii) x&sup2; + y&sup2; &minus; 10x &minus; 6y + 9 = 0<br>(iv) x&sup2; + y&sup2; &minus; 4x &minus; 9y &minus; 57 = 0<br>(v) x&sup2; + y&sup2; &minus; 13x &minus; 5y + 16 = 0"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.3",
+     "question": "Check whether the following lines are tangent, secant or neither to the circle x&sup2; + y&sup2; = 25: (i) y = x + 3 (ii) y = &radic;3x + 10 (iii) y = 2x + 15",
+     "answer": "(i) secant<br>(ii) tangent<br>(iii) neither"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.4",
+     "question": "Prove analytically: the tangents drawn at the ends of a diameter of a circle are parallel.",
+     "answer": "For x&sup2; + y&sup2; = r&sup2; with diameter ends P(r cos &theta;, r sin &theta;) and Q(&minus;r cos &theta;, &minus;r sin &theta;): tangent at P is x cos &theta; + y sin &theta; = r and at Q is x cos &theta; + y sin &theta; = &minus;r &mdash; same normal direction, different constants, hence distinct parallel lines. (Proved)"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Parabola, Ellipse and Hyperbola",
+   "totalQuestions": 60,
+   "sections": [
+    {
+     "code": "EX9.1",
+     "name": "Exercise 9.1",
+     "count": 11
+    },
+    {
+     "code": "EX9.2",
+     "name": "Exercise 9.2",
+     "count": 8
+    },
+    {
+     "code": "EX9.3",
+     "name": "Exercise 9.3",
+     "count": 10
+    },
+    {
+     "code": "EX9.4",
+     "name": "Exercise 9.4",
+     "count": 8
+    },
+    {
+     "code": "EX9.5",
+     "name": "Exercise 9.5",
+     "count": 7
+    },
+    {
+     "code": "EX9.6",
+     "name": "Exercise 9.6",
+     "count": 11
+    },
+    {
+     "code": "REV9",
+     "name": "Review Exercise 9",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX9.1",
+     "question": "Draw the following parabolas: (i) y&sup2; = 10x (ii) x&sup2; = &minus;12y (iii) y&sup2; &minus; x &minus; 2y &minus; 1 = 0 (iv) x&sup2; &minus; 6x &minus; 2y + 5 = 0",
+     "answer": "(i) opens right, vertex (0, 0), focus (5/2, 0)<br>(ii) opens down, vertex (0, 0), focus (0, &minus;3)<br>(iii) (y &minus; 1)&sup2; = x + 2: opens right, vertex (&minus;2, 1), focus (&minus;7/4, 1)<br>(iv) (x &minus; 3)&sup2; = 2(y + 2): opens up, vertex (3, &minus;2), focus (3, &minus;3/2)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.2",
+     "question": "Find the condition when the line y = mx + c is tangent to the parabola x&sup2; = 4ay. Also find the point of contact and the equation of the tangent.",
+     "answer": "Condition: c = &minus;am&sup2;; point of contact (2am, am&sup2;); tangent y = mx &minus; am&sup2;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.3",
+     "question": "Find the semi-axes, eccentricity, foci, vertices, covertices, latus rectum and equations of the directrices of the following ellipses, and draw their graphs: (i) x&sup2;/9 + y&sup2;/25 = 1 (ii) x&sup2;/16 + y&sup2;/10 = 1 (iii) (x &minus; 3)&sup2;/25 + (y + 4)&sup2;/16 = 1 (iv) (x + 1)&sup2;/9 + (y &minus; 2)&sup2;/16 = 1 (v) 9x&sup2; + 25y&sup2; = 225 (vi) 4x&sup2; &minus; 16x + 25y&sup2; + 200y…",
+     "answer": "(i) a = 5, b = 3, e = 4/5; foci (0, &plusmn;4); vertices (0, &plusmn;5); covertices (&plusmn;3, 0); LR 18/5; directrices y = &plusmn;25/4<br>(ii) a = 4, b = &radic;10, e = &radic;6/4; foci (&plusmn;&radic;6, 0); vertices (&plusmn;4, 0); covertices (0, &plusmn;&radic;10); LR 5; directrices x = &plusmn;16/&radic;6<br>(iii) a = 5, b = 4, e = 3/5; foci (6, &minus;4), (0, &minus;4); vertices (8, &minus;4), (&minus;2, &minus;4); covertices (3, 0), (3, &minus;8); LR 32/5; directrices 3x &minus; 34 = 0…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.4",
+     "question": "Find the values of c for which the line y = &radic;5&#8202;x + c is a tangent to the ellipse 4x&sup2; + 9y&sup2; = 36.",
+     "answer": "c = &plusmn;7"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Differential Equations",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "EX10.1",
+     "name": "Exercise 10.1",
+     "count": 5
+    },
+    {
+     "code": "EX10.2",
+     "name": "Exercise 10.2",
+     "count": 7
+    },
+    {
+     "code": "EX10.3",
+     "name": "Exercise 10.3",
+     "count": 6
+    },
+    {
+     "code": "REV10",
+     "name": "Review Exercise 10",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX10.1",
+     "question": "Find the order and degree of each of the following differential equations: (i) d&sup2;y/dx&sup2; + (dy/dx)&sup3; + xy = 0 &nbsp; (ii) x&sup3;dx + y&sup3;dy = 0 &nbsp; (iii) dy/dx = &radic;&#8323;((d&sup2;y/dx&sup2; + 1)&sup2;) &nbsp; (iv) d&sup3;y/dx&sup3; &minus; 5(d&sup2;y/dx&sup2;)&sup3; + 7(dy/dx)&sup8; = 0 &nbsp; (v) d&#8308;y/dx&#8308; &minus; (dy/dx)^(1/2) = 0",
+     "answer": "(i) order 2, degree 1 &nbsp; (ii) order 1, degree 1 &nbsp; (iii) order 2, degree 2 &nbsp; (iv) order 3, degree 1 &nbsp; (v) order 4, degree 2"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.2",
+     "question": "Solve by separating the variables: (i) x tan y dy = dx &nbsp; (ii) x sin y dx + (x&sup2;+1) cos y dy = 0 &nbsp; (iii) y(1+x)dx + x(1+y)dy = 0 &nbsp; (iv) (1+x&sup3;)dy &minus; x&sup2;dx = 0 &nbsp; (v) xy dy = (y+1)(1&minus;x)dx &nbsp; (vi) dy/dx = 3y&sup2; &minus; y&sup2; sin x &nbsp; (vii) (y&sup2;&minus;1) dy/dx = 4xy&sup2; &nbsp; (viii) x cos&sup2;y dx + tan y dy = 0",
+     "answer": "(i) sec y = Cx &nbsp; (ii) sin y&middot;&radic;(x&sup2;+1) = C &nbsp; (iii) (x+y) + ln(xy) = C &nbsp; (iv) y = (1/3)ln(1+x&sup3;) + C &nbsp; (v) (x+y) &minus; ln(x+xy) = C &nbsp; (vi) &minus;1/y = 3x + cos x + C &nbsp; (vii) y + 1/y = 2x&sup2; + C &nbsp; (viii) tan&sup2;y = &minus;x&sup2; + C"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.3",
+     "question": "Find the orthogonal trajectory of the curves y = ax&sup2;.",
+     "answer": "y&sup2; = &minus;x&sup2;/2 + C (&equiv; x&sup2; + 2y&sup2; = C)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REV10",
+     "question": "Tick the correct answer: (i) order and degree of 1 + y&Prime; = xy&prime;; (ii) degree of (y&prime;)&#8308; + 3y&Prime;&Prime;; (iii) order and degree of (y&Prime;&Prime;&Prime;)&sup2; = &radic;(y&prime;); (iv) degree of y = x(y&prime;)&sup2; + y&prime;; (v) order and degree of y&Prime; = &radic;(1 + (y&prime;)&sup3;); (vi) value of y(&minus;1) if xdy &minus; ydx = 0, y(1) = 2; (vii) general solu…",
+     "answer": "(i) b &nbsp; (ii) c &nbsp; (iii) a &nbsp; (iv) b &nbsp; (v) a &nbsp; (vi) b &nbsp; (vii) b &nbsp; (viii) a"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Partial Differentiation",
+   "totalQuestions": 14,
+   "sections": [
+    {
+     "code": "EX11",
+     "name": "Exercise 11",
+     "count": 7
+    },
+    {
+     "code": "REV11",
+     "name": "Review Exercise 11",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX11",
+     "question": "Find &part;f/&part;x and &part;f/&part;y when f(x, y) is given by: (i) 3x&sup3; + y&sup2; &minus; 6x + 2y &minus; 7 &nbsp; (ii) x&sup2; + xy &minus; y&sup2; &minus; 2x &minus; 2y &minus; 8 &nbsp; (iii) sin(x + y) &nbsp; (iv) e^x cos y &nbsp; (v) &frac12;ln(x&sup2; + y&sup2;)",
+     "answer": "(i) 9x&sup2; &minus; 6, 2y + 2 &nbsp; (ii) 2x + y &minus; 2, x &minus; 2y &minus; 2 &nbsp; (iii) cos(x + y), cos(x + y) &nbsp; (iv) e^x cos y, &minus;e^x sin y &nbsp; (v) x/(x&sup2; + y&sup2;), y/(x&sup2; + y&sup2;)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REV11",
+     "question": "Tick the correct answer: (i) f = e^(xy): f&#8339;/f&#7527; = ? &nbsp; (ii) surface area of a cube is a function of how many variables? &nbsp; (iii) g = cos(x/y): g&#7527;/g&#8339; = ? &nbsp; (iv) degree of homogeneity of tan(2x/(3y))? &nbsp; (v) P = 2(x + y): sum of the partial derivatives = ? &nbsp; (vi) z homogeneous of degree 0: x z&#8339; + y z&#7527; = ? &nbsp; (vii) area of a trapezium is a…",
+     "answer": "(i) c &nbsp; (ii) a &nbsp; (iii) a &nbsp; (iv) d &nbsp; (v) d &nbsp; (vi) c &nbsp; (vii) c &nbsp; (viii) d &nbsp; (ix) c &nbsp; (x) d"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Introduction to Numerical Methods",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX12.1",
+     "name": "Exercise 12.1",
+     "count": 2
+    },
+    {
+     "code": "EX12.2",
+     "name": "Exercise 12.2",
+     "count": 5
+    },
+    {
+     "code": "EX12.3",
+     "name": "Exercise 12.3",
+     "count": 7
+    },
+    {
+     "code": "EX12.4",
+     "name": "Exercise 12.4",
+     "count": 4
+    },
+    {
+     "code": "REV12",
+     "name": "Review Exercise 12",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX12.1",
+     "question": "Use the bisection method to find a real root of: (i) 2x&sup3; &minus; 2x &minus; 5, [1, 2], three iterations &nbsp; (ii) x&sup3; &minus; 2x &minus; 5, [1.5, 2.5], four iterations &nbsp; (iii) x&sup3; &minus; x + 1, [&minus;2, &minus;1], five iterations &nbsp; (iv) cos x, [1, 2], one decimal place (five iterations) &nbsp; (v) 3x &minus; e^x, [0, 1], three decimal places (eleven iterations) &nbsp; …",
+     "answer": "(i) 1.6250 &nbsp; (ii) 2.0625 &nbsp; (iii) &minus;1.34375 &nbsp; (iv) 1.59375 (&asymp; 1.6) &nbsp; (v) 0.61865 (&asymp; 0.619) &nbsp; (vi) 0.39197 (&asymp; 0.392)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12.2",
+     "question": "Use the regula falsi method to find a root of x&sup3; &minus; 2x &minus; 5 = 0 on [2, 3] up to three iterations.",
+     "answer": "2.0896"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12.3",
+     "question": "Use Newton&#39;s Raphson method for f(x) = 2x&sup3; &minus; 2x &minus; 5 up to three iterations with initial guess x&#8320; = 2.",
+     "answer": "1.600612"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12.4",
+     "question": "Evaluate by the trapezoidal rule: (i) &int;&#8320;&sup2; e^x dx, 6 intervals &nbsp; (ii) &int;&#8321;&sup3; dx/&radic;x, 5 intervals &nbsp; (iii) &int;&#8320;^(&pi;/2) sin x dx, 7 intervals &nbsp; (iv) &int;&#8320;^1.4 e^(&minus;x&sup2;) dx, 5 intervals",
+     "answer": "(i) 6.448105 &nbsp; (ii) 1.469424 &nbsp; (iii) 0.995800 &nbsp; (iv) 0.841370"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

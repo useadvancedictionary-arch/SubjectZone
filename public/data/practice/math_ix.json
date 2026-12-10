@@ -1,0 +1,174 @@
+{
+  "subjectId": "math_ix",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "For z = 3 + 2i, calculate z multiplied by its conjugate, then add (1 - i)^2. Which is the result in the form a + bi?",
+      "options": [
+        "13 - 2i",
+        "15 - 2i",
+        "5 - 2i",
+        "13 + 4i"
+      ],
+      "correctAnswer": "(a) 13 - 2i",
+      "answer": "(3 + 2i)(3 - 2i) = 3^2 - (2i)^2 = 9 - 4i^2 = 9 + 4 = 13, because i^2 = -1. Also (1 - i)^2 = 1 - 2i + i^2 = 1 - 2i - 1 = -2i. Adding the two results gives 13 + (-2i) = 13 - 2i.",
+      "explanation": "The item tests multiplication by a conjugate and squaring a complex number; a common error is to treat (2i)^2 as +4 or to drop the middle term when squaring 1 - i."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Given log 2 = 0.3010 and log 3 = 0.4771, calculate log 72.",
+      "options": [
+        "1.3801",
+        "1.5562",
+        "1.8572",
+        "2.0333"
+      ],
+      "correctAnswer": "(c) 1.8572",
+      "answer": "Write 72 = 8 × 9 = 2^3 × 3^2. Therefore log 72 = log(2^3) + log(3^2) = 3 log 2 + 2 log 3. Substituting the given values: 3(0.3010) + 2(0.4771) = 0.9030 + 0.9542 = 1.8572.",
+      "explanation": "The item tests the product and power laws of logarithms; the wrong values come from using log 24 (1.3801), log 36 (1.5562) or reversing the exponents (2.0333)."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "If a + b = 6 and ab = 4, what is the value of a^3 + b^3?",
+      "options": [
+        "72",
+        "108",
+        "144",
+        "216"
+      ],
+      "correctAnswer": "(c) 144",
+      "answer": "Use the identity a^3 + b^3 = (a + b)^3 - 3ab(a + b). Substituting a + b = 6 and ab = 4 gives (6)^3 - 3(4)(6) = 216 - 72 = 144.",
+      "explanation": "The item tests the sum-of-cubes identity; a common mistake is to cube the sum alone (216) and forget to subtract 3ab(a + b)."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "Factorize 16x^4 - 81y^4 completely over the integers. Which factorization is correct?",
+      "options": [
+        "(4x^2 - 9y^2)(4x^2 + 9y^2)",
+        "(2x - 3y)(2x + 3y)(4x^2 + 9y^2)",
+        "(2x - 3y)^2(2x + 3y)^2",
+        "(4x^2 + 9y^2)^2"
+      ],
+      "correctAnswer": "(b) (2x - 3y)(2x + 3y)(4x^2 + 9y^2)",
+      "answer": "Treat 16x^4 - 81y^4 as a difference of two squares: (4x^2)^2 - (9y^2)^2 = (4x^2 - 9y^2)(4x^2 + 9y^2). The first factor is again a difference of squares: 4x^2 - 9y^2 = (2x)^2 - (3y)^2 = (2x - 3y)(2x + 3y). The factor 4x^2 + 9y^2 is a sum of squares and does not factor over the integers. Hence 16x^4 - 81y^4 = (2x - 3y)(2x + 3y)(4x^2 + 9y^2).",
+      "explanation": "The item checks whether factorization is carried to completion; option (a) stops after applying the difference-of-squares rule only once."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "A taxi charges a fixed Rs 50 plus Rs 15 per kilometre. A passenger can spend at most Rs 275. Which inequality gives the greatest distance d, in kilometres, the passenger can travel, and what is that distance?",
+      "options": [
+        "50d + 15 ≤ 275, so d ≤ 5.2 km",
+        "50 + 15d ≤ 275, so d ≤ 15 km",
+        "50 + 15d ≥ 275, so d is at least 15 km",
+        "15 + 50d ≤ 275, so d ≤ 5.2 km"
+      ],
+      "correctAnswer": "(b) 50 + 15d ≤ 275, so d ≤ 15 km",
+      "answer": "The total fare is the fixed charge plus the charge for d kilometres: 50 + 15d. The passenger can spend at most Rs 275, so 50 + 15d ≤ 275. Subtracting 50 from both sides gives 15d ≤ 225, and dividing by 15 gives d ≤ 15. The greatest distance is therefore 15 km.",
+      "explanation": "The item tests translating a fixed-plus-rate situation into an inequality; the common mistake is to attach the fixed charge to d, as in option (a)."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "What is the nature of the roots of 2x^2 - 5x + 7 = 0?",
+      "options": [
+        "Two distinct real roots",
+        "One repeated real root",
+        "Two complex conjugate roots",
+        "No roots of any kind"
+      ],
+      "correctAnswer": "(c) Two complex conjugate roots",
+      "answer": "For 2x^2 - 5x + 7 = 0, a = 2, b = -5 and c = 7. The discriminant is b^2 - 4ac = (-5)^2 - 4(2)(7) = 25 - 56 = -31. Since the discriminant is negative, the equation has no real roots; it has two complex conjugate roots, x = (5 ± i sqrt(31))/4.",
+      "explanation": "The item tests the discriminant rule; option (d) is a common overstatement, because a negative discriminant removes real roots but not complex ones."
+    },
+    {
+      "chapterNumber": 15,
+      "type": "mcq",
+      "question": "In triangle ABC, AB = 5 cm, AC = 8 cm and angle A = 60°. Use the law of cosines to find BC.",
+      "options": [
+        "7 cm",
+        "sqrt(89) cm",
+        "sqrt(129) cm",
+        "49 cm"
+      ],
+      "correctAnswer": "(a) 7 cm",
+      "answer": "By the law of cosines, BC^2 = AB^2 + AC^2 - 2(AB)(AC) cos A. Substituting gives 5^2 + 8^2 - 2(5)(8)(cos 60°) = 25 + 64 - 80(0.5) = 89 - 40 = 49. Therefore BC = sqrt(49) = 7 cm.",
+      "explanation": "The item tests the cosine form of the projection theorem; a common mistake is to add the product term, which gives 129, or to forget the square root and answer 49."
+    },
+    {
+      "chapterNumber": 16,
+      "type": "mcq",
+      "question": "The end points of a diameter of a circle are P(-3, 2) and Q(5, 8). What are the centre and the radius of the circle?",
+      "options": [
+        "Centre (1, 5), radius 5 units",
+        "Centre (1, 5), radius 10 units",
+        "Centre (2, 10), radius 5 units",
+        "Centre (2, 10), radius 10 units"
+      ],
+      "correctAnswer": "(a) Centre (1, 5), radius 5 units",
+      "answer": "The centre is the midpoint of the diameter: ((-3 + 5)/2, (2 + 8)/2) = (1, 5). The diameter is PQ = sqrt((5 - (-3))^2 + (8 - 2)^2) = sqrt(8^2 + 6^2) = sqrt(64 + 36) = sqrt(100) = 10 units. The radius is half the diameter, 10/2 = 5 units. So the centre is (1, 5) and the radius is 5 units.",
+      "explanation": "The item combines the midpoint and distance formulas; a common mistake is to report the diameter as the radius."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "A student writes 0.272727... (the block 27 repeats) and claims it is irrational because the decimal never ends. Convert the decimal to a fraction in lowest terms and use your result to judge the claim.",
+      "answer": "Let x = 0.272727... . Multiplying by 100 shifts one repeating block: 100x = 27.272727... . Subtracting gives 100x - x = 99x = 27, so x = 27/99 = 3/11. Since 3/11 is a quotient of two integers, the decimal represents a rational number, and the student's claim is wrong. A non-terminating decimal is irrational only when it is also non-recurring.",
+      "explanation": "The item connects recurring decimals with the definition of a rational number; students often assume that any non-terminating decimal must be irrational."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "The common logarithm of a number is 3.8451. State the characteristic and the mantissa, explain how many digits the number has before the decimal point, and write the number in scientific notation. (Use antilog 0.8451 = 7.00.)",
+      "answer": "For 3.8451 the characteristic is 3 and the mantissa is 0.8451. A positive characteristic of 3 means the number has 3 + 1 = 4 digits before the decimal point. The mantissa gives the significant digits: antilog 0.8451 = 7.00, so the number is 7.00 × 10^3, that is 7000. Check: log 7000 = 3.8451, which agrees with the given logarithm.",
+      "explanation": "The item separates the two parts of a common logarithm; a common mistake is to say the characteristic equals the number of digits rather than one less."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "Rationalize the denominator of 6/(3 - sqrt(6)) and simplify fully. Then state whether the result is rational or irrational, giving a reason.",
+      "answer": "Multiply the numerator and denominator by the conjugate 3 + sqrt(6): 6/(3 - sqrt(6)) × (3 + sqrt(6))/(3 + sqrt(6)) = 6(3 + sqrt(6))/(9 - 6) = 6(3 + sqrt(6))/3 = 2(3 + sqrt(6)) = 6 + 2 sqrt(6). Since sqrt(6) is irrational, 6 + 2 sqrt(6) is also irrational. Numerically the value is about 6 + 2(2.4495) = 10.899.",
+      "explanation": "The item applies rationalization with a binomial surd; a common error is to multiply only the numerator, or to expand (3 - sqrt(6))(3 + sqrt(6)) as 9 + 6 instead of 9 - 6."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A cubical container has edge (x - 2) cm, so its volume is x^3 - 6x^2 + 12x - 8 cubic centimetres. Factorize the volume expression, and find the edge of the cube when the volume is 27 cm^3.",
+      "answer": "The expression is a perfect cube: x^3 - 6x^2 + 12x - 8 = (x - 2)^3, since (a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3 with a = x and b = 2. Setting the volume equal to 27 gives (x - 2)^3 = 27. Taking the cube root, x - 2 = 3, so x = 5 and the edge is x - 2 = 3 cm. Check: 3^3 = 27 cm^3.",
+      "explanation": "The item links the cube of a binomial to a volume context; a common mistake is to take a square root instead of a cube root when solving (x - 2)^3 = 27."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "Solve |3x - 4| = 10 for x in R, and verify each value in the original equation.",
+      "answer": "The absolute value equation splits into 3x - 4 = 10 or 3x - 4 = -10. The first gives 3x = 14, so x = 14/3; the second gives 3x = -6, so x = -2. The solution set is {-2, 14/3}. Check: |3(14/3) - 4| = |14 - 4| = 10 and |3(-2) - 4| = |-10| = 10, so both values satisfy the equation.",
+      "explanation": "The item tests the two-case definition of absolute value; a common mistake is to solve only the positive case and lose the negative solution."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "The product of two positive consecutive odd integers is 143. Form a quadratic equation, solve it, and state the two integers.",
+      "answer": "Let the smaller odd integer be x; the next odd integer is x + 2. Then x(x + 2) = 143, so x^2 + 2x - 143 = 0. By factorization, (x - 11)(x + 13) = 0, giving x = 11 or x = -13. Since the integers must be positive, x = 11 and the integers are 11 and 13. Check: 11 × 13 = 143.",
+      "explanation": "The item requires forming and solving a quadratic from a word condition; the common mistake is to accept x = -13 even though the question asks for positive integers."
+    },
+    {
+      "chapterNumber": 15,
+      "type": "sq",
+      "question": "A triangle has sides AB = 7 cm, BC = 9 cm and AC = 8 cm. Calculate the length of the median from vertex B to the midpoint of AC.",
+      "answer": "Let D be the midpoint of AC, so AD = DC = 4 cm, and let BD be the required median. By Apollonius' theorem, AB^2 + BC^2 = 2(AD)^2 + 2(BD)^2. Substituting gives 7^2 + 9^2 = 2(4)^2 + 2(BD)^2, so 49 + 81 = 32 + 2(BD)^2. Hence 130 - 32 = 98 = 2(BD)^2, giving (BD)^2 = 49 and BD = 7 cm.",
+      "explanation": "The item applies Apollonius' theorem, which the textbook uses for medians; students often substitute the full side AC instead of its half AD into the theorem."
+    },
+    {
+      "chapterNumber": 16,
+      "type": "sq",
+      "question": "Show that A(1, -2), B(4, 2) and C(7, 6) are collinear by comparing slopes, and confirm the conclusion using distances.",
+      "answer": "Slope of AB = (2 - (-2))/(4 - 1) = 4/3, and slope of BC = (6 - 2)/(7 - 4) = 4/3. The two segments share point B and have equal slopes, so A, B and C lie on one straight line. In addition, AB = sqrt(3^2 + 4^2) = 5 and BC = sqrt(3^2 + 4^2) = 5, while AC = sqrt(6^2 + 8^2) = 10; since AB + BC = 5 + 5 = 10 = AC, B lies between A and C. Both checks show that the points are collinear.",
+      "explanation": "The item tests collinearity through equal slopes and through the distance sum; a common error is to compare slopes without checking that the same point B is shared."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "subjectId": "biology_x",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "A long-term smoker suffers repeated attacks of bronchitis. Which effect of cigarette smoke best explains why such infections become more frequent in this person?",
+      "options": [
+        "Carbon monoxide binds to haemoglobin more strongly than oxygen does, so less oxygen is carried in the blood.",
+        "Nicotine raises blood pressure and heart rate, so the lungs are continually overworked.",
+        "The cilia lining the airways are paralysed and destroyed, so mucus, dust and microbes are no longer swept out.",
+        "Tar deposits rupture the alveolar walls, so the surface area available for gas exchange is reduced."
+      ],
+      "correctAnswer": "(c) The cilia lining the airways are paralysed and destroyed, so mucus, dust and microbes are no longer swept out.",
+      "answer": "Smoke paralyses and destroys the cilia that normally sweep mucus, dust and microbes out of the airways. When this cleaning mechanism fails, mucus and trapped particles accumulate in the bronchi and microbes are able to multiply there, so inflammation of the air passages (bronchitis) recurs. Carbon monoxide, nicotine and tar are genuine components of smoke, but their effects are reduced oxygen transport, raised blood pressure and rupture of alveoli (emphysema), not repeated bronchial infection.",
+      "explanation": "Tests cause and effect rather than recall of smoke components: only loss of ciliary clearing explains recurrent bronchitis. A common mistake is to pick any true statement about smoking, even when it does not explain the symptom asked about."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Early on a humid morning, a well-watered tomato plant shows small droplets of water at the tips and margins of its leaves, although there has been no rain. Which explanation best fits this observation?",
+      "options": [
+        "Water vapour from the surrounding air condensed on the cool leaf surface as dew.",
+        "Excess water absorbed by the roots was pushed out as a liquid through hydathodes because transpiration was too slow.",
+        "Water oozed out of leaf veins that had been punctured by insects.",
+        "The plant excreted nitrogenous waste dissolved in water through its stomata."
+      ],
+      "correctAnswer": "(b) Excess water absorbed by the roots was pushed out as a liquid through hydathodes because transpiration was too slow.",
+      "answer": "This is guttation. On a humid night or early morning, transpiration of water vapour through the stomata is very slow, so the water taken up by the roots under root pressure cannot escape as vapour and is instead pushed out in liquid form through special pores called hydathodes at the leaf tips and margins. Dew, by contrast, forms by condensation from the air and would be spread over the whole leaf surface rather than appearing at these pores. Broken veins and excretion through stomata do not account for droplets confined to hydathode positions.",
+      "explanation": "Tests whether guttation is distinguished from dew and from transpiration. A common mistake is to call any droplet on a leaf condensation, ignoring both the position of the drops and the high humidity that slows transpiration."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A boy touches a hot pan, pulls his hand away at once, and only afterwards says that it hurt. Which statement explains this order of events?",
+      "options": [
+        "The sensory impulse reached the brain first, but the brain deliberately delayed the sensation of pain.",
+        "The pain receptors of the skin always respond more slowly than the motor neurons that move the arm.",
+        "The impulse travelled through a reflex arc in the spinal cord, so the withdrawal did not require the conscious involvement of the brain.",
+        "The brain had to compare the stimulus with stored memory before it could order the arm to move."
+      ],
+      "correctAnswer": "(c) The impulse travelled through a reflex arc in the spinal cord, so the withdrawal did not require the conscious involvement of the brain.",
+      "answer": "A hot object stimulates receptors in the skin, which generate an impulse. The impulse passes along a sensory neuron to the spinal cord, where it is relayed through a connector neuron to a motor neuron that carries it to the arm muscles, so the hand is withdrawn automatically and very quickly. The brain is not needed for this response, and the impulse that also travels up to the brain produces the feeling of pain a moment later. This arrangement gives the body a fast protective reaction to harm.",
+      "explanation": "Tests the reflex arc and its advantage over consciously controlled movement. A common mistake is to assume that every response must be decided by the brain before it can occur."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A young man takes up regular weight-bearing exercise. After several months an X-ray shows that the bones of his legs have become thicker and denser. Which explanation best accounts for this change?",
+      "options": [
+        "Chondrocytes at the ends of the bones converted the joint cartilage into extra bone tissue.",
+        "Osteoblasts deposited new bone matrix faster than osteoclasts broke the old matrix down.",
+        "Osteoclasts removed bone matrix faster, so the bone that remained became more compact.",
+        "The ligaments attached to the bones hardened and were gradually converted into bone."
+      ],
+      "correctAnswer": "(b) Osteoblasts deposited new bone matrix faster than osteoclasts broke the old matrix down.",
+      "answer": "Bone is a dynamic tissue that is continuously remodelled throughout life: osteoclasts break down old bone matrix while osteoblasts deposit new matrix. In a bone that is regularly loaded by exercise, deposition exceeds removal, so the bone grows thicker and stronger and can better withstand the stress placed on it. Chondrocytes are the cells of cartilage, not of bone matrix, and ligaments remain tough connective tissue joining bone to bone; osteoclasts remove rather than add matrix.",
+      "explanation": "Tests the idea that the skeleton is a living, changing system and the separate roles of osteoblasts and osteoclasts. A common mistake is to think bone stops changing once growth is complete, or to reverse the two cell types."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "The flowers of a cereal crop are small and dull-coloured, produce no nectar or scent, shed clouds of fine dry pollen, and have feathery stigmas hanging outside the flower. What do these features indicate about pollination?",
+      "options": [
+        "The flowers are pollinated by insects, which are attracted by the very large quantity of pollen.",
+        "The flowers are wind pollinated, and abundant light pollen with exposed stigmas replaces the need to attract animal visitors.",
+        "The flowers form seed without pollination, as happens in apomixis.",
+        "The flowers are pollinated by water, which carries the pollen from plant to plant."
+      ],
+      "correctAnswer": "(b) The flowers are wind pollinated, and abundant light pollen with exposed stigmas replaces the need to attract animal visitors.",
+      "answer": "Wind-pollinated flowers cannot rely on visitors to carry pollen, so they release huge quantities of light, smooth, dry pollen to compensate for the grains that are wasted in the air, and they expose long feathery stigmas that catch grains drifting past. Small dull petals and the absence of nectar and scent are consistent with this, because no animal has to be attracted. Insect-pollinated flowers instead have large bright petals, scent, nectar and sticky or spiny pollen, while apomixis is seed formation without fertilisation and has nothing to do with these floral features.",
+      "explanation": "Tests inference from floral adaptations rather than the definition of pollination. A common mistake is to read \"no nectar\" as \"no pollination\" instead of recognising a switch from animal to wind dispersal of pollen."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "In a monohybrid cross, pure tall pea plants (TT) were crossed with pure short plants (tt), and the F1 plants were then allowed to self-pollinate. If the F2 generation contains 400 plants, about how many of them are expected to be short?",
+      "options": [
+        "0",
+        "100",
+        "200",
+        "300"
+      ],
+      "correctAnswer": "(b) 100",
+      "answer": "Each pure parent produces only one kind of gamete, T or t, so every F1 plant is Tt and is tall because T is dominant. When the F1 plants self-pollinate, the T and t alleles segregate and recombine at random, giving an F2 ratio of 3 tall : 1 short (1 TT : 2 Tt : 1 tt). One quarter of 400 is 100, so about 100 plants are expected to be short.",
+      "explanation": "Tests numerical use of the 3:1 monohybrid ratio instead of simple recall of the ratio. A common mistake is to expect half the plants to be short, as if height were decided by a single allele."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "A lake beside farmland receives runoff rich in nitrates and phosphates. A thick green scum soon covers the surface, and a few weeks later many fish are found dead. Which sequence best explains the deaths of the fish?",
+      "options": [
+        "The algae release poisons that kill the fish directly.",
+        "The nutrients cause an algal bloom; the algae shade the underwater plants and later decompose, and the decomposers use up the dissolved oxygen.",
+        "The algae absorb all the dissolved nitrates, so the fish are starved of nitrogen.",
+        "The fertilizers warm the water, so the fish can no longer obtain enough oxygen from it."
+      ],
+      "correctAnswer": "(b) The nutrients cause an algal bloom; the algae shade the underwater plants and later decompose, and the decomposers use up the dissolved oxygen.",
+      "answer": "The extra nutrients allow algae to multiply very rapidly, producing an algal bloom. This dense growth blocks sunlight from reaching the submerged plants, and when the algae die the decomposer bacteria that break them down consume large amounts of dissolved oxygen. The water therefore becomes oxygen-poor and the fish suffocate. The algae do not poison the fish directly, fish do not depend on dissolved nitrate as food, and the death of fish is due to oxygen shortage rather than to warming of the water.",
+      "explanation": "Tests a cause-and-effect chain (eutrophication) built from several linked facts. A common mistake is to blame a toxin released by the algae rather than the oxygen depletion that follows their decay."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "mcq",
+      "question": "A patient feels well after three days of a ten-day course of antibiotic and stops taking the tablets. Which statement best explains why incomplete courses make infections harder to treat later?",
+      "options": [
+        "The antibiotic becomes chemically unstable once the course has been interrupted.",
+        "The bacteria that survive the early doses are the least susceptible, and they multiply and pass their resistance genes on.",
+        "The body excretes the drug more rapidly after the first few doses, so each tablet becomes too weak to act.",
+        "The immune system stops producing antibodies as soon as the drug is stopped."
+      ],
+      "correctAnswer": "(b) The bacteria that survive the early doses are the least susceptible, and they multiply and pass their resistance genes on.",
+      "answer": "Bacterial populations vary, and some cells already carry, or acquire by random mutation, genes that let them survive an antibiotic, for example by making an enzyme that breaks the drug down, by altering the drug's target site, by pumping the drug out, or by changing the cell wall so the drug cannot enter. An incomplete course removes the susceptible cells but leaves these survivors, which then multiply and can also pass their resistance genes to other bacteria through plasmid transfer. Repeated exposure therefore makes resistant strains dominant in the population.",
+      "explanation": "Tests the selective mechanism behind antibiotic resistance. A common mistake is to think that resistance comes from the drug \"wearing off\" or from the antibiotic itself becoming weak, rather than from the survival of less susceptible bacteria."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "Two flasks are set up as in the CO2 experiment: flask A holds germinating seeds on a platform above KOH solution, while flask B is identical but holds boiled seeds. Each flask is connected to a test tube of freshly prepared lime water. After some hours, what will be seen in each test tube, and what does the difference show?",
+      "answer": "The lime water connected to flask A turns milky or cloudy, while the lime water connected to flask B stays clear. The KOH in the flask absorbs the CO2 already present in the trapped air, so any cloudiness must come from gas released by the seeds themselves after the apparatus was closed. That gas is CO2, a product of respiration, and it reacts with lime water to form insoluble calcium carbonate. The boiled seeds are dead and do not respire, so flask B acts as a control and proves that the cloudiness is due to the activity of living tissue.",
+      "explanation": "Tests interpretation of a controlled experiment, including the purpose of the KOH and of the control flask. A common mistake is to ignore the role of KOH and conclude that ordinary air could have made the lime water milky."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "On a cold morning a boy's skin looks pale, but after he runs hard on a hot afternoon his face is flushed and wet with sweat. Explain both appearances using the responses of the skin.",
+      "answer": "In the cold, the blood vessels of the dermis constrict (vasoconstriction), so less warm blood flows close to the body surface and less heat is radiated away; this is why the skin looks pale. The arrector pili muscles also contract, raising the hairs to trap a layer of insulating air. During hard running the muscles release extra heat, so the dermal vessels dilate (vasodilation) and bring more blood near the surface, where heat is lost by radiation, giving a flushed appearance. At the same time the sweat glands secrete more sweat, and its evaporation from the skin removes further heat, so the face also looks wet.",
+      "explanation": "Tests linking everyday observations to vasodilation, vasoconstriction and sweating as mechanisms of thermoregulation. A common mistake is to say that blood moves away from the skin in order to cool the body."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A boy has not eaten since the previous evening, and his blood glucose level falls below normal. Describe the response that brings it back, naming the gland, the cells, the hormone and its action.",
+      "answer": "The pancreas responds to the low blood glucose level. In the Islets of Langerhans of the pancreas, the alpha cells secrete the hormone glucagon into the blood. Glucagon promotes the breakdown of stored glycogen into glucose, so glucose is released into the blood and its concentration rises towards the normal level. Because insulin from the beta cells lowers blood glucose and glucagon raises it, the two hormones act in opposite directions and keep glucose within a narrow range.",
+      "explanation": "Tests the antagonistic hormonal control of blood glucose. A common mistake is to name insulin, which is secreted by the beta cells and lowers glucose instead of raising it."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A two-year-old child with bowed legs and an elderly woman with a broken hip are both said to have \"weak bones\". Show how their conditions differ in their cause and in what has happened to the bone.",
+      "answer": "The child has rickets, which is caused mainly by a deficiency of vitamin D, often together with too little sunlight and a poor diet. Vitamin D is needed for the absorption of calcium and phosphate, so the bone matrix of a growing child fails to mineralise and the bones stay soft, weak and deformed, producing bowed legs. The woman has osteoporosis, in which mature bone loses density and becomes porous and brittle, commonly through ageing, hormonal changes after menopause, low calcium or vitamin D intake, and lack of physical activity; as a result even a slight fall can fracture the hip. Thus rickets is a failure of mineralisation in growing bones, whereas osteoporosis is a loss of bone mass in bone that has already formed.",
+      "explanation": "Tests the distinction between a nutritional deficiency disorder of childhood and a degenerative disorder of later life. A common mistake is to treat both simply as \"calcium deficiency\" without considering the age of the patient and the different mechanism."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A student sows ten bean seeds in each of three pots. Pot P contains dry sandy soil, pot Q contains waterlogged soil, and pot R contains moist soil kept at about 25 °C. All three pots stand in the same room. Predict what happens in each pot and explain the role of the conditions involved.",
+      "answer": "The seeds in pot R germinate: water softens the seed coat and activates the enzymes, oxygen in the air spaces of the moist soil allows aerobic respiration to supply energy, and the temperature is suitable for enzyme activity. The seeds in pot P do not germinate because there is far too little water. The seeds in pot Q germinate poorly or not at all, because waterlogged soil has no air spaces, so the seeds cannot carry out aerobic respiration even though water is plentiful. Light is not essential for bean seeds, so the conditions in pot R are sufficient.",
+      "explanation": "Tests prediction from the conditions required for germination and the ability to identify the limiting factor in each pot. A common mistake is to claim that light is necessary for every seed to germinate."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "A farmer grows beans in a field for one season and then finds that the soil holds more nitrate than before, although no nitrogen fertilizer was added. Explain how the beans could have enriched the soil.",
+      "answer": "The roots of the beans form nodules containing nitrogen-fixing bacteria such as Rhizobium, which convert atmospheric nitrogen gas into ammonia and ammonium compounds that plants can absorb. The bean plant uses these compounds to build its proteins, and when the roots and fallen leaves decay, decomposers release ammonia from the dead organic matter. Nitrifying bacteria then convert this ammonia first to nitrites and then to nitrates in the soil, and the next crop can absorb these nitrates. Free-living soil bacteria such as Azotobacter also add fixed nitrogen in the same way.",
+      "explanation": "Tests the nitrogen cycle applied to an agricultural situation. A common mistake is to believe that the plant itself can use nitrogen gas directly, or that the bacteria simply \"add fertilizer\" rather than convert N2 into usable compounds."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "A small dairy finds that a batch of yogurt has stayed liquid instead of setting into curd, although fresh milk was used and a culture was added. Using the factors that affect fermentation, suggest three possible causes and explain how each would prevent setting.",
+      "answer": "Curd sets only when lactic acid bacteria such as Lactobacillus ferment the milk sugar into lactic acid, and the rising acidity makes the milk proteins coagulate and thicken. If the incubation temperature was outside the organism's optimum range, its enzymes would work slowly and too little acid would be produced. If the starter culture was of the wrong type or too small in amount, there would be too few bacteria to generate enough acid in the time allowed. If contaminating microorganisms entered the milk, they would compete with the culture and could change the product instead of souring it properly. A wrong pH, a poor supply of nutrients, or a fermentation time that was too short would also leave the milk liquid.",
+      "explanation": "Tests application of the conditions of fermentation to a failed production batch. A common mistake is to assume the milk was already spoiled rather than to consider temperature, starter culture and contamination as the cause of poor acid production."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "sq",
+      "question": "A vaccine is given to a healthy child months before she is likely to meet a particular pathogen. Explain why this timing works and what her body will do when it meets the real pathogen a year later.",
+      "answer": "The vaccine contains a weakened, killed or partial form of the pathogen, or its toxins or surface proteins, which the immune system recognises as foreign but which cannot cause the full disease. White blood cells respond by producing specific antibodies against these antigens, and some of them become memory cells that remain in the body for a long time. When the real pathogen is met a year later, these memory cells recognise it at once and trigger a fast, strong production of antibodies that destroys the pathogen before it can cause illness. The vaccine must therefore be given before the infection, while the child is healthy and has time to build up this memory.",
+      "explanation": "Tests the link between memory cells and the timing of immunisation. A common mistake is to say that the vaccine attacks the pathogen directly, or that it can only work once an infection has already begun."
+    }
+  ]
+}

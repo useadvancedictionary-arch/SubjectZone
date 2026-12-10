@@ -1,0 +1,436 @@
+{
+ "subjectId": "pak_studies_x",
+ "grade": "class_x",
+ "subject": "Pakistan Studies",
+ "dataFile": "/data/class_x_pak_studies.json",
+ "totalChapters": 13,
+ "totalQuestionsSolved": 189,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Ideological Basis of Pakistan",
+   "totalQuestions": 16,
+   "sections": [
+    {
+     "code": "C1A",
+     "name": "Chapter 1 Answer the Following Questions",
+     "count": 7
+    },
+    {
+     "code": "C1B",
+     "name": "Chapter 1 Fill in the Blanks",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C1A",
+     "question": "What are the sources of an ideology?",
+     "answer": "The sources of an ideology include religion, culture, history, geography, and the collective experiences of a nation. For Pakistan, the primary source is Islam — the Quran and Sunnah — along with the historical experiences of Muslims in the subcontinent."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C1B",
+     "question": "The basis of the ideology of Pakistan is ___.",
+     "answer": "Islam"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Making of Pakistan",
+   "totalQuestions": 15,
+   "sections": [
+    {
+     "code": "C2A",
+     "name": "Chapter 2 Answer the Following Questions",
+     "count": 10
+    },
+    {
+     "code": "C2B",
+     "name": "Chapter 2 Fill in the Blanks",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C2A",
+     "question": "Outline the main features of the Two-Nation Theory?",
+     "answer": "The Two-Nation Theory states that: (1) Muslims and Hindus are two distinct nations with different religions, cultures, and civilizations, (2) They cannot live together under one political system, (3) Muslims need a separate homeland to preserve their identity, (4) The theory was the ideological basis for the creation of Pakistan, (5) It was championed by Sir Syed Ahmed Khan, Allama Iqbal, and Quaid-i-Azam."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C2B",
+     "question": "Muslim League was established in ___.",
+     "answer": "1906"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Constitutional Development in Islamic Republic of Pakistan",
+   "totalQuestions": 14,
+   "sections": [
+    {
+     "code": "C3A",
+     "name": "Chapter 3 Answer the Following Questions",
+     "count": 6
+    },
+    {
+     "code": "C3B",
+     "name": "Chapter 3 Fill in the Blanks",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C3A",
+     "question": "Why is a Constitution necessary for a country?",
+     "answer": "A Constitution is necessary because it: (1) Defines the structure and powers of government, (2) Protects the fundamental rights of citizens, (3) Establishes the rule of law, (4) Provides a framework for governance, (5) Defines the relationship between the state and its citizens, (6) Ensures stability and continuity in the political system."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C3B",
+     "question": "Primitive man lived in small ___ units.",
+     "answer": "family"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Land and Climate of Pakistan",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "C4A",
+     "name": "Chapter 4 Answer the Following Questions",
+     "count": 9
+    },
+    {
+     "code": "C4B",
+     "name": "Chapter 4 Fill in the Blanks",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C4A",
+     "question": "What do you understand by Climate?",
+     "answer": "Climate refers to the average weather conditions of a place over a long period of time (usually 30 years or more). It includes temperature, rainfall, humidity, wind patterns, and seasonal variations. Climate is different from weather, which refers to short-term atmospheric conditions."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C4B",
+     "question": "The long border between Pakistan and Afghanistan is called ___.",
+     "answer": "Durand Line"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Resources of Pakistan",
+   "totalQuestions": 14,
+   "sections": [
+    {
+     "code": "C5A",
+     "name": "Chapter 5 Answer the Following Questions",
+     "count": 9
+    },
+    {
+     "code": "C5B",
+     "name": "Chapter 5 Fill in the Blanks",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C5A",
+     "question": "Describe the importance of resources.",
+     "answer": "Resources are essential for: (1) Economic development and growth, (2) Meeting the basic needs of the population (food, water, shelter), (3) Industrial production and manufacturing, (4) Energy generation, (5) National security and self-reliance, (6) Improving the quality of life. Proper management of resources is crucial for sustainable development."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C5B",
+     "question": "The people involved in a number of tasks are called ___.",
+     "answer": "human resources"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Industrial Development in Pakistan",
+   "totalQuestions": 15,
+   "sections": [
+    {
+     "code": "C6A",
+     "name": "Chapter 6 Answer the Following Questions",
+     "count": 8
+    },
+    {
+     "code": "C6B",
+     "name": "Chapter 6 Fill in the Blanks",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C6A",
+     "question": "What is meant by industry?",
+     "answer": "Industry refers to the economic activity concerned with the processing of raw materials and manufacture of goods in factories. It includes large-scale manufacturing (textiles, steel, cement), small-scale industries, and cottage industries. Industry is a key driver of economic development."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C6B",
+     "question": "Industry is the ___ of economic development.",
+     "answer": "backbone"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "The Population of Pakistan",
+   "totalQuestions": 13,
+   "sections": [
+    {
+     "code": "C7A",
+     "name": "Chapter 7 Answer the Following Questions",
+     "count": 6
+    },
+    {
+     "code": "C7B",
+     "name": "Chapter 7 Fill in the Blanks",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C7A",
+     "question": "Describe the size and composition of the population of Pakistan.",
+     "answer": "Pakistan is the 5th most populous country in the world with over 220 million people (2023 census). The population composition includes: (1) Punjab — largest province by population (~53%), (2) Sindh — second largest (~23%), (3) KPK — third largest (~16%), (4) Balochistan — largest by area but smallest by population (~6%), (5) Federal areas. The population is young, with about 60% under the age of 30."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C7B",
+     "question": "The last Census in Pakistan was held in the year ___.",
+     "answer": "2023"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Culture of Pakistan",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "C8A",
+     "name": "Chapter 8 Answer the Following Questions",
+     "count": 7
+    },
+    {
+     "code": "C8B",
+     "name": "Chapter 8 Fill in the Blanks",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C8A",
+     "question": "Describe the characteristics of culture.",
+     "answer": "Characteristics of culture include: (1) Culture is learned, not inherited, (2) It is shared by members of a society, (3) It is transmitted from generation to generation, (4) It is dynamic and changes over time, (5) It includes both material (objects, art) and non-material (values, beliefs) aspects, (6) It varies from society to society, (7) It shapes the behavior and identity of a people."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C8B",
+     "question": "Pakistan's national language is ___.",
+     "answer": "Urdu"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Education in Pakistan",
+   "totalQuestions": 15,
+   "sections": [
+    {
+     "code": "C9A",
+     "name": "Chapter 9 Answer the Following Questions",
+     "count": 9
+    },
+    {
+     "code": "C9B",
+     "name": "Chapter 9 Fill in the Blanks",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C9A",
+     "question": "Describe the importance of education in the development of a country.",
+     "answer": "Education is important for development because: (1) It creates a skilled and knowledgeable workforce, (2) It promotes scientific and technological advancement, (3) It reduces poverty and inequality, (4) It improves health outcomes, (5) It strengthens democracy through informed citizens, (6) It promotes social mobility, (7) It drives economic growth and innovation."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C9B",
+     "question": "No real progress is possible without ___.",
+     "answer": "education"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Pakistan - A Welfare State",
+   "totalQuestions": 15,
+   "sections": [
+    {
+     "code": "C10A",
+     "name": "Chapter 10 Answer the Following Questions",
+     "count": 10
+    },
+    {
+     "code": "C10B",
+     "name": "Chapter 10 Fill in the Blanks",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C10A",
+     "question": "What is meant by a Welfare State?",
+     "answer": "A Welfare State is a state in which the government plays a key role in protecting and promoting the economic and social well-being of its citizens. It is based on principles of equality of opportunity, equitable distribution of wealth, and public responsibility for those unable to avail themselves of the minimal provisions for a good life."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C10B",
+     "question": "Government is making efforts to establish an ___ society in Pakistan.",
+     "answer": "egalitarian"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "The Civic Life in Pakistan",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "C11A",
+     "name": "Chapter 11 Answer the Following Questions",
+     "count": 3
+    },
+    {
+     "code": "C11B",
+     "name": "Chapter 11 Fill in the Blanks",
+     "count": 3
+    },
+    {
+     "code": "C11C",
+     "name": "Chapter 11 Practical Work",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C11A",
+     "question": "Describe the rights and obligations (duties) of a citizen.",
+     "answer": "Rights of a citizen: (1) Right to life and liberty, (2) Freedom of speech and expression, (3) Freedom of religion, (4) Right to education, (5) Right to property, (6) Equality before law, (7) Right to vote. Obligations/Duties: (1) Obeying the laws, (2) Paying taxes, (3) Defending the country, (4) Respecting the rights of others, (5) Participating in civic life, (6) Protecting public property."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C11B",
+     "question": "In democracy there is ___ and freedom of expression.",
+     "answer": "equality"
+    },
+    {
+     "type": "activity",
+     "sectionCode": "C11C",
+     "question": "Make a chart and write down the rights of a citizen in it.",
+     "answer": "Chart of Citizen's Rights: (1) Right to Life — every citizen has the right to life and liberty, (2) Freedom of Speech — right to express opinions freely, (3) Freedom of Religion — right to practice one's faith, (4) Right to Education — free and compulsory education up to matriculation, (5) Right to Property — right to acquire and own property, (6) Equality before Law — all citizens equal in the eyes of law, (7) Right to Vote — every adult citizen can vote, (8) Right to Fair Trial — right to due…"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Protection of Human Rights",
+   "totalQuestions": 17,
+   "sections": [
+    {
+     "code": "C12A",
+     "name": "Chapter 12 Answer the Following Questions",
+     "count": 4
+    },
+    {
+     "code": "C12B",
+     "name": "Chapter 12 Fill in the Blanks",
+     "count": 10
+    },
+    {
+     "code": "C12C",
+     "name": "Chapter 12 Practical Work",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C12A",
+     "question": "Write in your words the basic features of human rights.",
+     "answer": "Basic features of human rights: (1) They are universal — applicable to all humans regardless of race, religion, or nationality, (2) They are inalienable — cannot be taken away, (3) They are indivisible — all rights are equally important, (4) They include civil, political, economic, social, and cultural rights, (5) They are protected by international law, (6) They include the right to life, liberty, equality, and dignity."
+    },
+    {
+     "type": "short_answer",
+     "sectionCode": "C12B",
+     "question": "Classify: Abiding by law — is it a right or obligation?",
+     "answer": "Obligation. Abiding by the law is a fundamental duty of every citizen. It ensures order, justice, and the protection of everyone's rights in society."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C12C",
+     "question": "___ are those rights which are inherent in every person by virtue of being a human being.",
+     "answer": "Human rights"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Protection of Citizen's Rights and the Role of Institutions",
+   "totalQuestions": 7,
+   "sections": [
+    {
+     "code": "C13A",
+     "name": "Chapter 13 Answer the Following Questions",
+     "count": 4
+    },
+    {
+     "code": "C13B",
+     "name": "Chapter 13 Fill in the Blanks",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "short_answer",
+     "sectionCode": "C13A",
+     "question": "Elucidate the Role of the ombudsperson in redressal of public grievances.",
+     "answer": "The Ombudsperson (Mohtasib/Wafaqi Mohtasib) plays a crucial role by: (1) Investigating complaints against government agencies, (2) Addressing maladministration and injustice, (3) Providing a free and accessible mechanism for citizens, (4) Recommending corrective actions, (5) Protecting citizens' rights against bureaucratic abuse, (6) The institution was established in 1983 in Pakistan."
+    },
+    {
+     "type": "fill_blank",
+     "sectionCode": "C13B",
+     "question": "The institution of Ombudsman (Mohtasib) is generally referred as the ___.",
+     "answer": "Wafaqi Mohtasib"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

@@ -1,4 +1,4 @@
-const { app, BrowserWindow, protocol } = require('electron');
+const { app, BrowserWindow, protocol, shell } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
@@ -43,6 +43,20 @@ function createWindow() {
     show: false,
   });
   win.once('ready-to-show', () => win.show());
+
+  // Keep the app window on the bundled app; send mail and web links to the OS.
+  const isExternal = (url) => /^(https?:|mailto:)/i.test(url);
+  win.webContents.setWindowOpenHandler(({ url }) => {
+    if (isExternal(url)) shell.openExternal(url);
+    return { action: 'deny' };
+  });
+  win.webContents.on('will-navigate', (event, url) => {
+    if (!url.startsWith('app://subjectzone/')) {
+      event.preventDefault();
+      if (isExternal(url)) shell.openExternal(url);
+    }
+  });
+
   win.loadURL('app://subjectzone/index.html');
 }
 

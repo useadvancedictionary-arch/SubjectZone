@@ -1,0 +1,635 @@
+{
+ "subjectId": "chemistry_xii",
+ "grade": "class_xii",
+ "subject": "Chemistry",
+ "dataFile": "/data/class_xii_chemistry.json",
+ "totalChapters": 13,
+ "totalQuestionsSolved": 330,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Chapter 1",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 12
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Descriptive Questions",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "Melting and boiling points regularly decrease down the group in:",
+     "options": [
+      "Group IA",
+      "Group IIIA",
+      "Group VIIA",
+      "Group VIIIA"
+     ],
+     "answer": "(c) Group VIIA"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "Give reason: Ionization energy decreases from top to bottom in s-block elements?",
+     "answer": "Ionization energy decreases down the group because atomic size increases due to addition of new electron shells, outer electrons are farther from the nucleus, shielding effect increases reducing effective nuclear charge, and less energy is required to remove the outermost electron."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1C",
+     "question": "Draw a flow diagram of contact process and describe various steps involved in the manufacturing of sulphuric acid.",
+     "answer": "Contact Process: Step 1: Production of SO&#8322; (S + O&#8322; &#8594; SO&#8322; or roasting pyrites). Step 2: Purification (dust removal, washing, drying, arsenic removal). Step 3: Catalytic oxidation 2SO&#8322; + O&#8322; &#8596; 2SO&#8323; (V&#8322;O&#8325; catalyst, 450&deg;C, 98% conversion). Step 4: Absorption SO&#8323; + H&#8322;SO&#8324; &#8594; H&#8322;S&#8322;O&#8321; (oleum). Step 5: Dilution H&#8322;S&#8322;O&#8321; + H&#8322;O &#8594; 2H&#8322;SO&#8324;."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Chapter 2",
+   "totalQuestions": 36,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 19
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 Descriptive Questions",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "Zn&#8314;&#8314; ion is colourless because:",
+     "options": [
+      "Its undergoes d-d transition of electron",
+      "Its 3d orbitals have all unpaired electrons",
+      "Its 3d orbitals have all paired electrons",
+      "Its d orbitals split up into t&#8322;g and eg"
+     ],
+     "answer": "Its 3d orbitals have all paired electrons. Zn&#8314;&#8314; = [Ar] 3d&#8309; &#8212; all d-electrons paired, no d-d transition possible, no visible light absorbed."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "Write the IUPAC name of Na&#8322;[Pt(OH)&#8324;].",
+     "answer": "Sodium tetrahydroxidoplatinate(II). Complex anion [Pt(OH)&#8324;]&#8315;&#8314;: four hydroxido ligands around Pt. Charge: 2(+1) + x + 4(&#8315;1) = 0 &#8594; x = +2. Anionic complex &#8594; \"-platinate\" suffix."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2C",
+     "question": "Explain the trend of paramagnetic behavior in 3d-series of transition elements.",
+     "answer": "Paramagnetism arises from unpaired electrons. Across 3d series: Sc (1 unpaired, 3d&#185;) &#8594; Mn (5 unpaired, 3d&#8309;) &#8594; Zn (0 unpaired, 3d&#8309;). Magnetic moment (&#956; = &#8730;n(n+2) BM) rises to max at Mn then falls to zero at Zn."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Chapter 3",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 9
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Descriptive Questions",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "The functional group that contains a nitrogen atom is:",
+     "options": [
+      "Alcohol",
+      "Ketone",
+      "Ester",
+      "Amide"
+     ],
+     "answer": "Amide group is &#8722;CONH&#8322; (or &#8722;CONHR, &#8722;CONR&#8322;), containing nitrogen bonded to a carbonyl carbon. Alcohol (&#8722;OH), ketone (&gt;C=O), ester (&#8722;COO&#8722;) contain only C, H, O."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "Define organic chemistry and give the significance of some organic compounds in everyday life.",
+     "answer": "Organic chemistry: study of carbon-containing compounds (excluding CO&#8322;, carbonates, cyanides). Carbon's catenation and tetravalency create enormous variety. Significance: Food (carbohydrates, proteins, fats), Clothing (cotton, wool, nylon), Medicine (aspirin, penicillin), Fuel (petrol, diesel, natural gas), Plastics (polyethylene, PVC), Soaps/detergents."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3C",
+     "question": "Describe the natural sources of organic compounds.",
+     "answer": "1) Plants: carbohydrates (cellulose, starch, sugars), proteins, oils, alkaloids (morphine, quinine), terpenes, resins, dyes, vitamins. 2) Animals: proteins (wool, silk), fats, hormones, enzymes. 3) Coal: from ancient vegetation; destructive distillation yields coke, coal tar (benzene, toluene, phenol, naphthalene), coal gas, ammonia liquor. 4) Petroleum: from marine organisms; fractional distillation gives gasoline, diesel, kerosene, lubricating oil; petrochemicals for plastics, fibres, drugs. …"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Chapter 4",
+   "totalQuestions": 39,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Descriptive Questions",
+     "count": 23
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "Which of the following molecule possess acyl functional group:",
+     "options": [
+      "R-CO-X",
+      "R-CONH&#8322;",
+      "R-COO-CH&#8323;",
+      "R-CO-R"
+     ],
+     "answer": "Acyl group is R-C(=O)-. R-CO-X (acyl halide) directly possesses the acyl functional group. R-CONH2 (amide), R-COOCH3 (ester), R-CO-R (ketone) are derivatives classified by their own names."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "Why IUPAC system of nomenclature is preferred on common system of naming of organic compounds?",
+     "answer": "IUPAC preferred because: (1) Universal: one name per compound, accepted worldwide. (2) Systematic: rules-based, name uniquely describes structure. (3) Comprehensive: can name any compound no matter how complex. (4) Unambiguous: each structure has exactly one IUPAC name. (5) Scalable: new compounds named as discovered. Common names still used for simple compounds (acetic acid, toluene) but IUPAC is the scientific standard."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4C",
+     "question": "Give the IUPAC name of CH&#8323;&#8722;CO&#8722;O&#8722;CH(CH&#8323;)&#8322;.",
+     "answer": "Isopropyl ethanoate. Ester: acyl part CH&#8323;CO&#8722; = ethanoate (from ethanoic acid); alkyl part &#8722;CH(CH&#8323;)&#8322; = isopropyl."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Chapter 5",
+   "totalQuestions": 27,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Descriptive Questions",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "The final product obtained when hydrogen bromide (HBr) is added to an ethyne molecule:",
+     "options": [
+      "Bromo ethene",
+      "1,1-dibromo ethane",
+      "1,2-bromo ethane",
+      "1,1,2,2 tetra bromoethane"
+     ],
+     "answer": "1,1-dibromo ethane. HC≡CH + HBr → CH₂=CHBr (1st addition, Markovnikov). CH₂=CHBr + HBr → CH₃CHBr₂ (2nd addition, both Br on same carbon)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "Give three differences between aliphatic and aromatic hydrocarbons?",
+     "answer": "(1) Structure: aliphatic = open-chain or non-aromatic cyclic; aromatic = contain benzene ring(s). (2) Reactivity: aliphatic undergo addition (alkenes/alkynes) or substitution (alkanes); aromatic prefer electrophilic substitution, resist addition to preserve aromaticity. (3) Combustion: aliphatic burn with clean flame (lower C:H ratio); aromatic burn with smoky sooty flame (high carbon content)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5C",
+     "question": "Draw the orbital structures of the following hydrocarbons. (i) Ethane (ii) Ethylene (iii) Acetylene",
+     "answer": "(i) Ethane (C₂H₆): each C is sp³ hybridised, tetrahedral geometry (109.5°). One sp³–sp³ overlap = C–C σ bond; six sp³–1s overlaps = C–H σ bonds. All σ bonds, fully saturated. (ii) Ethylene (C₂H₄): each C is sp² hybridised, planar (120°). sp²–sp² = C–C σ; four sp²–1s = C–H σ; unhybridised 2p–2p side-by-side overlap = C–C π bond. C=C = one σ + one π. (iii) Acetylene (C₂H₂): each C is sp hybridised, linear (180°). sp–sp = C–C σ; two sp–1s = C–H σ; two sets of 2p–2p side-by-side = two C–C π bonds. …"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Chapter 6",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 Descriptive Questions",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "Which of the following composition justifies the secondary alkyl halide?",
+     "options": [
+      "R₃CX",
+      "R₂CHX",
+      "RCH₂X",
+      "CH₃X"
+     ],
+     "answer": "R₂CHX. In a secondary (2°) alkyl halide, the halogen-bearing carbon is bonded to two other carbons and one H. R₃CX = tertiary; RCH₂X = primary; CH₃X = methyl."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "How are alkyl halides prepared by the reaction of alcohol with (i) HX (ii) PX₃ (iii) SOCl₂. Give the equations.",
+     "answer": "(i) R-OH + HX → R-X + H₂O. Example: CH₃CH₂OH + HCl →(ZnCl₂)→ CH₃CH₂Cl + H₂O. Reactivity: HI > HBr > HCl. (ii) 3R-OH + PX₃ → 3R-X + H₃PO₃. Example: 3CH₃CH₂OH + PBr₃ → 3CH₃CH₂Br + H₃PO₃. (iii) R-OH + SOCl₂ → R-Cl + SO₂↑ + HCl↑ (Darzens halogenation). Best method — gaseous by-products escape, pyridine neutralises HCl."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6C",
+     "question": "How can you define nucleophilic substitution reactions? Describe the mechanisms of SN¹ and SN² reactions.",
+     "answer": "Definition: Nu⁻ + R-LG → R-Nu + LG⁻. Nucleophile replaces leaving group in substrate. SN¹ mechanism (2 steps): Step 1 (slow, RDS): R-LG → R⁺ + LG⁻ (carbocation formation, unimolecular). Step 2 (fast): R⁺ + Nu⁻ → R-Nu. Characteristics: Rate = k[substrate]; favours 3° substrates (stable carbocations); racemisation at chiral centres; polar protic solvents; weak nucleophiles. SN² mechanism (1 step concerted): Nu⁻ + R-LG → [Nu···R···LG]‡ → R-Nu + LG⁻. Backside attack, pentacoordinate transition stat…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Chapter 7",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 Descriptive Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "In the molecule of phenol, the carbon atom which is attached to hydroxyl group is:",
+     "options": [
+      "sp-hybridized",
+      "sp²-hybridized",
+      "sp³-hybridized",
+      "Unhybridized"
+     ],
+     "answer": "sp²-hybridized. The hydroxyl group in phenol is attached to an aromatic ring carbon. All carbons in benzene ring are sp²-hybridized (trigonal planar, 120° bond angles), forming the delocalised π-system."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7B",
+     "question": "Define Phenol. Write the equations for the preparation of Phenol from (i) Chlorobenzene (ii) Sodium benzene sulphonate.",
+     "answer": "Phenol: aromatic compound with –OH directly attached to benzene ring. C₆H₅OH. (i) Dow's Process: C₆H₅Cl + NaOH →(350°C, 150 atm)→ C₆H₅ONa + HCl; C₆H₅ONa + HCl → C₆H₅OH + NaCl. (ii) Fusion: C₆H₅SO₃Na + 2NaOH →(fusion)→ C₆H₅ONa + Na₂SO₃ + H₂O; C₆H₅ONa + HCl → C₆H₅OH + NaCl."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7C",
+     "question": "(a) What are alcohols? How are alcohols classified? (b) Starting from Grignard reagent how is primary, secondary and tertiary alcohol prepared?",
+     "answer": "(a) Alcohols: organic compounds with –OH on sp³ carbon. R–OH. Classification by –OH count: monohydric (1 OH, e.g. ethanol), dihydric (2 OH, e.g. ethylene glycol), trihydric (3 OH, e.g. glycerol), polyhydric (>3 OH). By carbon type: 1° (RCH₂OH), 2° (R₂CHOH), 3° (R₃COH). (b) Grignard + carbonyl → alcohol after hydrolysis. 1°: RMgX + HCHO → RCH₂OH. 2°: RMgX + R'CHO → RCH(R')OH. 3°: RMgX + R'COR'' → RC(R')(R'')OH."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Chapter 8",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX8A",
+     "name": "Exercise 8 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX8B",
+     "name": "Exercise 8 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX8C",
+     "name": "Exercise 8 Descriptive Questions",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX8A",
+     "question": "Ketones when treated with LiAlH₄, they reduce to:",
+     "options": [
+      "Primary alcohol",
+      "Secondary alcohol",
+      "Tertiary alcohol",
+      "Dihydric alcohol"
+     ],
+     "answer": "Ketones (R–CO–R') are reduced by LiAlH₄ to secondary alcohols: R–CO–R' + 4[H] → R–CH(OH)–R'. The carbonyl carbon becomes a chiral centre bearing –OH and two alkyl groups = 2° alcohol."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8B",
+     "question": "Give reasons for the following: (i) BP of aldehydes and ketones is lower than alcohol (ii) Formaldehyde is highly soluble in water as compared to other aldehydes (iii) Oxidation of aldehydes is faster than ketones.",
+     "answer": "(i) Aldehydes/ketones have dipole-dipole interactions but lack O–H bond for intermolecular H-bonding; alcohols form strong H-bonds. E.g., acetone BP 56°C vs isopropanol BP 82°C. (ii) HCHO is smallest aldehyde, no hydrocarbon chain, high polarity, maximum H-bonding with water → completely miscible (formalin 37%). (iii) Aldehydes have C–H bond on carbonyl carbon, easily broken; ketones have no C–H on carbonyl C, oxidation requires C–C bond cleavage (much harsher conditions)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8C",
+     "question": "What are aldehydes and ketones? Describe the structure and type of hybridization in them.",
+     "answer": "Aldehydes: R–CHO (carbonyl at terminal, bonded to at least one H). Ketones: R–CO–R' (carbonyl internal, bonded to two C groups). Carbonyl carbon: sp²-hybridized, 3 σ bonds + 1 π bond (C=O), trigonal planar, ~120°. C=O highly polar: C is δ⁺ (electrophilic), O is δ⁻ (nucleophilic). Oxygen also ~sp² with two lone pairs."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Chapter 9",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX9A",
+     "name": "Exercise 9 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX9B",
+     "name": "Exercise 9 Short Questions",
+     "count": 4
+    },
+    {
+     "code": "EX9C",
+     "name": "Exercise 9 Descriptive Questions",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX9A",
+     "question": "The most common compound found in pineapple is:",
+     "options": [
+      "Acetic acid",
+      "Ethanol",
+      "Acetone",
+      "Ethyl butanoate"
+     ],
+     "answer": "Ethyl butanoate (ethyl butyrate, CH₃CH₂CH₂COOC₂H₅) is the ester responsible for the characteristic fruity smell of pineapple. Esters are widely used as artificial flavouring agents."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9B",
+     "question": "Explain why: (i) BP of carboxylic acids are higher than alcohol (ii) Structure of carboxylic acid is trigonal planar.",
+     "answer": "(i) Carboxylic acids form cyclic dimers through two intermolecular H-bonds between –OH of one molecule and C=O of another, effectively doubling molecular mass for IMF purposes. Alcohols form weaker linear H-bond chains. E.g., acetic acid (MW 60, BP 118°C) vs propanol (MW 60, BP 97°C). (ii) Carboxyl carbon is sp²-hybridized: 3 σ bonds (to R, –OH O, =O O) + 1 π bond (C=O) = trigonal planar, ~120°."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9C",
+     "question": "How is carboxylic acid prepared by: (i) Carbonation of Grignard reagent (ii) Hydrolysis of alkyl nitriles (iii) Oxidation of primary alcohols.",
+     "answer": "(i) RMgX + CO₂ →(dry ether)→ R–COOMgX →(H₃O⁺)→ R–COOH (chain +1 C). E.g., CH₃MgBr + CO₂ → CH₃COOH. (ii) R–CN + 2H₂O + HCl →(heat)→ R–COOH + NH₄Cl (acid hydrolysis) or R–CN + NaOH + H₂O → R–COONa + NH₃ →(HCl)→ R–COOH. (iii) R–CH₂OH →(K₂Cr₂O₇/H⁺)→ R–CHO → R–COOH. E.g., CH₃CH₂OH → CH₃CHO → CH₃COOH."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Chapter 10",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX10A",
+     "name": "Exercise 10 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX10B",
+     "name": "Exercise 10 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX10C",
+     "name": "Exercise 10 Descriptive Questions",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX10A",
+     "question": "Starch and Sucrose are examples of:",
+     "options": [
+      "Monosaccharides and Disaccharides",
+      "Disaccharides and Oligosaccharides",
+      "Polysaccharides and Disaccharides",
+      "Monosaccharides and Polysaccharides"
+     ],
+     "answer": "Starch is a polysaccharide (glucose polymer for plant energy storage). Sucrose is a disaccharide (glucose + fructose linked by glycosidic bond). Together: polysaccharide + disaccharide."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10B",
+     "question": "Mention the three main functions of lipids.",
+     "answer": "(1) Energy storage: most concentrated energy source (~9 kcal/g), stored as triglycerides in adipose tissue. (2) Structural component of cell membranes: phospholipids + cholesterol form lipid bilayer providing barrier and fluidity. (3) Insulation and protection: subcutaneous fat insulates against heat loss; fat pads protect vital organs (kidneys, heart) from mechanical shock."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10C",
+     "question": "What are Carbohydrates? Give their classification on the basis of structure.",
+     "answer": "Carbohydrates: organic compounds of C, H, O with formula Cₙ(H₂O)ₙ; polyhydroxy aldehydes (aldoses) or ketones (ketoses) and condensation products. Most abundant biomolecules. Classification by structure: (1) Monosaccharides — simplest, cannot hydrolyse further. Trioses (3C: glyceraldehyde), tetroses (4C), pentoses (5C: ribose, deoxyribose), hexoses (6C: glucose, fructose, galactose), heptoses (7C). (2) Oligosaccharides — yield 2-10 monosaccharides on hydrolysis. Disaccharides: sucrose (glu+fru)…"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Chapter 11",
+   "totalQuestions": 18,
+   "sections": [
+    {
+     "code": "EX11A",
+     "name": "Exercise 11 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX11B",
+     "name": "Exercise 11 Short Questions",
+     "count": 4
+    },
+    {
+     "code": "EX11C",
+     "name": "Exercise 11 Descriptive Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX11A",
+     "question": "Super glue is chemically named as:",
+     "options": [
+      "Cyano acrylate",
+      "Polyvinyl acetate",
+      "Epoxy resins",
+      "Polyurethane"
+     ],
+     "answer": "Super glue = cyanoacrylate (methyl/ethyl-2-cyanoacrylate). Polymerizes rapidly with trace moisture (anionic polymerization). Cyano (—C≡N) + ester (—COOR) groups make C=C highly reactive. Polyvinyl acetate = white glue; epoxy = two-part; polyurethane = foam adhesive."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11B",
+     "question": "Give the scope of pharmaceutical industries in Pakistan.",
+     "answer": "Pharmaceutical industry scope in Pakistan: (1) Domestic market: 220M+ population, growing healthcare needs; produces ~60% of country's medicinal requirements. (2) Manufacturing: 600+ units producing antibiotics, analgesics, cardiovascular drugs, vitamins, vaccines. (3) Employment: thousands of pharmacists, chemists, technicians. (4) Export potential: to Middle East, Africa, Central Asia, SE Asia; WHO-GMP certified facilities. (5) Generic medicines: major producer of affordable generics for lowe…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11C",
+     "question": "How can you define Cosmetics? Describe four cosmetics which are commonly used.",
+     "answer": "Cosmetics: substances applied to external body parts (skin, hair, nails, lips, teeth) for cleansing, beautifying, promoting attractiveness, or altering appearance — without affecting body structure/functions. Unlike drugs, do not treat/prevent disease. May contain colourants, fragrances, preservatives, emulsifiers, active ingredients. Four commonly used: (1) Nail polish: coloured lacquer for nails. Components: nitrocellulose (film former), ethyl acetate (solvent), resins (adhesion), pigments (c…"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Chapter 12",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "EX12A",
+     "name": "Exercise 12 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX12B",
+     "name": "Exercise 12 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX12C",
+     "name": "Exercise 12 Descriptive Questions",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX12A",
+     "question": "The greenhouse gas is:",
+     "options": [
+      "Oxygen (O₂)",
+      "Nitrogen (N₂)",
+      "Argon (Ar)",
+      "Carbon dioxide (CO₂)"
+     ],
+     "answer": "CO₂ is the primary greenhouse gas — absorbs infrared radiation emitted by Earth's surface and re-radiates it back, warming the atmosphere. O₂, N₂, Ar are diatomic/monatomic with no dipole moment change during vibration → not greenhouse gases. Other GHGs: CH₄, N₂O, H₂O vapour, CFCs, O₃."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12B",
+     "question": "Write the name of four segments of atmosphere and mention in which segment we live.",
+     "answer": "Four atmospheric layers (surface upward): (1) Troposphere (0-11 km): lowest layer, all weather phenomena, temp decreases ~6.5°C/km, ~75% atmospheric mass, almost all water vapour. WE LIVE HERE. (2) Stratosphere (11-50 km): contains ozone layer (15-35 km) absorbing UV; temp increases with altitude; very dry; jet aircraft fly here. (3) Mesosphere (50-85 km): temp decreases (coldest layer ~-90°C at top); meteors burn up from friction. (4) Thermosphere (85-600+ km): temp increases dramatically (up …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12C",
+     "question": "What is the effect of acid rain on human health and what measures can be taken to prevent acid rain?",
+     "answer": "Acid rain: rainfall pH below 5.0 (normal ~5.6). Forms when SO₂ + NOₓ react with water vapour/O₂ → H₂SO₄ + HNO₃: 2SO₂ + O₂ + 2H₂O → 2H₂SO₄; 4NO₂ + O₂ + 2H₂O → 4HNO₃. Health effects: (1) Respiratory: fine sulphate/nitrate particles penetrate deep into lungs → asthma, bronchitis, emphysema, reduced lung function. (2) Cardiovascular: airborne particulates from SO₂/NOₓ precursors increase heart attack/stroke risk. (3) Heavy metal contamination: acid rain leaches toxic metals (Al, Pb, Hg, Cd) from so…"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Chapter 13",
+   "totalQuestions": 17,
+   "sections": [
+    {
+     "code": "EX13A",
+     "name": "Exercise 13 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX13B",
+     "name": "Exercise 13 Short Questions",
+     "count": 4
+    },
+    {
+     "code": "EX13C",
+     "name": "Exercise 13 Descriptive Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX13A",
+     "question": "The energy of IR radiations is:",
+     "options": [
+      "Higher than radio waves",
+      "Higher than U.V waves",
+      "Lower than micro waves",
+      "Higher than x-rays"
+     ],
+     "answer": "Higher than radio waves. In the electromagnetic spectrum, IR radiations lie between microwaves and visible light. Their energy is higher than radio waves and microwaves but lower than UV and x-rays."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX13B",
+     "question": "What types of nuclei are detected in proton NMR spectroscopy?",
+     "answer": "Proton NMR (¹H NMR) spectroscopy detects hydrogen-1 (¹H) nuclei, also called protons. These are the most abundant NMR-active nuclei in organic compounds. Nuclei must have an odd mass number or odd atomic number to exhibit NMR activity. Other NMR-active nuclei include ¹³C, ¹⁹F, and ³¹P."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX13C",
+     "question": "What information about the structure of a molecule we can get from mass spectroscopy? Give the applications of mass spectroscopy.",
+     "answer": "Mass spectrometry determines the mass to charge ratio (m/z) of ions. Information obtained: (1) Molecular mass from molecular ion peak (M⁺) — ethanol shows M⁺ at m/z=46. (2) Fragmentation pattern reveals structure — ethanol fragments at m/z=31 (CH₂OH⁺) and m/z=15 (CH₃⁺). (3) Isotope patterns identify elements like Cl, Br. (4) Functional groups identified by specific fragment losses. Process: vapours bombarded with high energy electron beam → molecular ion Z⁺ + ē⁻ → ions pass through magnetic fie…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

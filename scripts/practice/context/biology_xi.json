@@ -1,0 +1,666 @@
+{
+ "subjectId": "biology_xi",
+ "grade": "class_xi",
+ "subject": "Biology",
+ "dataFile": "/data/class_xi_biology.json",
+ "totalChapters": 14,
+ "totalQuestionsSolved": 329,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Biological Molecules",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Detailed Answers",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "The slight negative charge at one end of one water molecule is attracted to the slight positive charge of another water molecule. What is this attraction called?",
+     "options": [
+      "Covalent bond",
+      "Hydrogen bond",
+      "Ionic bond",
+      "Hydrophilic bond"
+     ],
+     "answer": "(b) Hydrogen bond"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "Why water molecules are called amphoteric in nature?",
+     "answer": "Water is called amphoteric (amphiprotic) because it can act both as an acid and as a base. It donates a proton to a base (forming OH⁻) and accepts a proton from an acid (forming H₃O⁺). Pure water also ionizes slightly: 2H₂O ⇌ H₃O⁺ + OH⁻."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX1C",
+     "question": "Describe the properties and roles of starch, glycogen, cellulose and chitin.",
+     "answer": "Starch: homopolymer of α-glucose with amylose (unbranched, α-1,4) and amylopectin (branched, α-1,6); main energy-storage carbohydrate of plants (seeds, tubers); gives blue-black colour with iodine; digested by amylase. Glycogen: highly branched polymer of α-glucose; the animal storage carbohydrate ('animal starch'), stored in liver and muscle cells; its many branch ends allow rapid glucose release. Cellulose: unbranched polymer of β-glucose joined by β-1,4 linkages; straight chains form microfi…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Enzymes",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 Detailed Answers",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "Which of the following statements is (are) true about enzyme catalyzed reactions?",
+     "options": [
+      "The reaction is faster than the same reaction in the absence of the enzyme.",
+      "The free energy change of the reaction is opposite from the reaction in the absence of the enzyme.",
+      "The reaction always goes in the direction toward chemical equilibrium.",
+      "Both a and b."
+     ],
+     "answer": "(a) The reaction is faster than the same reaction in the absence of the enzyme."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "Why enzymes are specific in nature?",
+     "answer": "Enzymes are specific because each enzyme has an active site with a particular shape, charge and chemical environment that is complementary only to its own substrate. Only that substrate can bind and form the enzyme–substrate complex, so each enzyme catalyses one type of reaction."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX2C",
+     "question": "What is enzyme? explain characteristics of enzyme.",
+     "answer": "An enzyme is a biological catalyst, almost always a globular protein (a few are RNA ribozymes), that accelerates a specific chemical reaction by lowering its activation energy without being consumed. Characteristics: 1. High catalytic efficiency — increases reaction rate by 10⁶–10¹³ times. 2. Specificity — each enzyme acts on a particular substrate or type of bond. 3. Reversible action — catalyses the reaction in either direction. 4. Temperature sensitive — maximum activity at an optimum temper…"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Cell Structure and Function",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Detailed Answers",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "A primary objective of cell fractionation is to",
+     "options": [
+      "View the structure of cell membranes.",
+      "Identify the enzymes outside the organelles.",
+      "Determine the size of various organelles.",
+      "Separate the major organelles so that their particular functions can be determined."
+     ],
+     "answer": "(d) Separate the major organelles so that their particular functions can be determined."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "Why lysosome is called suicidal sacs?",
+     "answer": "Lysosomes contain powerful hydrolytic enzymes. If their membrane ruptures, these enzymes are released into the cytoplasm and digest the cell's own components, causing autolysis and cell death. Because they can destroy the cell that contains them, lysosomes are called suicidal sacs."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX3C",
+     "question": "Describe structure and functions of rough and smooth endoplasmic reticulum.",
+     "answer": "The endoplasmic reticulum (ER) is a network of membranes extending through the cytoplasm, continuous with the nuclear envelope. Rough ER: bears ribosomes on its outer surface and consists of flattened, stacked cisternae. It synthesizes secretory and membrane proteins, folds them, adds carbohydrate chains (glycosylation) and transports them to the Golgi apparatus. It is abundant in protein-secreting cells such as pancreatic and liver cells. Smooth ER: lacks ribosomes and is more tubular. It synt…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Bioenergetics",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Detailed Answers",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "Chlorophyll-a is almost identical to chlorophyll-b but slight structural difference between them is enough to give",
+     "options": [
+      "Similar energy during the light reaction",
+      "Different absorptive spectrum",
+      "Different product during the Calvin cycle",
+      "All of these"
+     ],
+     "answer": "(b) Different absorptive spectrum"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "Why antenna complex contains other pigments with chlorophyll?",
+     "answer": "The antenna complex contains carotenoids and chlorophyll-b along with chlorophyll-a because these accessory pigments absorb wavelengths of light that chlorophyll-a absorbs poorly (especially blue-green and green-yellow regions). The absorbed energy is transferred by resonance to the reaction-centre chlorophyll-a. This broadens the range of the solar spectrum that can be used and protects chlorophyll from photo-oxidation."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX4C",
+     "question": "Explain in detail light independent phase of photosynthesis.",
+     "answer": "The light-independent phase (Calvin cycle, dark reaction) occurs in the stroma of the chloroplast. It uses the ATP and NADPH produced in the light reaction to reduce CO₂ into carbohydrate. It has three stages: 1. Carbon fixation: CO₂ combines with ribulose bisphosphate (RuBP, 5C) in a reaction catalysed by rubisco, forming an unstable 6C compound that splits into two molecules of 3-phosphoglycerate (3-PGA, 3C). 2. Reduction: each 3-PGA is phosphorylated by ATP to 1,3-bisphosphoglycerate and the…"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Acellular Life",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 9
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 12
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Detailed Answers",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "Viruses evolve by using the",
+     "options": [
+      "Cellular organelles",
+      "Cellular enzymes",
+      "Cellular energy",
+      "All of them"
+     ],
+     "answer": "(d) All of them"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "Discuss the living and nonliving status of virus.",
+     "answer": "Viruses show features of both living and non-living things. Living features: they possess genetic material (DNA or RNA), can replicate inside a host cell, mutate and evolve, transmit hereditary information and show host specificity. Non-living features: they are acellular, have no cytoplasm, organelles, ribosomes or metabolism, cannot generate energy or synthesize proteins, can be crystallized and stored like chemicals, and cannot reproduce outside a living host. Because they are inert outside …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX5C",
+     "question": "Explain the lytic life cycle of Bacteriophage with labelled diagram.",
+     "answer": "The lytic cycle of a bacteriophage (e.g. T4 phage) has five stages: 1. Adsorption — the tail fibres recognize and bind specific receptors on the bacterial cell wall. 2. Penetration — the tail sheath contracts and the tail tube injects phage DNA into the bacterial cytoplasm; the empty capsid remains outside. 3. Biosynthesis — phage DNA takes over the host machinery. Host DNA is degraded, and phage DNA and proteins are synthesized using bacterial ribosomes, nucleotides, enzymes and ATP. 4. Assemb…"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Prokaryotes",
+   "totalQuestions": 18,
+   "sections": [
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 Detailed Answers",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "Explain the structure of bacteria in detail with labelled diagram.",
+     "answer": "Bacteria are unicellular prokaryotes, usually 0.5–5 µm in size. Their structure includes: 1. Shapes: cocci (spherical), bacilli (rod-shaped), spirilla (spiral) and vibrios (comma-shaped). 2. Capsule: a gelatinous layer of polysaccharide or protein outside the cell wall; it protects the cell and helps in attachment; present only in some bacteria. 3. Cell wall: made of peptidoglycan (murein), gives shape and protection; Gram-positive walls are thick, Gram-negative walls are thin with an outer mem…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX6C",
+     "question": "What are the domains of classification? Differentiate them.",
+     "answer": "Modern classification divides living organisms into three domains proposed by Carl Woese (1990): Bacteria, Archaea and Eukarya. Bacteria: - Prokaryotic, no nucleus or membrane-bound organelles. - Cell wall contains peptidoglycan (murein). - Membrane lipids have ester-linked fatty acids. - 70S ribosomes; RNA polymerase is simple. - Examples: E. coli, Lactobacillus, cyanobacteria. Archaea: - Prokaryotic, but cell wall lacks peptidoglycan (made of pseudopeptidoglycan, protein or polysaccharide). -…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Protoctists and Fungi",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 MCQs",
+     "count": 9
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 Detailed Answers",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "Which of the following is true about the Kingdom Protista",
+     "options": [
+      "All organisms are prokaryotes",
+      "All organisms are eukaryotes",
+      "All organisms are autotrophic",
+      "All organisms are heterotrophic"
+     ],
+     "answer": "(b) All organisms are eukaryotes"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7B",
+     "question": "Why is the kingdom Protista considered to be an artificial taxon?",
+     "answer": "The kingdom Protista is considered artificial because it is not based on a single common ancestor (it is polyphyletic). It is a convenience group into which all eukaryotes that are not plants, animals or fungi are placed. Its members differ widely in nutrition (photosynthetic, heterotrophic, mixotrophic), locomotion (flagella, cilia, pseudopodia, none), cell covering, reproduction and life cycle. Molecular studies show that some protists are closer to plants, some to animals and some to fungi, …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX7C",
+     "question": "Write down general characteristics of Protostista and diversity among Protostista?",
+     "answer": "General characteristics: 1. Eukaryotic — true nucleus, mitochondria, endoplasmic reticulum and Golgi apparatus present. 2. Mostly unicellular, though some form colonies or simple multicellular thalli. 3. Nutrition may be photoautotrophic (algae), heterotrophic (protozoa, slime moulds) or mixotrophic (Euglena). 4. Locomotion by flagella, cilia, pseudopodia or none. 5. Cell covering may be a cell wall (cellulose, silica, chitin), pellicle or naked membrane. 6. Reproduction asexual (binary fission…"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Diversity Among Plants",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX8A",
+     "name": "Exercise 8 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX8B",
+     "name": "Exercise 8 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX8C",
+     "name": "Exercise 8 Detailed Answers",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX8A",
+     "question": "The rapid diversification of plants occurred in the period:",
+     "options": [
+      "Silurian",
+      "Devonian",
+      "Carboniferous",
+      "Paleozoic"
+     ],
+     "answer": "(b) Devonian"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8B",
+     "question": "How life cycle of plants shows alternation of generations?",
+     "answer": "The plant life cycle alternates between a haploid gametophyte (n) and a diploid sporophyte (2n). The sporophyte produces spores by meiosis; the spores germinate into the gametophyte, which produces gametes by mitosis. Fusion of gametes forms a zygote that develops into the sporophyte. Thus the two generations alternate regularly: sporophyte → meiosis → spores → gametophyte → gametes → syngamy → zygote → sporophyte. In bryophytes the gametophyte is dominant, in pteridophytes both are independent…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX8C",
+     "question": "Define plants. Discuss evolutionary relation in plants.",
+     "answer": "Plants are multicellular, eukaryotic, autotrophic organisms with cellulose cell walls, chlorophyll-a and b, and starch as the main storage carbohydrate. They develop from embryos retained within the female gametophyte and show alternation of generations. Evolutionary relationships: 1. Green algae (charophytes) are the closest relatives and ancestors of land plants; both have cellulose walls, chlorophyll-a and b, and starch. 2. Bryophytes (liverworts, hornworts, mosses) are the earliest land pla…"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Diversity Among Animals",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX9A",
+     "name": "Exercise 9 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX9B",
+     "name": "Exercise 9 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX9C",
+     "name": "Exercise 9 Detailed Answers",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX9A",
+     "question": "Choose the incorrect pair?",
+     "options": [
+      "Sponges → Spicules.",
+      "Cnidaria → Nematocysts.",
+      "Segmented worm → Psuedopodia.",
+      "Arthropoda → jointed legs."
+     ],
+     "answer": "(c) Segmented worm → Psuedopodia."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9B",
+     "question": "How animals are classified?",
+     "answer": "Animals are classified using a hierarchy of morphological, developmental and molecular features. The main criteria are: 1. Level of organisation — cellular (sponges), tissue (cnidarians), organ and organ-system. 2. Symmetry — asymmetrical, radial or bilateral. 3. Germ layers — diploblastic (ectoderm and endoderm) or triploblastic (ectoderm, mesoderm, endoderm). 4. Body cavity — acoelomate, pseudocoelomate or coelomate. 5. Embryonic development — protostome (mouth from blastopore, determinate cl…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX9C",
+     "question": "Discuss the basic factors which helps in classification of animals",
+     "answer": "The main factors used to classify animals are: 1. Body plan and level of organisation — cellular, tissue, organ or organ-system. 2. Symmetry — asymmetrical (sponges), radial (cnidarians, adult echinoderms) or bilateral (most animals). 3. Germ layers — diploblastic or triploblastic. 4. Body cavity — acoelomate, pseudocoelomate or coelomate; its mode of formation (schizocoely or enterocoely). 5. Embryonic development — cleavage pattern (radial or spiral; determinate or indeterminate), fate of the…"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Forms and Functions in Plant",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX10A",
+     "name": "Exercise 10 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX10B",
+     "name": "Exercise 10 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX10C",
+     "name": "Exercise 10 Detailed Answers",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX10A",
+     "question": "From where Plants primarily obtain essential nutrients:",
+     "options": [
+      "Water",
+      "Air",
+      "Soil",
+      "Light"
+     ],
+     "answer": "(c) Soil"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10B",
+     "question": "Why mineral nutrients are necessary for plants?",
+     "answer": "Mineral nutrients are needed because they: 1. Are constituents of essential compounds — N and S in proteins, P in nucleic acids and ATP, Mg in chlorophyll, Fe in cytochromes, Ca in cell walls. 2. Act as cofactors and activators of enzymes (Mg, Mn, Zn, Fe, Cu). 3. Maintain osmotic potential and turgor (K, Cl). 4. Take part in oxidation-reduction reactions (Fe, Cu) and electron transport. 5. Are needed for synthesis of hormones and secondary metabolites. 6. Maintain pH and ionic balance. 7. Are r…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX10C",
+     "question": "Give an account of exchange of gases in plants?",
+     "answer": "Gas exchange in plants occurs mainly through stomata, lenticels and the general body surface. 1. Stomata: minute pores in the epidermis, each bounded by two guard cells. They allow CO₂ to enter for photosynthesis and O₂ and water vapour to leave. Guard cells swell when turgid and open the pore; loss of turgor closes it. Stomata are more numerous on the lower surface of dicot leaves and on both surfaces of monocot leaves. 2. Lenticels: loose groups of cells in the cork of stems, roots and fruits…"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Holozoic Nutrition",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX11A",
+     "name": "Exercise 11 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX11B",
+     "name": "Exercise 11 Short Questions",
+     "count": 9
+    },
+    {
+     "code": "EX11C",
+     "name": "Exercise 11 Detailed Answers",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX11A",
+     "question": "The process of nutrition does not include this:",
+     "options": [
+      "Taking in of food",
+      "Breaking down of food",
+      "Absorption of nutrients",
+      "Removal of undigested food"
+     ],
+     "answer": "(d) Removal of undigested food"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11B",
+     "question": "List out the stages in holozoic nutrition.",
+     "answer": "Holozoic nutrition in animals consists of five stages: 1. Ingestion — taking food into the body through the mouth (or through the cell surface in unicellular forms). 2. Digestion — mechanical and chemical breakdown of complex food into simple, diffusible molecules. 3. Absorption — passage of the soluble digested molecules through the gut lining into blood or lymph (or into the cytoplasm in unicellular forms). 4. Assimilation — utilization of the absorbed nutrients by cells for energy, growth, r…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX11C",
+     "question": "State and explain the process of digestion in Amoeba?",
+     "answer": "Amoeba is a unicellular eukaryotic protozoan and a microphagous feeder. It has no mouth or gut, so digestion is entirely intracellular and takes place in food vacuoles. 1. Ingestion: Amoeba extends temporary finger-like pseudopodia in the direction of a food particle. The pseudopodia form a cup-like food cup around the particle, their tips meet and fuse, and the membrane pinches off. The particle, together with a little water, is enclosed in a food vacuole inside the cytoplasm. This is phagocyt…"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Circulation",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX12A",
+     "name": "Exercise 12 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX12B",
+     "name": "Exercise 12 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX12C",
+     "name": "Exercise 12 Detailed Answers",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX12A",
+     "question": "Lymph most closely resembles which of the following?",
+     "options": [
+      "Blood",
+      "Urine",
+      "Plasma",
+      "Interstitial fluid"
+     ],
+     "answer": "(d) Interstitial fluid"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12B",
+     "question": "Why higher animals need circulatory system?",
+     "answer": "Higher animals are large and multicellular, so most of their cells lie far from the external environment. Diffusion alone is too slow over such distances — the time required for a substance to diffuse is proportional to the square of the distance it must travel. A circulatory system solves this problem by keeping the distance from blood to any cell very short: it transports oxygen, nutrients, hormones and water to the tissues and carries carbon dioxide and metabolic wastes away to the lungs, ki…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX12C",
+     "question": "Describe the structure of blood vessels in man.",
+     "answer": "The blood vessels of man form a continuous system of tubes of three main types — arteries, capillaries and veins — through which blood travels from the heart to the tissues and back. 1. Arteries. Arteries are thick-walled vessels that carry blood away from the heart. Their wall consists of three layers (tunics). The outer tunica externa is made of fibrous connective tissue containing collagen fibres, giving strength. The middle tunica media is the thickest layer and contains smooth muscle and e…"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Immunity",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "EX13A",
+     "name": "Exercise 13 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX13B",
+     "name": "Exercise 13 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX13C",
+     "name": "Exercise 13 Detailed Answers",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX13A",
+     "question": "The study of functioning and disorders of immune system is termed as:",
+     "options": [
+      "Immunity",
+      "Immune response",
+      "Immunology",
+      "all of these"
+     ],
+     "answer": "(c) Immunology"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX13B",
+     "question": "List out any six biochemical barriers.",
+     "answer": "The first line of defence includes biochemical barriers in the secretions that bathe the body surfaces. Six examples given in the textbook are: 1. Saliva — contains lysozyme and antibodies that destroy bacteria and washes microbes from the mouth. 2. Mucus — a sticky secretion that traps microorganisms and contains antimicrobial peptides. 3. Hydrochloric acid (HCl) — secreted by the gastric glands; its very low pH kills most swallowed pathogens. 4. Gastric juice — contains HCl and digestive enzy…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX13C",
+     "question": "State and explain how a bacterium is identified as non-self by our immune system.",
+     "answer": "The immune system must distinguish the body's own molecules (self) from those of invading microorganisms (non-self). A bacterium is identified as non-self because it carries molecules that are absent from human cells, and these molecules are recognised by several overlapping mechanisms. 1. Antigens and epitopes. Any foreign macromolecule that can elicit an immune response is called an antigen. Proteins and polysaccharides on the bacterial surface, such as cell-wall peptidoglycan, lipopolysaccha…"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Gaseous Exchange",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX14A",
+     "name": "Exercise 14 MCQs",
+     "count": 9
+    },
+    {
+     "code": "EX14B",
+     "name": "Exercise 14 Short Questions",
+     "count": 9
+    },
+    {
+     "code": "EX14C",
+     "name": "Exercise 14 Detailed Answers",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX14A",
+     "question": "In which part of the respiratory system, gaseous exchange takes place?",
+     "options": [
+      "Alveoli",
+      "Pharynx",
+      "Larynx",
+      "Trachea"
+     ],
+     "answer": "(a) Alveoli"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX14B",
+     "question": "When breathing process develop in animals?",
+     "answer": "Breathing (ventilation) develops in animals when the body becomes too large and too active for oxygen to reach every cell by diffusion through the body surface alone. In small or thin animals, gases can diffuse directly between the environment and the cells. As animals increase in size, their surface-area-to-volume ratio falls and the diffusion distance becomes too great, so specialised respiratory surfaces and a mechanism to move the respiratory medium over them become necessary. In mammals, t…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX14C",
+     "question": "What is respiration? Describe human respiratory system?",
+     "answer": "Respiration is the process by which the cells of an organism gain energy-rich ATP molecules by oxidising food molecules. In humans the chief food molecule is glucose, and aerobic respiration oxidises glucose with oxygen, releasing energy along with carbon dioxide and water: C6H12O6 + 6O2 → 6CO2 + 6H2O + energy (ATP) Respiration therefore includes breathing (ventilation), the exchange of gases in the lungs and tissues, and the cellular oxidation of food. Ventilation is the movement of air from t…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

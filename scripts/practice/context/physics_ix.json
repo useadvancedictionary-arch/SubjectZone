@@ -1,0 +1,333 @@
+{
+ "subjectId": "physics_ix",
+ "grade": "class_ix",
+ "subject": "Physics",
+ "dataFile": "/data/class_ix_physics.json",
+ "totalChapters": 9,
+ "totalQuestionsSolved": 172,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Physical Quantities and Measurement",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The least count of a metre rule is:",
+     "options": [
+      "1 mm",
+      "1 cm",
+      "0.1 mm",
+      "0.01 mm"
+     ],
+     "answer": "1 mm"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "Define base quantities and derived quantities.",
+     "answer": "Base quantities are fundamental physical quantities that cannot be defined in terms of other quantities (e.g., length, mass, time). Derived quantities are formed by combining base quantities through multiplication or division (e.g., speed = length/time, force = mass × acceleration)."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kinematics",
+   "totalQuestions": 16,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 8
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "A body is in motion if it:",
+     "options": [
+      "Changes its position with respect to surroundings",
+      "Remains at rest",
+      "Moves in a straight line",
+      "Moves with constant speed"
+     ],
+     "answer": "Changes its position with respect to surroundings"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "Differentiate between distance and displacement.",
+     "answer": "Distance is the total path length covered by a body (scalar quantity, always positive). Displacement is the shortest straight-line distance from initial to final position with direction (vector quantity, can be positive, negative, or zero)."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Dynamics",
+   "totalQuestions": 14,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 6
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The rate of change of momentum is equal to:",
+     "options": [
+      "Force",
+      "Acceleration",
+      "Velocity",
+      "Impulse"
+     ],
+     "answer": "Force"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "State Newton's second law of motion and derive F = ma.",
+     "answer": "Newton's second law: The rate of change of momentum of a body is directly proportional to the applied force. F = dp/dt = d(mv)/dt = m(dv/dt) = ma (for constant mass)."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Turning Effect of Forces",
+   "totalQuestions": 18,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "A pair of unlike parallel forces having different lines of force produce:",
+     "options": [
+      "equilibrium",
+      "torque",
+      "a couple",
+      "unstable equilibrium"
+     ],
+     "answer": "a couple"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "a) Define like and unlike forces. b) A pair of like parallel forces 15N each are acting on a body. Find their resultant. c) Two unlike parallel forces 10 N each acting along same line. Find their resultant.",
+     "answer": "a) Like forces act in the same direction; unlike forces act in opposite directions. b) Resultant of like forces = 15 + 15 = 30 N. c) Resultant of unlike forces = 10 - 10 = 0 N."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Forces and Matter",
+   "totalQuestions": 16,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 7
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Springs are used in brakes and clutches because they:",
+     "options": [
+      "Can store elastic potential energy",
+      "Are rigid",
+      "Cannot deform",
+      "Have high density"
+     ],
+     "answer": "Can store elastic potential energy"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "A student hangs different loads on a spring and measures the extension. Load (N): 0, 1, 2, 3, 4, 5. Extension (cm): 0, 2, 4, 6, 8, 10. Plot a graph and find the spring constant.",
+     "answer": "The graph is a straight line through origin. Spring constant k = F/x = 1N/0.02m = 50 N/m. (Using any pair: 2/0.04 = 50, 3/0.06 = 50, etc.)"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Gravitation",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 17
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "When a ball is thrown upward, the force of gravity acts:",
+     "options": [
+      "Downward throughout the motion",
+      "Upward throughout the motion",
+      "Downward only when falling",
+      "Zero at highest point"
+     ],
+     "answer": "Downward throughout the motion"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "Write down any four uses of artificial satellites.",
+     "answer": "1) Communication (TV, radio, telephone signals). 2) Weather forecasting and monitoring. 3) Navigation (GPS). 4) Scientific research and Earth observation. 5) Military surveillance."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Properties of Matter",
+   "totalQuestions": 10,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "In solids, particles are:",
+     "options": [
+      "Closely packed in fixed positions",
+      "Far apart and moving freely",
+      "Moderately close and sliding",
+      "In random motion"
+     ],
+     "answer": "Closely packed in fixed positions"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Energy Sources and Transfer of Energy",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 24
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Work done is equal to:",
+     "options": [
+      "F × d",
+      "F/d",
+      "F + d",
+      "F - d"
+     ],
+     "answer": "F × d"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "Define work and state its SI unit.",
+     "answer": "Work is done when a force moves a body through a distance in the direction of force. W = Fd. SI unit is Joule (J) = N·m."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Thermal Properties of Matter",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Section A",
+     "count": 11
+    },
+    {
+     "code": "B",
+     "name": "Section B",
+     "count": 13
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Heat is a form of:",
+     "options": [
+      "Energy",
+      "Force",
+      "Power",
+      "Pressure"
+     ],
+     "answer": "Energy"
+    },
+    {
+     "type": "structured",
+     "sectionCode": "B",
+     "question": "Differentiate between heat and temperature.",
+     "answer": "Heat is thermal energy in transit between bodies due to temperature difference (measured in Joules). Temperature is the degree of hotness or coldness of a body (measured in Kelvin, Celsius, or Fahrenheit). Heat flows from higher to lower temperature."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

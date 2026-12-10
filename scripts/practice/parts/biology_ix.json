@@ -1,0 +1,174 @@
+{
+  "subjectId": "biology_ix",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "A health team records the number of dengue cases in each town of a district and uses statistical tests to compare the rates. Which branch of biology is being applied?",
+      "options": [
+        "Anatomy",
+        "Biometry",
+        "Entomology",
+        "Pharmacology"
+      ],
+      "correctAnswer": "(b) Biometry",
+      "answer": "Biometry, also called biostatistics, is the application of statistical methods to biological data and problems. Comparing disease rates between towns is a statistical treatment of biological data, so the work belongs to biometry rather than to anatomy, entomology or pharmacology.",
+      "explanation": "Tests whether students can match a real investigation to the correct branch of biology instead of only recalling definitions."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "Hospitals use ultrasound scans and laser treatment, while archaeologists use carbon dating on ancient remains. Explain what these examples show about the relationship between biology and physics.",
+      "answer": "They show that biology is linked with physics through biophysics, which applies the laws and techniques of physics to explain living processes and to study biological material. Ultrasound and lasers are physical techniques used for diagnosis and treatment, and carbon dating uses radioactive isotopes to estimate the age of fossils and other remains. The examples therefore show that biological problems are often solved with methods borrowed from physics.",
+      "explanation": "Checks whether students can interpret real examples as evidence of the link between biology and physics rather than merely listing branches."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "In a germination experiment, 60 seeds were sown and 45 seedlings appeared. What is the ratio of germinated seeds to seeds that did not germinate?",
+      "options": [
+        "3:1",
+        "1:3",
+        "4:1",
+        "1:4"
+      ],
+      "correctAnswer": "(a) 3:1",
+      "answer": "Forty-five seeds germinated and 15 did not, so the ratio of germinated to non-germinated seeds is 45:15. Dividing both values by 15 gives the simplified ratio 3:1.",
+      "explanation": "Tests whether students can build a ratio from experimental data in the stated order, a step where the terms are often inverted."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A student claims that plants grow faster when they are spoken to kindly and wants to present this claim as a scientific hypothesis. Explain why the claim is not yet acceptable and what the student must do.",
+      "answer": "A scientific hypothesis must be a tentative explanation that can be tested and can be shown to be false. The claim as written is vague, because it does not say how kind speaking or plant growth will be measured, or what result would count as evidence against it. The student must restate it in a testable form, for example predicting a measurable difference in growth between plants that are spoken to and plants that are not, and then test it by experiment.",
+      "explanation": "Tests the idea that testability and falsifiability, not merely being a guess, make a statement a scientific hypothesis."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "Two animals are placed in the same class but in different orders. What does this tell us about them?",
+      "options": [
+        "They must belong to the same species.",
+        "They are more closely related to each other than to animals placed in a different class.",
+        "They must belong to the same family.",
+        "They cannot belong to the same phylum."
+      ],
+      "correctAnswer": "(b) They are more closely related to each other than to animals placed in a different class.",
+      "answer": "Both animals share the class taxon, which lies above order, so they have more features in common with each other than with animals that are placed in a different class. They are not necessarily in the same family or species, because those ranks are lower and more specific than order.",
+      "explanation": "Tests understanding of the hierarchy as a series of nested groups rather than a list to be memorised."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A newly discovered organism is single-celled, has a true nucleus and lives in pond water. Explain, using the five-kingdom system, why it is placed in kingdom Protista and not in kingdom Monera.",
+      "answer": "Kingdom Monera contains prokaryotic organisms, which lack a true nucleus and membrane-bound organelles, while kingdom Protista contains unicellular eukaryotic organisms with a true nucleus. The new organism has a true nucleus and lives in water, matching Protista, whose members are mostly aquatic. It cannot be placed in Monera because the presence of a true nucleus rules out a prokaryotic cell.",
+      "explanation": "Tests application of the defining difference between Monera and Protista, namely prokaryotic versus eukaryotic organisation."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "Which of the following structures is absent in a bacterial cell?",
+      "options": [
+        "Cell wall",
+        "Ribosome",
+        "Mitochondrion",
+        "Cell membrane"
+      ],
+      "correctAnswer": "(c) Mitochondrion",
+      "answer": "Bacteria are prokaryotic cells, and prokaryotic cells have no membrane-bound organelles. A mitochondrion is a membrane-bound organelle, so it is absent, while the cell wall, ribosomes and cell membrane are all present in bacterial cells.",
+      "explanation": "Tests whether students can apply the prokaryote and eukaryote distinction to a specific cell structure."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A light microscope has a 10x eyepiece and a 40x objective lens. Calculate the total magnification, and explain why a higher magnification alone does not always give a clearer image.",
+      "answer": "The total magnification is found by multiplying the power of the eyepiece by the power of the objective lens, so 10 x 40 gives 400x. A clearer image also depends on resolution, which is the smallest distance at which two points can still be seen as separate. Magnifying beyond the resolving power of the lenses only makes the image larger and blurrier, which is why the electron microscope reveals finer detail by using the much shorter wavelength of electrons.",
+      "explanation": "Tests the calculation of magnification and the distinction between magnification and resolution, which students often treat as the same thing."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A cell with a diploid chromosome number of 24 completes meiosis I. What is the condition of each daughter cell at this stage?",
+      "options": [
+        "12 chromosomes, each made of two chromatids",
+        "24 chromosomes, each made of one chromatid",
+        "12 chromosomes, each made of one chromatid",
+        "6 chromosomes, each made of two chromatids"
+      ],
+      "correctAnswer": "(a) 12 chromosomes, each made of two chromatids",
+      "answer": "Meiosis I is the reduction division, so the diploid number 24 is halved to 12 in each daughter cell. The homologous chromosomes separate in anaphase I, but the sister chromatids stay joined at the centromere, so each of the 12 chromosomes still consists of two chromatids.",
+      "explanation": "Tests whether students can apply the 2n to n reduction and remember that chromatids separate only in meiosis II."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "Explain why a cell produced at the end of meiosis I is described as haploid even though each of its chromosomes still has two chromatids.",
+      "answer": "Haploid means that the cell contains one chromosome from each homologous pair, not that every chromosome has a single chromatid. During anaphase I the homologous chromosomes separate and move to opposite poles while the sister chromatids remain attached at the centromere. The daughter cell therefore has half the original chromosome number, but its chromosomes are still duplicated until the chromatids separate in meiosis II.",
+      "explanation": "Targets the common confusion between chromosome number and chromatid number when defining haploid."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "A drug slows an enzyme-controlled reaction because its molecules bind to the enzyme's active site and block the substrate. How is this drug best described?",
+      "options": [
+        "As a cofactor",
+        "As a competitive inhibitor",
+        "As an activator",
+        "As a prosthetic group"
+      ],
+      "correctAnswer": "(b) As a competitive inhibitor",
+      "answer": "An inhibitor is a molecule that decreases enzyme activity, and a competitive inhibitor binds to the active site so that the substrate cannot occupy it. Because the drug competes with the substrate for the same site, it is a competitive inhibitor rather than a cofactor, an activator or a prosthetic group.",
+      "explanation": "Tests whether students can identify the type of inhibitor from its mode of action instead of only defining the terms."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "A biological washing powder contains a protease that removes protein stains most effectively at about 37 degrees Celsius. Predict what happens to its cleaning action in boiling water and explain why.",
+      "answer": "In boiling water the cleaning action would fall sharply because the high temperature denatures the protease. The enzyme is a protein, and heat far above its optimum changes the shape of its active site, so the substrate can no longer bind and the reaction rate drops. Because the enzyme is not consumed in the reaction, the loss of activity is due to the change in its shape rather than to the enzyme being used up.",
+      "explanation": "Tests the effect of going above the optimum temperature and the idea that denaturation changes the shape of the active site."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "If the light-dependent reactions in a chloroplast were switched off, which process would stop almost immediately?",
+      "options": [
+        "Glycolysis in the cytoplasm",
+        "The Calvin cycle",
+        "Transpiration from the leaves",
+        "Absorption of water by root hairs"
+      ],
+      "correctAnswer": "(b) The Calvin cycle",
+      "answer": "The Calvin cycle takes place in the stroma and uses the ATP and NADPH produced by the light-dependent reactions to fix carbon dioxide into glucose. If the light reactions stop, that supply is cut off, so the Calvin cycle cannot continue. Glycolysis, transpiration and water absorption are not driven by the products of the light reactions.",
+      "explanation": "Tests the link between the two phases of photosynthesis and why the dark reaction cannot run without the light reaction."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "A leaf is brightly lit but supplied with air from which carbon dioxide has been removed. Explain why the leaf stops producing glucose even though its light reactions are still working.",
+      "answer": "The light reactions continue to produce ATP and NADPH, but these products are used in the stroma by the Calvin cycle to fix carbon dioxide into glucose. With no carbon dioxide available, the carbon-fixing step cannot take place, so no glucose is formed. The light reactions alone release oxygen by photolysis of water but do not build carbohydrate.",
+      "explanation": "Tests whether students can separate the two phases and identify carbon dioxide as the raw material fixed in the stroma."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "A patient is diagnosed with beriberi. Name the deficient vitamin, state its role in the body, and name two foods that are good sources of it.",
+      "answer": "The deficient vitamin is vitamin B1, or thiamine, which is needed for energy metabolism. Beriberi is the deficiency disease, and whole grains and meat are listed as good sources of this vitamin. Because B vitamins are water-soluble, they are not stored in the body and are easily excreted, so they must be supplied regularly in the diet.",
+      "explanation": "Tests the link between a deficiency disease, the vitamin responsible and its dietary sources."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "mcq",
+      "question": "Which blood vessel carries deoxygenated blood away from the heart?",
+      "options": [
+        "Aorta",
+        "Pulmonary vein",
+        "Pulmonary artery",
+        "Vena cava"
+      ],
+      "correctAnswer": "(c) Pulmonary artery",
+      "answer": "The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs, so it is the exception to the rule that arteries carry oxygenated blood. The aorta carries oxygenated blood away from the left ventricle, the pulmonary vein returns oxygenated blood to the left atrium, and the vena cava brings deoxygenated blood to the right atrium.",
+      "explanation": "Tests the named exception to the artery and vein oxygen rule and knowledge of the heart's blood flow."
+    }
+  ]
+}

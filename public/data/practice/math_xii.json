@@ -1,0 +1,174 @@
+{
+  "subjectId": "math_xii",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Evaluate lim x→4 (sqrt(x + 5) − 3)/(x − 4).",
+      "options": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "The limit does not exist"
+      ],
+      "correctAnswer": "(b) 1/6",
+      "answer": "Substitution gives 0/0, so rationalise the numerator: (sqrt(x + 5) − 3)/(x − 4) = [(x + 5) − 9]/[(x − 4)(sqrt(x + 5) + 3)]. The numerator is x − 4, which cancels with the denominator, leaving 1/(sqrt(x + 5) + 3) for x ≠ 4. Letting x → 4 gives 1/(sqrt(9) + 3) = 1/6.",
+      "explanation": "This tests rationalisation of a radical limit; cancelling the factor (x − 4) before substituting is essential, otherwise the 0/0 form is mistaken for a non-existent limit."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "If x^2 + xy = 6, what is the value of dy/dx at the point (2, 1)?",
+      "options": [
+        "2.5",
+        "−4",
+        "−5/2",
+        "−1"
+      ],
+      "correctAnswer": "(c) −5/2",
+      "answer": "Differentiate both sides implicitly with respect to x: 2x + y + x(dy/dx) = 0. At (2, 1) this becomes 4 + 1 + 2(dy/dx) = 0, so dy/dx = −5/2. The point is on the curve because 2^2 + 2 × 1 = 6, so the calculation applies.",
+      "explanation": "The product xy needs the product rule, producing the extra term y; omitting it leaves 2x + x(dy/dx) = 0, which gives the wrong value −2, and solving carelessly often reverses the sign."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "Find the equation of the tangent to the curve y = x^3 − 4x at the point where x = 2.",
+      "options": [
+        "y − 16 = 8x",
+        "y = 4x − 8",
+        "y = 8x",
+        "y = 8x − 16"
+      ],
+      "correctAnswer": "(d) y = 8x − 16",
+      "answer": "dy/dx = 3x^2 − 4, so at x = 2 the slope of the tangent is 3 × 4 − 4 = 8. The point of contact is (2, 2^3 − 8) = (2, 0). Point-slope form gives y − 0 = 8(x − 2), that is y = 8x − 16.",
+      "explanation": "The slope comes from the derivative evaluated at the point, not from the ratio y/x; using the y-coordinate as the slope produces y = 8x."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A particle moves in a plane so that its position at time t is r(t) = (t^2 + 1)i + (3t − 2)j. What is its speed at t = 2?",
+      "options": [
+        "5 units/s",
+        "7 units/s",
+        "sqrt(13) units/s",
+        "25 units/s"
+      ],
+      "correctAnswer": "(a) 5 units/s",
+      "answer": "Velocity is v(t) = r′(t) = 2t i + 3 j, so at t = 2 the velocity is 4i + 3j. Speed is the magnitude of this vector: sqrt(4^2 + 3^2) = sqrt(25) = 5 units/s.",
+      "explanation": "Speed is the magnitude of the velocity vector, not one of its components; taking the i-component alone gives 4 and adding the components gives 7."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "Evaluate the definite integral of x(x^2 + 1)^3 dx from x = 0 to x = 2.",
+      "options": [
+        "156",
+        "39",
+        "78",
+        "624"
+      ],
+      "correctAnswer": "(c) 78",
+      "answer": "Substitute u = x^2 + 1, so du = 2x dx and x dx = du/2; the limits x = 0 and x = 2 become u = 1 and u = 5. The integral equals (1/2) times the integral of u^3 du from 1 to 5, that is (1/2)[u^4/4] from 1 to 5 = (5^4 − 1^4)/8 = 624/8 = 78.",
+      "explanation": "It tests substitution in a definite integral; forgetting the factor 1/2 from du = 2x dx gives 624/4 = 156 instead of 78."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "Find the equation of the line through (2, −5) that is parallel to 3x − 4y + 7 = 0.",
+      "options": [
+        "3x + 26 = 4y",
+        "3x − 4y − 26 = 0",
+        "4x + 3y − 7 = 0",
+        "3x − 4y − 16 = 0"
+      ],
+      "correctAnswer": "(b) 3x − 4y − 26 = 0",
+      "answer": "The given line can be written y = (3/4)x + 7/4, so its slope is 3/4 and a parallel line has the same slope. Hence y + 5 = (3/4)(x − 2), which gives 4y + 20 = 3x − 6, that is 3x − 4y − 26 = 0. Substituting (2, −5) checks it: 6 + 20 − 26 = 0.",
+      "explanation": "Parallel lines share the slope but not the constant term; keeping +7 from the original line and so producing 3x + 26 = 4y is the standard error."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "mcq",
+      "question": "What is the eccentricity of the ellipse 4x^2 + 25y^2 = 100?",
+      "options": [
+        "2/5",
+        "sqrt(21)/2",
+        "sqrt(21)/5",
+        "5/sqrt(21)"
+      ],
+      "correctAnswer": "(c) sqrt(21)/5",
+      "answer": "Dividing by 100 gives x^2/25 + y^2/4 = 1, so a^2 = 25 and b^2 = 4 with the major axis along the x-axis. Then c^2 = a^2 − b^2 = 25 − 4 = 21, so c = sqrt(21). The eccentricity is e = c/a = sqrt(21)/5 ≈ 0.917.",
+      "explanation": "Eccentricity is c/a, not c/b; dividing by the minor semi-axis gives sqrt(21)/2, and using b/a gives the unrelated value 2/5."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "mcq",
+      "question": "The family of straight lines y = cx passes through the origin. What is its family of orthogonal trajectories?",
+      "options": [
+        "y^2 − x^2 = k",
+        "y = −cx",
+        "y = kx^2",
+        "x^2 + y^2 = k"
+      ],
+      "correctAnswer": "(d) x^2 + y^2 = k",
+      "answer": "For y = cx the slope at (x, y) is c = y/x, so an orthogonal trajectory has slope −1/(y/x) = −x/y. Thus dy/dx = −x/y, which separates to y dy = −x dx. Integrating gives y^2/2 = −x^2/2 + C, that is x^2 + y^2 = k, a family of circles centred at the origin that cut every line y = cx at right angles.",
+      "explanation": "It tests the negative-reciprocal slope condition followed by separation of variables; merely reflecting the line to y = −cx does not make it perpendicular at every crossing."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "Evaluate lim x→0 (1 − cos 4x)/x^2 by using the standard limit lim θ→0 (sin θ)/θ = 1.",
+      "answer": "Use the identity 1 − cos 4x = 2 sin^2(2x). Then (1 − cos 4x)/x^2 = 2 sin^2(2x)/x^2 = 2 × 4 × [sin(2x)/(2x)]^2 = 8[sin(2x)/(2x)]^2. As x → 0, 2x → 0, so sin(2x)/(2x) → 1 and the expression tends to 8 × 1^2 = 8. A numerical check supports this: at x = 0.001 the expression equals 7.99999.",
+      "explanation": "It combines a double-angle identity with the standard sine limit; a common error is to take sin^2(2x)/x^2 → 1 and lose the factor 4 that comes from the 2x inside the sine."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "Differentiate y = x^2 e^(−3x) with respect to x, and hence find the value of dy/dx at x = 1, leaving the answer in terms of e.",
+      "answer": "Apply the product rule with u = x^2 and v = e^(−3x): u′ = 2x and, by the chain rule, v′ = −3e^(−3x). Therefore dy/dx = 2x e^(−3x) + x^2(−3e^(−3x)) = e^(−3x)(2x − 3x^2) = x e^(−3x)(2 − 3x). At x = 1 this gives dy/dx = 1 × e^(−3) × (2 − 3) = −e^(−3) ≈ −0.0498. A numerical derivative of x^2 e^(−3x) at x = 1 is −0.049787, which agrees with −e^(−3).",
+      "explanation": "It tests the product rule together with the chain rule for an exponential; the usual slip is to differentiate e^(−3x) as e^(−3x) instead of −3e^(−3x)."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "Find the local maximum and local minimum values of f(x) = x^3 − 12x + 5, stating where each occurs.",
+      "answer": "Differentiate: f′(x) = 3x^2 − 12 = 3(x − 2)(x + 2), so the stationary points are x = −2 and x = 2. The second derivative is f″(x) = 6x, hence f″(−2) = −12 < 0 and x = −2 is a local maximum with f(−2) = −8 + 24 + 5 = 21. At x = 2, f″(2) = 12 > 0, so x = 2 is a local minimum with f(2) = 8 − 24 + 5 = −11. Being a cubic, f has no other turning points, so these are its only local extreme values.",
+      "explanation": "This tests the second-derivative test for the nature of stationary points; a common mistake is to interchange the cases, calling the point with f″ < 0 a minimum."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A particle moves so that r(t) = (2t^3 − 3t)i + (t^2 + 4t)j metres, where t is in seconds. Find its velocity and acceleration at t = 2 s, and the magnitude of the acceleration at that instant.",
+      "answer": "Differentiate componentwise: v(t) = r′(t) = (6t^2 − 3)i + (2t + 4)j, so v(2) = 21i + 8j m/s. Differentiate again: a(t) = 12t i + 2 j, so a(2) = 24i + 2j m/s^2. The magnitude of the acceleration is sqrt(24^2 + 2^2) = sqrt(580) ≈ 24.08 m/s^2. Thus after 2 s the particle is speeding up along the curve with this acceleration magnitude.",
+      "explanation": "The item tests componentwise differentiation of a vector function and the distinction between an acceleration vector and its magnitude."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "Evaluate the indefinite integral of x^2 ln x dx by integration by parts.",
+      "answer": "Take u = ln x and dv = x^2 dx, so du = (1/x) dx and v = x^3/3. Then the integral of x^2 ln x dx equals (x^3/3)ln x − the integral of (x^3/3)(1/x) dx = (x^3/3)ln x − (1/3)(x^3/3) + C = (x^3/3)ln x − x^3/9 + C. Differentiating this result gives x^2 ln x + x^3/9 − x^3/9 = x^2 ln x, which verifies the answer.",
+      "explanation": "When a logarithm is multiplied by a power, the logarithm should be chosen as u; choosing it as dv leads to a more complicated integral."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "Find the point of intersection of the lines 2x + 3y = 12 and x − y = 1, and then find the equation of the line through this point that is perpendicular to 2x + 3y = 12.",
+      "answer": "From x − y = 1 we get x = y + 1. Substituting into 2x + 3y = 12 gives 2(y + 1) + 3y = 12, so 5y = 10, y = 2 and x = 3; the lines meet at (3, 2). The line 2x + 3y = 12 has slope −2/3, so a perpendicular line has slope 3/2. Therefore y − 2 = (3/2)(x − 3), which becomes 2y − 4 = 3x − 9, or 3x − 2y − 5 = 0. The checks hold: (3, 2) satisfies 9 − 4 − 5 = 0 and (−2/3)(3/2) = −1.",
+      "explanation": "It combines solving a linear system with the perpendicular condition m1m2 = −1; using the negative of the slope instead of its negative reciprocal is a frequent mistake."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "sq",
+      "question": "For the parabola (y − 2)^2 = −12(x + 1), find the vertex, focus, axis, directrix and the length of the latus rectum.",
+      "answer": "Comparing with (y − k)^2 = −4a(x − h) gives h = −1, k = 2 and 4a = 12, so a = 3; the vertex is (−1, 2) and the parabola opens to the left. The focus is (h − a, k) = (−4, 2) and the axis of symmetry is the horizontal line y = 2. The directrix is x = h + a, that is x = 2. The latus rectum has length 4a = 12 and its ends are (−4, 8) and (−4, −4), which lie on the curve because (±6)^2 = 36 = −12(−3).",
+      "explanation": "The negative coefficient of (x + 1) makes the parabola open left, so the focus lies left of the vertex; treating it as opening right wrongly places the focus at (2, 2)."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "sq",
+      "question": "Solve the differential equation dy/dx = e^(2x − y) subject to y = 0 when x = 0.",
+      "answer": "Write e^(2x − y) as e^(2x)e^(−y) and separate the variables: e^y dy = e^(2x) dx. Integrating both sides gives e^y = (1/2)e^(2x) + C. Applying the condition y = 0 at x = 0 gives 1 = 1/2 + C, so C = 1/2. Hence e^y = (e^(2x) + 1)/2 and y = ln[(e^(2x) + 1)/2]. The solution checks: at x = 0 it returns ln 1 = 0, and its derivative 2e^(2x)/(e^(2x) + 1) equals e^(2x − y).",
+      "explanation": "The equation is separable only after the exponent is written as a product; integrating e^(2x − y) directly with respect to x ignores that y depends on x."
+    }
+  ]
+}

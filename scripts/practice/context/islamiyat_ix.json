@@ -1,0 +1,1103 @@
+{
+ "subjectId": "islamiyat_ix",
+ "grade": "class_ix",
+ "subject": "Islamiyat",
+ "dataFile": "/data/class_ix_islamiyat.json",
+ "totalChapters": 23,
+ "totalQuestionsSolved": 283,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction and Significances",
+   "totalQuestions": 13,
+   "sections": [
+    {
+     "code": "U1A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U1B",
+     "name": "Short Questions",
+     "count": 6
+    },
+    {
+     "code": "U1C",
+     "name": "MCQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U1A",
+     "question": "Give a detailed introduction to the Holy Quran.",
+     "answer": "The word \"Quran\" literally means \"to read\" or \"the book read\". In Islamic terminology, the Holy Quran stands for the speech of Allah revealed on the Holy Prophet Muhammad (PBUH), the last of all Prophets, through the angel Jibraeel (Gabriel), and written down in the book. The Holy Quran contains 30 parts (Parahs), 114 Chapters (Surahs), 558 units (Rukus) and 6236 verses (Ayat). It begins with Surah al-Fatiha and ends with Surah an-Naas. The longest surah is Surah al-Baqarah and the shortest is …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U1B",
+     "question": "Define the word \"Quran\".",
+     "answer": "Literally, the word \"Quran\" means \"to read\" or \"the book read\". In Islamic terminology, the Holy Quran stands for the speech of Allah revealed on the Holy Prophet Muhammad (PBUH) through the angel Jibraeel and written down in the book."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U1C",
+     "question": "The word \"Quran\" means:",
+     "options": [
+      "the revealed book",
+      "the heard book",
+      "the read book",
+      "the written book"
+     ],
+     "answer": "(c) the read book."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "The Translation and Explanation of the Selected Verses",
+   "totalQuestions": 48,
+   "sections": [
+    {
+     "code": "U2A",
+     "name": "Descriptive Questions",
+     "count": 11
+    },
+    {
+     "code": "U2B",
+     "name": "Short Questions",
+     "count": 19
+    },
+    {
+     "code": "U2C",
+     "name": "MCQs",
+     "count": 18
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U2A",
+     "question": "Translate the following verses. • وَآتُوا الْيَتَامَى أَمْوَالَهُمْ وَلَا تَتَبَدَّلُوا الْخَبِيثَ بِالطَّيِّبِ وَلَا تَأْكُلُوا أَمْوَالَهُمْ إِلَى أَمْوَالِكُمْ إِنَّهُ كَانَ حُوبًا كَبِيرًا • وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً فَإِنْ طِبْنَ لَكُمْ عَنْ شَيْءٍ مِنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَرِيئًا",
+     "answer": "Translation of the first verse (Surah al-Nisa: 2): \"And give unto orphans their property and do not exchange (your) bad things for (their) good ones; and devour not their substance (by adding it) to your substance. Surely, this is a great sin.\" Translation of the second verse (Surah al-Nisa: 4): \"And give to the women (whom you marry) their Mahr (obligatory bridal money given by the husband to his wife at the time of marriage) with a good heart, but if they, of their own good pleasure, remit an…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U2B",
+     "question": "Write down the meaning of the following words: النِّسَاءَ ، نِحْلَةً ، حُوبًا ، بَثَّ ، الْيَتَامَىٰ",
+     "answer": "النِّسَاءَ — the women. نِحْلَةً — a free gift / a bridal gift given willingly. حُوبًا — a (great) sin. بَثَّ — spread / scattered (He spread them). الْيَتَامَىٰ — the orphans."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U2C",
+     "question": "وَالْمُوفُونَ بِعَهْدِهِمْ إِذَا عَاهَدُوا is related to:",
+     "options": [
+      "beliefs",
+      "conduct",
+      "financial worship",
+      "worship"
+     ],
+     "answer": "(b) conduct."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Introduction to Hadith and Sunnah and Their Effects on Practical Life",
+   "totalQuestions": 14,
+   "sections": [
+    {
+     "code": "U3A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U3B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "U3C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U3A",
+     "question": "Write an essay on Hadith and Sunnah.",
+     "answer": "Hadith literally means news, conversation or something new. In Islamic terminology the narration of the sayings, actions and silent approvals (Taqrir) of the Holy Prophet Muhammad (peace be upon him) is called Hadith; it is also called Khabar and Sunnah. The persons through whom these narrations reached us are the narrators, the chain of narrators is Sanad-e-Hadith and the text is Matn. Sunnah literally means method or path, and in Islamic terminology it is the chosen path of the Holy Prophet (…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U3B",
+     "question": "What is meant by Sunnah? Write in the light of the Holy Qur'an.",
+     "answer": "The literal meanings of the word 'Sunnah' are 'method' and 'path'. In Islamic terminology, the chosen path of the Holy Prophet (peace be upon him) by which he lived his life, and which he repeated, is called Sunnah. In the light of the Holy Qur'an, Allah has described the Sunnah as 'Uswa-e-Hasana' (the best role model): 'Indeed, in the Messenger of Allah you have an excellent example' (Surah Al-Ahzab: 21)."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U3C",
+     "question": "Literal meaning of Sunnah is:",
+     "options": [
+      "Conversation",
+      "law",
+      "Custom and tradition",
+      "path"
+     ],
+     "answer": "path. The lesson explains that the literal meanings of the word 'Sunnah' are 'method' and 'path'."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Translation and Explanation of Selected Ahadith",
+   "totalQuestions": 45,
+   "sections": [
+    {
+     "code": "U4A",
+     "name": "Descriptive Questions",
+     "count": 12
+    },
+    {
+     "code": "U4B",
+     "name": "Short Questions",
+     "count": 17
+    },
+    {
+     "code": "U4C",
+     "name": "MCQs",
+     "count": 16
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U4A",
+     "question": "Translate the following Ahadith: (1) خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ (2) أَوْلَى النَّاسِ بِي يَوْمَ الْقِيَامَةِ أَكْثَرُهُمْ عَلَىَّ صَلَاةً",
+     "answer": "(1) خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ — \"The best amongst you is the one who learns the Qur'an and teaches it to others.\" (Sahih Al-Bukhari, Hadith: 5027). (2) أَوْلَى النَّاسِ بِي يَوْمَ الْقِيَامَةِ أَكْثَرُهُمْ عَلَىَّ صَلَاةً — \"The nearest to me on the Day of Resurrection will be those who invoke blessings on me (send the most Durood) extensively.\" (Sunan al-Tirmizi, Hadith: 484)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U4B",
+     "question": "What is meant by the remembrance of Allah (Zikrullah)?",
+     "answer": "Remembrance of Allah (Zikr-e-Allah) means, in its broad sense, prayer, recitation of the Holy Qur'an, supplications and asking for forgiveness; in its specific sense it means the glorification of Allah Almighty, His Oneness, His greatness and exaltation, and the description of the perfection of His attributes."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U4C",
+     "question": "According to a Hadith, The best remembrance is:",
+     "options": [
+      "سُبْحَانَ اللّٰہ",
+      "اَلْحَمْدُ لِلّٰہ",
+      "اَللّٰہُ اَکْبَر",
+      "لَااِلٰہَ اِلَّا اللّٰہ"
+     ],
+     "answer": "لَااِلٰہَ اِلَّا اللّٰہ. The Hadith says: \"The best remembrance is 'There is none worthy of worship except Allah' (Lā ilāha illallāh).\" (Sunan al-Tirmizi, Hadith: 3383)."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Belief in Oneness of Allah (Attributes of Allah and the Requisite of Tawheed)",
+   "totalQuestions": 10,
+   "sections": [
+    {
+     "code": "U5A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U5B",
+     "name": "Short Questions",
+     "count": 5
+    },
+    {
+     "code": "U5C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U5A",
+     "question": "Explain the belief in Tawheed.",
+     "answer": "Belief in Tawheed (faith in the Oneness of Allah) is the first and most fundamental article of faith in Islam. The word \"Tawheed\" literally means to affirm oneness, while \"Aqeedah\" (derived from \"Aqd\", to tie fast) refers to the thoughts and ideas a person firmly believes in and which shape his character and attitudes. In Islamic terminology, Aqeedah-e-Tawheed means that the Creator, Owner and Sovereign of this universe is Allah Almighty alone, Who is from eternity and will last forever, with n…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U5B",
+     "question": "What is the concept of faith (Iman)?",
+     "answer": "Faith (Iman) rests on firm conviction of the heart. The word \"Aqeedah\" is derived from the Arabic \"Aqd\", meaning to tie fast, and refers to the thoughts and ideas a person firmly believes in, which affect his character and attitudes. Belief in Tawheed is the first cardinal article of faith in Islam, and a Muslim must first reform his belief before all else."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U5C",
+     "question": "The literal meaning of \"Tawheed\" is:",
+     "options": [
+      "to believe in oneness",
+      "to believe in",
+      "to keep discipline",
+      "to instruct and guide"
+     ],
+     "answer": "to believe in oneness"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Belief in Prophethood",
+   "totalQuestions": 12,
+   "sections": [
+    {
+     "code": "U6A",
+     "name": "Descriptive Questions",
+     "count": 5
+    },
+    {
+     "code": "U6B",
+     "name": "Short Questions",
+     "count": 4
+    },
+    {
+     "code": "U6C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U6A",
+     "question": "Write down the literal and terminological meaning and concept of \"Risaalat\" and \"Nubuwwat\".",
+     "answer": "\"Nubuwwat\" is derived from \"Naba\", which literally means news, and the one who gives news is called a \"Nabi\" (Prophet), whose plural is \"Ambiyaa\" (Prophets). \"Risaalat\" literally means to convey a message, and the one who conveys the message is called a \"Rasool\" (Messenger), whose plural is \"Rusul\" (Messengers). In religious terminology, Prophethood and Apostleship (Nubuwwat and Risaalat) is a high spiritual position on which Allah Almighty has appointed chosen servants from among His servants,…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U6B",
+     "question": "Who is called a Prophet or a Messenger?",
+     "answer": "The one who receives and gives the news of Allah is called a \"Nabi\" (Prophet), and the one who conveys the divine message is called a \"Rasool\" (Messenger). In religious terminology, the chosen servant appointed by Allah Almighty to the high spiritual position of Prophethood and Apostleship—through whom Allah conveys His commands and guidance to His servants—is called a Prophet or a Messenger."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U6C",
+     "question": "\"Prophethood and Apostleship\" is a high spiritual position in which:",
+     "options": [
+      "Any person can attain this by his struggle.",
+      "Devoted people are appointed.",
+      "Those who serve people are appointed.",
+      "Allah Almighty has appointed His special servants."
+     ],
+     "answer": "Allah Almighty has appointed His special servants."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "The Importance and Significance of Worship",
+   "totalQuestions": 9,
+   "sections": [
+    {
+     "code": "U7A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U7B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U7C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U7A",
+     "question": "Write a note on \"Iba'dat\" (worship) in detail.",
+     "answer": "\"Iba'dat\" is an Arabic word derived from \"Abd\". Literally it means worship, humility, submission and obedience. In Islamic terminology, \"Iba'dat\" means to live according to the blessed life of the Holy Prophet (PBUH) with the intention of gaining the pleasure of Allah Almighty. It includes every action which Allah has commanded to do and abstaining from whatever He has forbidden. Since the servant's job is to obey the master—especially when He is the Master of all the rulers—to consider His com…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U7B",
+     "question": "What is the literal and terminological meaning of \"Iba'dat\" (worship)?",
+     "answer": "Literally, \"Iba'dat\" (derived from \"Abd\") means worship, humility, submission and obedience. In Islamic terminology it means to live according to the blessed life of the Holy Prophet (PBUH) with the intention of gaining the pleasure of Allah Almighty, which includes every action Allah has commanded and abstaining from whatever He has forbidden."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U7C",
+     "question": "Allah Almighty has created the Jinn and mankind:",
+     "options": [
+      "for worship.",
+      "for cultivation",
+      "for trading",
+      "for industry and commerce"
+     ],
+     "answer": "for worship."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Jihad (Introduction, Importance and Types)",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U8A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U8B",
+     "name": "Short Questions",
+     "count": 2
+    },
+    {
+     "code": "U8C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U8A",
+     "question": "Explain the significance and importance of Jihad.",
+     "answer": "Islam has given much importance to Jihad because only through Jihad is it possible to create an atmosphere of peace and security in the world and to protect human rights by eliminating distortion, corruption, oppression and all kinds of evil deeds which cause conflict and disorder in society. Allah Almighty says: \"And do Jihad in the way of Allah with your wealth and your lives, it is better for you if you knew.\" (Surah Al-Tawbah: 41) Regarding the emphasis on Jihad, the Messenger of Allah (PBU…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U8B",
+     "question": "What is the meaning and concept of Jihad?",
+     "answer": "Jihad is an Arabic word derived from \"Juh'd\". It literally means hard work, striving hard, doing the utmost hard and endeavour. In Islamic Shariah, Jihad means to make every effort and endeavour for the sake of Allah Almighty, which is for the upliftment, protection and defence of the country and nation; and also every effort and endeavour for the reformation of society—to promote goodness and virtue and eliminate evils and vices from society."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U8C",
+     "question": "Types of Jihad are:",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "3"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Commencement of Prophethood",
+   "totalQuestions": 10,
+   "sections": [
+    {
+     "code": "U9A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U9B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U9C",
+     "name": "MCQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U9A",
+     "question": "Write an article on the commencement of Prophethood.",
+     "answer": "The commencement (advent) of Prophethood is the great turning point in human history. Before it, the whole world, and particularly Arabia, was sunk in ignorance, idolatry and moral corruption. The Holy Prophet Muhammad (S.A.W) was born in Makkah and, as he grew up, he was known among his people as Sadiq (truthful) and Amin (trustworthy). When he reached the age of forty, he was, as usual, engaged in worship in the solitude of the Cave of Hira during the month of Ramadan. One day the angel Jibra…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U9B",
+     "question": "Write the translation of the verses of the first revelation.",
+     "answer": "The translation of the five verses of the first revelation (Surah Al-Alaq: 1-5) is as follows: '1. Read with the name of your Lord Who created. 2. Created man from a clot. 3. Read, and your Lord is the Most Generous, 4. Who taught knowledge with the pen. 5. Taught man that which he knew not.'"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U9C",
+     "question": "The two cities, where the Quraysh of Makkah used to travel, were:",
+     "options": [
+      "Iran and China",
+      "Iraq and Egypt",
+      "Syria and Yemen",
+      "Abyssinia and Yemen"
+     ],
+     "answer": "c"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Invitation and Preaching",
+   "totalQuestions": 9,
+   "sections": [
+    {
+     "code": "U10A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U10B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U10C",
+     "name": "MCQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U10A",
+     "question": "Write a note on the stages of invitation and preaching.",
+     "answer": "The Holy Prophet (S.A.W) invited and preached Islam in three stages during his Makkan life. (1) The first stage was secret preaching. For three years after the revelation the Prophet (S.A.W) preached Tawheed with silence and secrecy, working first on family members and trusted friends. As a result Hazrat Abu Bakr (R.A) was the first among men, Hazrat Khadija (R.A) among women, Zaid bin Haritha (R.A) among slaves and Hazrat Ali (R.A) among children to embrace Islam. The house of Hazrat Arqam (R.…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U10B",
+     "question": "Describe the meaning and concept of invitation and preaching.",
+     "answer": "Literally, 'Da'wah' in Arabic means to call and to invite, while 'Tab'ligh' means to convey. In Islamic terminology, to call people to Islam and to invite them to good deeds and religious education is called 'Da'wah of Religion', and to convey these teachings to other people, nations and countries with the spirit of benevolence is called 'Tab'ligh'. Allah Almighty says: 'And who is better in speech than he who calls to Allah and does good deeds' (Surah Fussilat: 33)."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U10C",
+     "question": "The literal meaning of \"Da'wah\" is:",
+     "options": [
+      "to tell",
+      "to read",
+      "call",
+      "to invite"
+     ],
+     "answer": "c"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Migration to Medina and Ghaz'wat (Battles)",
+   "totalQuestions": 10,
+   "sections": [
+    {
+     "code": "U11A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U11B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U11C",
+     "name": "MCQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U11A",
+     "question": "What do you know about the event of migration? Explain.",
+     "answer": "The event of migration (Hijrat) is one of the most important events of Islamic history. As the oppression of the polytheists increased and the environment of Medina became favourable, the Holy Prophet (S.A.W) permitted the Muslims to migrate to Medina on the 27th of Safar in the thirteenth year of Prophethood. When the leaders of the Quraysh saw the Muslims living in peace in Medina and the powerful tribes of Aws and Khaz'raj as their helpers, they gathered in Dar al-Nadwa and plotted against t…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U11B",
+     "question": "What is the meaning and concept of \"Hijrat\" (migration)?",
+     "answer": "Literally, 'Hijrat' means taking apart, separating and migrating from one place to another. In Islam it means to leave one's original homeland and home and settle in another country in order to gain the pleasure of Allah Almighty, especially where Muslims are subjugated and oppressed and are in difficulty in living according to Islam; then they should move to a place where they can meet the requirements of the religion and it is easy to follow Islam. Those who migrated from Makkah are called 'M…"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U11C",
+     "question": "The literal meaning of \"Hijrat\" is:",
+     "options": [
+      "to be a Muslim",
+      "to travel for seeking knowledge",
+      "to migrate from somewhere for the sake of religion",
+      "to stay"
+     ],
+     "answer": "c"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Qualities and Characteristics of The Holy Prophet (S.A.W)",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U12A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U12B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U12C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U12A",
+     "question": "Write down the importance and virtue of the qualities and characteristics of The Holy Prophet (S.A.W).",
+     "answer": "The qualities (Khasa'il) and characteristics (Shama'il) of the Holy Prophet (S.A.W) have great importance and virtue. The blessed life of the Holy Prophet (S.A.W) is the only right and perfect picture of Islam, and following his sayings, deeds and life is the saviour for the believers. Allah Almighty says: '(O Muslims!) In fact, there is an excellent practical example for you in the Messenger of Allah' (Surah al-Ahzaab: 21), and He has declared the excellent habits and unique biography of His B…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U12B",
+     "question": "What do the \"Khasa'il\" and \"Shama'il\" of The Holy Prophet (S.A.W) mean?",
+     "answer": "'Khasa'il' is derived from the Arabic word 'Khas'lat', which means habits (good or bad), while 'Shama'il' is the plural of 'Shamila', which means good nature, good habits and good qualities. The Khasa'il and Shama'il of the Holy Prophet (S.A.W) refer to his outward and inward qualities, his good habits and his daily routines of nights and days, such as standing, sitting, eating, drinking, sleeping, waking up, temperament, sociability, dressing, morals, blessed qualities and attributes, his trea…"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U12C",
+     "question": "The \"Khasa'il\" and \"Shama'il\" of The Holy Prophet mean:",
+     "options": [
+      "Seerah of the Prophet",
+      "Uswa-e-Hasana",
+      "Sunnah",
+      "good habits and qualities"
+     ],
+     "answer": "d"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Qualities of the Purified Family",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U13A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U13B",
+     "name": "Short Questions",
+     "count": 4
+    },
+    {
+     "code": "U13C",
+     "name": "MCQs",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U13A",
+     "question": "Describe the love of the Holy Prophet (سم الله عليه وآله واصحابه وسلم) for his household in the light of Ahadith.",
+     "answer": "The Holy Prophet (PBUH) had deep and immense love for his household (Ahl-e-Bait), and many Ahadith describe this love. He declared: \"I have left among you two things. As long as you are attached to them, you can never get astray. It is the Book of Allah and my household (Ahl-e-Bait).\" (Sunan Tirmizi: 3786). Hazrat Ayesha reports that the Holy Prophet once called Hazrat Fatima Al-Zahra, Hazrat Ali, Hazrat Hassan and Hazrat Hussain, covered them with a mantle and prayed: \"O Allah! These are my ho…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U13B",
+     "question": "What is meant by 'Manaqib'?",
+     "answer": "The word \"Manaqib\" is an Arabic word; its singular is \"Manqabat\", which means praise, good deeds, qualities and virtues. In technical terms, the achievements and virtues of a famous personality are called \"Manqabat\", whether in prose or poetry — such as the praise, qualities and virtues of Ahl-e-Bait Athar, religious leaders and the companions."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U13C",
+     "question": "The wives of the Holy Prophet (سم الله عليه وآله واصحابه وسلم) are titled in the Holy Quran as:",
+     "options": [
+      "Ummahat ul Mominen",
+      "Ummahat ul Muslimeen",
+      "Akhwat ul Momineen",
+      "Sayyedat ul Muslimen"
+     ],
+     "answer": "Ummahat ul Mominen (the mothers of the believers), as declared in Surah Al-Ahzab: 6."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Greatness of Companions and The Ten Blessed",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U14A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U14B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U14C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U14A",
+     "question": "Write down a note on the excellence of companions.",
+     "answer": "By virtue of the blessed company of the Holy Prophet (PBUH), the companions (Sahaba) achieved a high status and excellence that anyone afterwards can never attain. As the chain of Prophethood is over and no one can be a companion without the company of a Prophet, their rank is unique. They spent their lives in the period which the Holy Prophet declared to be \"The Best\", saying: \"The best people among you are the ones who belong to my lifetime period, then those who would come afterwards, then t…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U14B",
+     "question": "Describe the literal and terminological meaning of Sahabi (Companion).",
+     "answer": "The word \"Sahabi\" is derived from an Arabic word \"Suhb\", which is meant for \"companionship\". In Islamic terminology, a Sahabi (or companion) is someone who met with the Holy Prophet (PBUH) in the state of faith and passed away with faith."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U14C",
+     "question": "The meaning of 'Ashra Mubasharah' is:",
+     "options": [
+      "The Ten Friends",
+      "The Ten Companions",
+      "The Ten Acts",
+      "The Ten Companions who are given glad tidings"
+     ],
+     "answer": "The Ten Companions who are given glad tidings."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Importance and Excellence of Knowledge",
+   "totalQuestions": 4,
+   "sections": [
+    {
+     "code": "U15A",
+     "name": "Descriptive Questions",
+     "count": 1
+    },
+    {
+     "code": "U15B",
+     "name": "Short Questions",
+     "count": 2
+    },
+    {
+     "code": "U15C",
+     "name": "MCQs",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U15A",
+     "question": "Write down an essay on the importance, significance and benefits of knowledge.",
+     "answer": "Knowledge is the greatest blessing of Almighty Allah among His exclusive favours on human beings. The first quality conferred to Prophet Adam (AS) right after his creation was knowledge, and Allah states: \"And Allah the Supreme taught Adam all the names (of things).\" (Surah Al-Baqarah: 31). Almighty Allah declared human beings the best creation and blessed them with wisdom and knowledge; the entire universe has been made under the control of humans through knowledge, and man has superiority ove…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U15B",
+     "question": "Describe the meaning and concept of knowledge.",
+     "answer": "The literal meaning of \"knowledge\" is to know and become aware of; however, the word \"education\" is used to pass on knowledge to others and to teach. Terminologically, knowledge stands for knowing the reality of something through the five senses and the intellect. Knowledge is the greatest blessing of Almighty Allah, and the first quality conferred to Prophet Adam right after his creation was knowledge."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U15C",
+     "question": "The Holy Prophet (سم الله عليه وآله واصحابه وسلم) said that the heirs of Prophets are:",
+     "options": [
+      "Scholars",
+      "Aulia",
+      "Teachers",
+      "Students"
+     ],
+     "answer": "Scholars."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Significance of Family in Islam",
+   "totalQuestions": 7,
+   "sections": [
+    {
+     "code": "U16A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U16B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U16C",
+     "name": "MCQs",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U16A",
+     "question": "Write down a note on the significance of family in Islam.",
+     "answer": "The word \"Khandan\" (family) is a Persian word meaning a household, family, tribe, offspring and ancestry; domestic life stands for the gathering of close relatives of a clan. By nature a man cannot live all alone; he likes to live combined with the population of a house, area, village or city. Parents, husband and wife, and offspring have a crucial position in a family, and the family group extends to grandparents, paternal and maternal uncles and aunts and their offspring. Domestic life is the…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U16B",
+     "question": "What is meant by a family?",
+     "answer": "\"Khandan\" (family) is a Persian word which means a household, family, tribe, offspring and ancestry; domestic life stands for the gathering of close relatives of a clan. A family includes parents, husband and wife, offspring, grandparents, and paternal and maternal uncles and aunts with their offspring. It is the basic unit of society and the first step of one's cultural and social life."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U16C",
+     "question": "Among all relationships, the most important relationship is of:",
+     "options": [
+      "parents",
+      "husband and wife",
+      "sibling",
+      "teacher and students"
+     ],
+     "answer": "Parents."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Dignity of Humanity",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "U17A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U17B",
+     "name": "Short Questions",
+     "count": 2
+    },
+    {
+     "code": "U17C",
+     "name": "MCQs",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U17A",
+     "question": "Write own ten points on the dignity of humanity.",
+     "answer": "(1) \"Dignity\" stands for respect, excellence and greatness; the dignity of humanity means each human has respect and greatness in this universe. (2) Humans are titled \"Ashraf ul Makhluqaat\" — the best creation of Almighty Allah on the earth — and therefore have superiority over all other creations. (3) Allah has created all things on earth, heaven and between them for the benefit and ease of humans, and all things are the collective heritage of humans. (4) The Holy Qur'an declares this honour: …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U17B",
+     "question": "Describe the concept of dignity of humanity.",
+     "answer": "\"Dignity\" stands for respect, excellence and greatness; thus the dignity of humanity stands for the respect and greatness of humans. Humans are titled \"Ashraf ul Makhluqaat\", the best creation of Almighty Allah on earth, and therefore have superiority over all other creations. The dignity of humanity means each human should protect the life, respect and property of other humans who belong to the nation and country without distinction of caste, colour, religion and language."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U17C",
+     "question": "Before Islam, in the age of ignorance, the dignity of humanity was:",
+     "options": [
+      "more",
+      "less",
+      "lost",
+      "better"
+     ],
+     "answer": "Lost."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Collective Justice",
+   "totalQuestions": 7,
+   "sections": [
+    {
+     "code": "U18A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U18B",
+     "name": "Short Questions",
+     "count": 2
+    },
+    {
+     "code": "U18C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U18A",
+     "question": "What sort of social evils emerge when collective justice is avoided?",
+     "answer": "Collective justice means that every member of society receives his or her rightful due and lives with honour and security. When collective justice is avoided, the whole fabric of society is disturbed. Islam teaches that the root cause of all ills and unrest in society is the abandonment of justice; a society becomes disordered the moment its people forsake justice. The place of justice is then taken by 'Zulm' (oppression), which literally means to place things where they do not belong. Conseque…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U18B",
+     "question": "Describe the meaning and the concept of collective justice.",
+     "answer": "'Adl' is an Arabic word whose literal meaning is to straighten, equalise, balance or compare two things. The concept of collective justice stands for justice in society, that is, justice among the people of a society in which everyone enjoys his or her rights. To divide a thing into two equal parts, to place everything in its right place, and to deal with a person as he deserves are all part of the concept of justice, while its opposite is 'Zulm' (oppression)."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U18C",
+     "question": "'Adl' is an Arabic word that means:",
+     "options": [
+      "Establish justice",
+      "Good treatment with people",
+      "Divide a thing into two equal parts",
+      "Refrain from the curse of an oppressed"
+     ],
+     "answer": "Divide a thing into two equal parts. The lesson explains that the literal meaning of 'Adl (justice) is to straighten, equalise, compare two things or balance two conditions, and that it includes dividing a thing into two equal parts so that no part is more or less."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Modesty",
+   "totalQuestions": 11,
+   "sections": [
+    {
+     "code": "U19A",
+     "name": "Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "U19B",
+     "name": "Short Questions",
+     "count": 3
+    },
+    {
+     "code": "U19C",
+     "name": "MCQs",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U19A",
+     "question": "What are the manifestations of Modesty and Chastity? Describe with examples.",
+     "answer": "Modesty and chastity are not limited to a person's character and actions; they also influence his thoughts and his way of speech. Their main manifestations, described in the lesson, are as follows. (1) Speech: it is inappropriate for a Muslim to abuse or talk in obscene words or manners; instead he should either speak good or remain silent, avoid a rude temper and keep away from useless discussions. For example, a modest person controls his tongue and never uses vulgar or offensive language. (2…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U19B",
+     "question": "Describe the meaning and the concept of modesty and chastity briefly.",
+     "answer": "'Iffat' (Modesty) is an Arabic word that stands for piety and chastity; in Islamic terminology it means to avoid vulgarity and adultery by controlling evil desires and adopting chastity and moral hygiene. Along with it comes another word, 'Ismat', which stands for honour, sinlessness and pureness. The literal meaning of 'Haya' is shame and modesty; it is a natural and moral attribute that keeps a person away from indecent acts out of fear of Almighty Allah."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U19C",
+     "question": "Along with modesty, another word is used:",
+     "options": [
+      "Chastity",
+      "Piety",
+      "Purity",
+      "Morality"
+     ],
+     "answer": "Purity. The lesson states that along with 'Iffat (Modesty), another word 'Ismat is used, which stands for honour, sinlessness and pureness; of the given options, Purity corresponds to the meaning of 'Ismat."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Hazrat Imam Hussain (R.A.)",
+   "totalQuestions": 7,
+   "sections": [
+    {
+     "code": "U20A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U20B",
+     "name": "Short Questions",
+     "count": 2
+    },
+    {
+     "code": "U20C",
+     "name": "MCQs",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U20A",
+     "question": "What did the Holy Prophet (PBUH) say about the greatness of Hazrat Imam Hussain (R.A.)?",
+     "answer": "The Holy Prophet (peace be upon him) spoke about the greatness of Hazrat Imam Hussain in many blessed sayings. He declared that Hazrat Fatima is the leader of all women in Paradise, and that Hasan and Hussain are the leaders of all the youngsters in Paradise (Tirmizi: 3781). He also said, \"Anyone who loves Al-Hasan and Al-Hussain has indeed loved me, and anyone who hates them has indeed hated me\" (Ibn-e-Majah: 143). Once, when the Holy Prophet was going to a feast and saw Imam Hussain in a stre…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U20B",
+     "question": "Describe the ancestry of Hazrat Imam Hussain (R.A.).",
+     "answer": "The complete name of Hazrat Imam Hussain is Hussain bin Ali bin Abi Talib bin Abdul Muttalib bin Hashim. His father is Hazrat Ali, the Loin of God, and his mother is Hazrat Fatima Zahra, the daughter of the Holy Prophet Muhammad (peace be upon him). He is Hashmi from both of his parents and therefore enjoys very high excellence in status. His surname is 'Abu Abdullah' and his titles are 'Sayyid ush Shuhada', 'Sayyid Shabab Ahl al-Jannah' and 'Rayhana tul Nabi'; he is also remembered as 'Shaheed…"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U20C",
+     "question": "The last resting place of Imam Hussain (R.A.) is:",
+     "options": [
+      "Kufa",
+      "Basra",
+      "Karbala",
+      "Madinahh Munawwara"
+     ],
+     "answer": "Karbala. The lesson states that the shrine of Imam Hussain is located in 'Karbala', a famous city in Iraq, which is his last resting place."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Hazrat Abu Ubaidah Bin Jarrah (R.A.)",
+   "totalQuestions": 9,
+   "sections": [
+    {
+     "code": "U21B",
+     "name": "Short Questions",
+     "count": 5
+    },
+    {
+     "code": "U21C",
+     "name": "MCQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U21B",
+     "question": "Give an introduction to the family of Hazrat Abu Ubaidah bin Jarrah (R.A.).",
+     "answer": "Hazrat Abu Ubaidah bin Jarrah's real name was Amir bin Abdullah bin Jarrah bin Hilal. He belonged to 'Banu Fehr', a branch of the Quraish, while his mother, who accepted Islam, belonged to the Banu Harith tribe. His father was killed in the Battle of Badr as an infidel, and because of the grace of Islam he disliked adding the name of his unfaithful father to his own name; hence, with respect to his grandfather, he was referred to as Abu Ubaidah bin Jarrah."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U21C",
+     "question": "The name of Hazrat Abu Ubaidah bin Jarrah (R.A.) was:",
+     "options": [
+      "Abdullah",
+      "Umar",
+      "Imran",
+      "Amir"
+     ],
+     "answer": "Amir. The lesson states that his name was Amir bin Abdullah bin Jarrah bin Hilal."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Jabir Bin Hayyan",
+   "totalQuestions": 12,
+   "sections": [
+    {
+     "code": "U22A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U22B",
+     "name": "Short Questions",
+     "count": 5
+    },
+    {
+     "code": "U22C",
+     "name": "MCQs",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U22A",
+     "question": "Describe the services of Jabir bin Hayyan in Chemistry.",
+     "answer": "Jabir bin Hayyan is remembered in Chemistry as 'The Father of Chemistry'. He did a great deal of experiment in medicine and metalwork, discovered many new inventions, and outlined principles of chemistry that are considered authentic till today. He invented an instrument called 'Qura Anbiq' to extract the essence of herbs and flowers by heating, an instrument that is known today as 'Quranfil' (the alembic). He invented sulphuric acid, hydrochloric acid, carbonate (Armenic) sulphide, the method …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U22B",
+     "question": "What do you know about the family and place of birth of Jabir bin Hayyan?",
+     "answer": "His full name is Jabir bin Hayyan bin Abdullah Kufi, his title is 'Sufi' and his surname is 'Abu Musa'. His ancestors belonged to Khurasan and Tous, and he was born in the tribe Azd in 102 A.H. His father, Hayyan bin Abdullah, had migrated from Syria to Tous and traded in perfume (Itr); Jabir was born a few months after his father opened his perfume shop in Tous, and he acquired his early education there under his father's supervision."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U22C",
+     "question": "The name of Jabir bin Hayyan's grandfather was:",
+     "options": [
+      "Ubaidullah",
+      "Abdul Rehman",
+      "Abdullah"
+     ],
+     "answer": "Abdullah. The lesson gives his full name as Jabir bin Hayyan bin Abdullah Kufi, so his grandfather was Abdullah."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Hazrat Muhammad Rashid Raudhe Dhanni",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U23A",
+     "name": "Descriptive Questions",
+     "count": 2
+    },
+    {
+     "code": "U23B",
+     "name": "Short Questions",
+     "count": 2
+    },
+    {
+     "code": "U23C",
+     "name": "MCQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "descriptive",
+     "sectionCode": "U23A",
+     "question": "Write down the literary and spiritual services of Hazrat Muhammad Rashid Raudhe Dhanni.",
+     "answer": "Hazrat Muhammad Rashid Raudhe Dhanni was excellent in spirituality and proficient in Tafseer, Hadith, jurisprudence, Sufism, History, Linguistics and other branches of knowledge, and he was very fond of the Persian and Arabic languages. His interest in reading was so high that he always kept some book in hand, and he maintained a substantial personal library; to develop people's interest in reading he would say, \"Whoever buys an expensive book, knowledge would not end from his progeny.\" He alwa…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U23B",
+     "question": "Describe the ancestry of Hazrat Muhammad Rashid Raudhe Dhanni.",
+     "answer": "His complete name is Syed Muhammad Rashid bin Muhammad Imam Shah, his title is 'Raudhe Dhanni' and his surname is Yaseen. He is the forebear of the famous Syed clan 'Rashidi', and after 36 generations his ancestry reaches Hazrat Imam Hussain bin Ameer ul Momineen Hazrat Ali. The ancestor of his clan was Hazrat Syed Ali Makki, who migrated from his town for the propagation of Islam and settled at 'Lak Aari' near Seewistan (Sehwan), a city of Sindh, because of which the clan became famous as 'Lak…"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U23C",
+     "question": "The ancestry of Hazrat Muhammad Rashid Raudhe Dhanni reaches:",
+     "options": [
+      "Hazrat Abu Bakr Siddique (R.A.)",
+      "Hazrat Abbas (R.A.)",
+      "Hazrat Imam Hussain (R.A.)",
+      "Hazrat Hamza (R.A.)"
+     ],
+     "answer": "Hazrat Imam Hussain. The lesson states that after 36 generations his ancestry reaches Hazrat Imam Hussain bin Ameer ul Momineen Hazrat Ali."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

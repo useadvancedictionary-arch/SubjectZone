@@ -1,6 +1,7 @@
 # English XI — Build Tracker
 
 **Book:** Sindh Textbook Board, Jamshoro — English XI (262 PDF pages)
+**Source PDF:** `Books and Solutions/Class XI/English EM 11-STBB.pdf` (replaced 2026-11-05; the earlier scan is archived). Verified 262 pages with page-for-page identical content, so offset and page map below are unchanged.
 **Book page = PDF page − 7** (PDF 8 = printed page 1)
 **No printed answer key** — comprehension answers come from the reading texts;
 writing/oral tasks get model responses.

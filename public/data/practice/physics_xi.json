@@ -1,0 +1,174 @@
+{
+  "subjectId": "physics_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "A stone is projected from level ground with a speed of 40 m/s at 60° above the horizontal. Neglecting air resistance, what is the speed of the stone at the highest point of its path?",
+      "options": [
+        "20 m/s",
+        "34.6 m/s",
+        "40 m/s",
+        "0 m/s"
+      ],
+      "correctAnswer": "(a) 20 m/s",
+      "answer": "At the highest point the vertical component of velocity is zero, but the horizontal component is unchanged at u cos θ = 40 × cos 60° = 40 × 0.50 = 20 m/s. The speed at the top is therefore 20 m/s.",
+      "explanation": "Tests the independence of the horizontal and vertical motions: only the vertical component vanishes at the top. A common mistake is to assume the speed is zero there."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A cricket ball of mass 0.15 kg strikes a bat at 20 m/s and rebounds along the same line at 12 m/s. If the ball stays in contact with the bat for 0.020 s, what is the magnitude of the average force exerted by the bat?",
+      "options": [
+        "60 N",
+        "90 N",
+        "240 N",
+        "360 N"
+      ],
+      "correctAnswer": "(c) 240 N",
+      "answer": "Taking the initial direction as positive, the change in momentum is Δp = m(v − u) = 0.15 × (−12 − 20) = −4.8 kg·m/s, so the impulse has magnitude 4.8 N·s. The average force is F = Δp/Δt = 4.8/0.020 = 240 N.",
+      "explanation": "Applies the impulse–momentum theorem to a rebound, where the velocity reverses direction. The distractor 60 N comes from using 20 − 12 instead of 20 + 12 for the change in velocity."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A 0.40 kg stone attached to a string is whirled at a constant speed of 3.0 m/s in a circle of radius 0.60 m on a frictionless horizontal table. What is the tension in the string?",
+      "options": [
+        "2.0 N",
+        "6.0 N",
+        "9.0 N",
+        "18 N"
+      ],
+      "correctAnswer": "(b) 6.0 N",
+      "answer": "The tension supplies the centripetal force, so T = mv²/r = (0.40 × 9.0)/0.60 = 6.0 N.",
+      "explanation": "Uses F_c = mv²/r for uniform circular motion. The distractor 9.0 N comes from omitting the mass, and 18 N from multiplying by r instead of dividing."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A 4.0 kg block sliding on a rough floor at 3.0 m/s is brought to rest in a distance of 2.0 m. What is the magnitude of the average friction force acting on the block?",
+      "options": [
+        "4.5 N",
+        "6.0 N",
+        "9.0 N",
+        "18 N"
+      ],
+      "correctAnswer": "(c) 9.0 N",
+      "answer": "The initial kinetic energy is K = ½mv² = ½ × 4.0 × (3.0)² = 18 J. Friction removes this energy over 2.0 m, so F × d = 18 J gives F = 18/2.0 = 9.0 N.",
+      "explanation": "Uses the work–energy theorem: the work done by friction equals the loss of kinetic energy. The distractor 18 N comes from omitting the distance."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "In a hydraulic lift the small piston has an area of 5.0 cm² and the large piston has an area of 200 cm². A force of 40 N is applied to the small piston. What force is produced on the large piston?",
+      "options": [
+        "160 N",
+        "800 N",
+        "1600 N",
+        "8000 N"
+      ],
+      "correctAnswer": "(c) 1600 N",
+      "answer": "By Pascal's principle the pressure is transmitted unchanged, so F₂ = F₁ × A₂/A₁ = 40 × 200/5.0 = 40 × 40 = 1600 N.",
+      "explanation": "Applies the hydraulic press relation F₁/A₁ = F₂/A₂, in which the force is multiplied by the ratio of the areas. A common mistake is to use the ratio of the piston radii rather than the areas."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "A closed surface is placed in a region where an electric field exists, but the surface encloses no net charge. What is the net electric flux through the closed surface?",
+      "options": [
+        "Zero",
+        "Equal to EA, where A is the surface area",
+        "q/ε₀ for the charges outside",
+        "Infinite"
+      ],
+      "correctAnswer": "(a) Zero",
+      "answer": "By Gauss's law the net outward flux through a closed surface is q_enclosed/ε₀, so with no enclosed charge the net flux is zero. Field lines from outside charges that enter the surface must also leave it, so their contributions cancel.",
+      "explanation": "Tests Gauss's law and the fact that only enclosed charge contributes net flux. A common mistake is to assume that a strong external field must give a large net flux."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "mcq",
+      "question": "A cell of emf 6.0 V and internal resistance 0.80 Ω is connected across a 5.2 Ω resistor. What is the terminal potential difference of the cell?",
+      "options": [
+        "6.0 V",
+        "5.2 V",
+        "4.8 V",
+        "0.80 V"
+      ],
+      "correctAnswer": "(b) 5.2 V",
+      "answer": "The current is I = ε/(R + r) = 6.0/(5.2 + 0.80) = 1.0 A. The terminal voltage is V = ε − Ir = 6.0 − (1.0 × 0.80) = 5.2 V, which also equals IR = 1.0 × 5.2.",
+      "explanation": "Tests V = ε − Ir and the meaning of lost volts. A common mistake is to quote the emf as the terminal voltage even when current is flowing."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "mcq",
+      "question": "In a Young's double-slit experiment, monochromatic light of wavelength 600 nm falls on two slits 0.40 mm apart, and the screen is 2.0 m from the slits. What is the fringe width?",
+      "options": [
+        "0.30 mm",
+        "1.5 mm",
+        "3.0 mm",
+        "6.0 mm"
+      ],
+      "correctAnswer": "(c) 3.0 mm",
+      "answer": "The fringe width is Δy = λL/d = (6.0 × 10⁻⁷ × 2.0)/(4.0 × 10⁻⁴) = 3.0 × 10⁻³ m = 3.0 mm.",
+      "explanation": "Uses Δy = λL/d with consistent SI units. Common mistake: using the slit separation in millimetres without converting it to metres."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A football is kicked from level ground with a speed of 25 m/s at 40° to the horizontal. Neglecting air resistance, calculate the time of flight, the maximum height and the horizontal range (g = 9.8 m/s²).",
+      "answer": "Given u = 25 m/s and θ = 40°, with sin 40° = 0.643 and cos 40° = 0.766. Time of flight T = 2u sin θ/g = (2 × 25 × 0.643)/9.8 = 3.3 s. Maximum height H = u² sin²θ/(2g) = (625 × 0.413)/(2 × 9.8) = 13.2 m. Range R = u² sin 2θ/g = (625 × sin 80°)/9.8 = (625 × 0.985)/9.8 = 62.8 m, which also equals u cos θ × T = 25 × 0.766 × 3.3.",
+      "explanation": "Applies the three projectile formulas and checks the range against horizontal speed multiplied by time of flight. Common mistake: using the full launch speed instead of its components."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A rocket fires its engine in deep space, far from any planet or star. Explain how the rocket can accelerate even though there is no air for the exhaust gases to push against.",
+      "answer": "The rocket does not need anything external to push against, because it pushes on its own exhaust gases. By Newton's third law the gases are driven backwards and exert an equal and opposite forward force on the rocket, and this thrust acts as long as fuel is burned. Equivalently, the backward momentum given to the gases is balanced by forward momentum of the rocket, so the total linear momentum of the rocket–gas system is conserved when no external force acts. The absence of air actually removes drag, so the acceleration is larger than it would be in the atmosphere.",
+      "explanation": "Tests the application of Newton's third law and conservation of linear momentum to rocket propulsion. A common misconception is that a rocket must have air to push against."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A highway curve of radius 250 m is to be banked for a design speed of 90 km/h. Calculate the required banking angle (g = 9.8 m/s²) and state what supplies the centripetal force at that speed.",
+      "answer": "Given r = 250 m and v = 90 km/h = 90 × 1000/3600 = 25 m/s. For a frictionless banked curve N cos θ = mg and N sin θ = mv²/r, so tan θ = v²/(rg) = (25)²/(250 × 9.8) = 625/2450 = 0.255. Hence θ = tan⁻¹(0.255) ≈ 14.3°. At this design speed no friction is needed: the horizontal component of the normal reaction, N sin θ, provides the centripetal force, while its vertical component N cos θ balances the weight.",
+      "explanation": "Applies tan θ = v²/(rg) after converting km/h to m/s. Common mistake: resolving the centripetal force along the slope instead of horizontally towards the centre."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "An electric pump raises 600 kg of water per minute through a vertical height of 15 m. If the pump is 60% efficient, calculate its useful output power and the electrical input power required (g = 9.8 m/s²).",
+      "answer": "The useful work done per minute is W = mgh = 600 × 9.8 × 15 = 8.82 × 10⁴ J, so the output power is P_out = W/t = 8.82 × 10⁴/60 = 1.47 × 10³ W. Efficiency is η = P_out/P_in, so P_in = P_out/0.60 = 1470/0.60 = 2.45 × 10³ W. The pump therefore delivers about 1.5 kW of useful power and draws about 2.5 kW of electrical power.",
+      "explanation": "Combines P = mgh/t with the efficiency definition η = useful output/input. Common mistake: dividing by efficiency the wrong way round, which would give an input smaller than the output."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "A metal block weighs 30 N in air and 22 N when completely immersed in water. Calculate the upthrust on the block, its volume and its density (density of water = 1000 kg/m³, g = 9.8 m/s²).",
+      "answer": "The upthrust equals the loss in weight, F_b = 30 − 22 = 8.0 N. By Archimedes' principle F_b = ρ_w V g, so V = 8.0/(1000 × 9.8) = 8.2 × 10⁻⁴ m³. The mass of the block is m = W/g = 30/9.8 = 3.06 kg, so its density is ρ = m/V = 3.06/(8.2 × 10⁻⁴) ≈ 3.8 × 10³ kg/m³. This is about 3.8 times the density of water, which is why the block sinks.",
+      "explanation": "Uses apparent weight, Archimedes' principle and ρ = m/V in one chain. Common mistake: dividing the 22 N apparent weight by the volume instead of the true weight."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "Two large parallel plates are 4.0 cm apart and carry equal and opposite charges. The potential difference between the plates is 600 V. Calculate the electric field between the plates and the work done in moving a charge of 2.0 μC from the negative plate to the positive plate.",
+      "answer": "The field between large parallel plates is uniform, so E = V/d = 600/0.040 = 1.5 × 10⁴ V/m, directed from the positive plate to the negative plate. The work done by an external agent in carrying 2.0 μC through a potential rise of 600 V is W = qV = 2.0 × 10⁻⁶ × 600 = 1.2 × 10⁻³ J.",
+      "explanation": "Links the uniform-field relation E = V/d with the definition of potential difference as work per unit charge. Common mistake: multiplying the charge by the field instead of by the potential difference."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "sq",
+      "question": "A copper wire 2.0 m long has a cross-sectional area of 1.0 × 10⁻⁶ m². Taking the resistivity of copper as 1.7 × 10⁻⁸ Ω m, calculate the resistance of the wire and the potential difference across it when it carries a current of 2.0 A.",
+      "answer": "From R = ρL/A, R = (1.7 × 10⁻⁸ × 2.0)/(1.0 × 10⁻⁶) = 3.4 × 10⁻² Ω. Ohm's law then gives V = IR = 2.0 × 0.034 = 6.8 × 10⁻² V. The wire therefore has a resistance of about 0.034 Ω and a potential difference of about 0.068 V across it.",
+      "explanation": "Combines the resistivity formula with Ohm's law, stressing that resistivity is a property of the material and not of the specimen. Common mistake: inverting the ratio A/L."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "sq",
+      "question": "A diffraction grating has 6000 lines per centimetre. Light of wavelength 600 nm is incident normally on the grating. Calculate the grating spacing, the angle of the first-order maximum and the highest order that can be observed.",
+      "answer": "The grating spacing is d = 1/6000 cm = 1.67 × 10⁻⁶ m. For the first order, d sin θ = mλ gives sin θ = (1 × 6.0 × 10⁻⁷)/(1.67 × 10⁻⁶) = 0.36, so θ ≈ 21°. The highest order is the largest integer m for which mλ/d ≤ 1, that is m ≤ 2.78, so only two orders are observed on each side of the central maximum.",
+      "explanation": "Applies the grating equation and the condition sin θ ≤ 1 to find the maximum order. Common mistake: rounding 2.78 up and claiming three orders are visible."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "subjectId": "physics_x",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 10,
+      "type": "mcq",
+      "question": "In a ripple tank, straight water waves of frequency 2.5 Hz travel across the surface at 0.60 m/s. What is the distance between one crest and the next?",
+      "options": [
+        "1.5 m",
+        "0.24 m",
+        "4.2 m",
+        "3.1 m"
+      ],
+      "correctAnswer": "(b) 0.24 m",
+      "answer": "The distance from one crest to the next is one wavelength. Rearranging the wave equation v = f λ gives λ = v / f = 0.60 / 2.5 = 0.24 m, so consecutive crests are 0.24 m apart.",
+      "explanation": "Tests the wave equation with the speed as the subject; a common mistake is to multiply speed by frequency instead of dividing."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "mcq",
+      "question": "A ship's SONAR transmitter sends an ultrasonic pulse straight down to the sea bed. The echo is received 0.80 s later. If ultrasound travels at 1500 m/s in seawater, how deep is the water under the ship?",
+      "options": [
+        "1200 m",
+        "1875 m",
+        "600 m",
+        "300 m"
+      ],
+      "correctAnswer": "(c) 600 m",
+      "answer": "The pulse travels down to the sea bed and back to the ship, so the total path length is v × t = 1500 × 0.80 = 1200 m. The depth is half of this total path: d = v t / 2 = 1200 / 2 = 600 m.",
+      "explanation": "Checks whether the echo path is halved; using the whole path overestimates the depth by a factor of two."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "mcq",
+      "question": "Compared with red light, ultraviolet radiation has:",
+      "options": [
+        "a lower frequency and a longer wavelength",
+        "the same frequency but a shorter wavelength",
+        "a higher frequency and a longer wavelength",
+        "a higher frequency and a shorter wavelength"
+      ],
+      "correctAnswer": "(d) a higher frequency and a shorter wavelength",
+      "answer": "In the visible spectrum red has the lowest frequency and the longest wavelength (about 700 nm), while violet has the highest frequency and the shortest wavelength (about 400 nm). Ultraviolet lies just beyond the violet end, so it has a higher frequency and a shorter wavelength than red light.",
+      "explanation": "Links a position in the electromagnetic spectrum to frequency and wavelength; reversing the red and violet ends is the usual error."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "mcq",
+      "question": "A converging lens of focal length 25 cm is used as a magnifying glass. What is the power of this lens?",
+      "options": [
+        "+0.04 D",
+        "+4.0 D",
+        "+0.25 D",
+        "+40 D"
+      ],
+      "correctAnswer": "(b) +4.0 D",
+      "answer": "The power of a lens is P = 1 / f, with the focal length measured in metres. Here f = 25 cm = 0.25 m, so P = 1 / 0.25 = +4.0 dioptre. The positive value is expected because a converging (convex) lens has a positive power.",
+      "explanation": "Tests the definition of the dioptre; leaving the focal length in centimetres gives the wrong 0.04 D."
+    },
+    {
+      "chapterNumber": 14,
+      "type": "mcq",
+      "question": "Two small charged spheres are initially 4.0 cm apart. They are then moved apart until the separation is 12.0 cm. How does the electrostatic force between them change?",
+      "options": [
+        "It becomes one-third of its original value",
+        "It becomes three times its original value",
+        "It becomes one-ninth of its original value",
+        "It becomes nine times its original value"
+      ],
+      "correctAnswer": "(c) It becomes one-ninth of its original value",
+      "answer": "Coulomb's law states that the force is inversely proportional to the square of the separation, F ∝ 1 / r². The separation is tripled, so the force is multiplied by 1 / 3² = 1 / 9. It therefore falls to one-ninth of its original value.",
+      "explanation": "Tests inverse-square reasoning; a common error is to apply the factor of three only once and answer one-third."
+    },
+    {
+      "chapterNumber": 15,
+      "type": "mcq",
+      "question": "A 12 V battery is connected across a resistor and a current of 0.50 A flows through it. At what rate is electrical energy converted into heat in the resistor?",
+      "options": [
+        "24 W",
+        "0.042 W",
+        "12 W",
+        "6.0 W"
+      ],
+      "correctAnswer": "(d) 6.0 W",
+      "answer": "The rate of energy conversion is the power, P = V I = 12 × 0.50 = 6.0 W. As a check, the resistance is R = V / I = 24 Ω, and P = I² R = (0.50)² × 24 = 6.0 W gives the same result.",
+      "explanation": "Distinguishes power from resistance; the 24 W distractor is the value of R in ohms, not the power in watts."
+    },
+    {
+      "chapterNumber": 16,
+      "type": "mcq",
+      "question": "A straight wire of length 25 cm carries a current of 2.0 A and lies at 30° to a uniform magnetic field of 0.80 T. What is the magnitude of the force on the wire?",
+      "options": [
+        "0.40 N",
+        "0.20 N",
+        "0.69 N",
+        "1.6 N"
+      ],
+      "correctAnswer": "(b) 0.20 N",
+      "answer": "The force is F = B I L sin θ. First convert the length to metres: 25 cm = 0.25 m. Then F = 0.80 × 2.0 × 0.25 × sin 30° = 0.40 × 0.50 = 0.20 N. At 90° the force would be the full 0.40 N, and if the wire were parallel to the field the force would be zero.",
+      "explanation": "Tests the sin θ factor together with the centimetre-to-metre conversion; ignoring sin 30° gives the 0.40 N distractor."
+    },
+    {
+      "chapterNumber": 20,
+      "type": "mcq",
+      "question": "A sample contains 640 mg of a radioisotope whose half-life is 12 days. What mass of the isotope remains after 48 days?",
+      "options": [
+        "80 mg",
+        "160 mg",
+        "40 mg",
+        "20 mg"
+      ],
+      "correctAnswer": "(c) 40 mg",
+      "answer": "The elapsed time is 48 / 12 = 4 half-lives. Each half-life halves the amount present, so the fraction remaining is (1/2)^4 = 1/16. The remaining mass is therefore 640 / 16 = 40 mg.",
+      "explanation": "Tests repeated halving across several half-lives; subtracting one quarter per half-life is the common mistake."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "sq",
+      "question": "A simple pendulum has a length of 1.25 m. Taking g = 9.8 m/s² and π = 3.1416, calculate the period of its oscillation and its frequency.",
+      "answer": "For a simple pendulum the period is T = 2π sqrt(L / g). Substituting gives L / g = 1.25 / 9.8 = 0.1276, and sqrt(0.1276) = 0.3572. Hence T = 2 × 3.1416 × 0.3572 = 2.24 s. The frequency is the reciprocal of the period: f = 1 / T = 1 / 2.24 = 0.45 Hz.",
+      "explanation": "Requires substitution in T = 2π sqrt(L / g) and use of f = 1 / T; forgetting the square root is the most frequent error."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "sq",
+      "question": "Astronauts standing a few metres apart on the Moon cannot hear each other and must use radio sets. Explain why, and state what this tells us about the nature of sound.",
+      "answer": "Sound is a mechanical longitudinal wave: a vibrating source sets up compressions and rarefactions that are passed on by the particles of a material medium. The Moon has no atmosphere, so there are no particles to carry these compressions and no sound can travel between the astronauts. Radio waves are electromagnetic, non-mechanical waves, so they cross the vacuum and let the astronauts communicate. The observation confirms that sound must have a material medium, just as the bell-jar experiment shows the ringing fading as air is pumped out.",
+      "explanation": "Tests the medium requirement for mechanical waves and the contrast with electromagnetic waves that travel through vacuum."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "sq",
+      "question": "State one practical use each of infrared radiation, ultraviolet radiation and gamma rays, and in each case link the use to a property of that radiation.",
+      "answer": "Infrared is used in television remote controllers and in passive infrared intruder alarms because warm bodies and warm objects emit it and it is easily detected by sensors. Ultraviolet is used to sterilise medical instruments and water supplies because short-wavelength UV-C radiation damages the DNA and RNA of bacteria and viruses. Gamma rays are used in radiotherapy, for example Gamma Knife radiosurgery, because their very high penetrating power allows several weak beams to be focused on a deep tumour while healthy tissue around it is spared.",
+      "explanation": "Checks that each spectral region is connected to a property and an application rather than memorised as a list."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "sq",
+      "question": "An object is placed 20 cm in front of a converging lens of focal length 15 cm. Calculate the image distance and the magnification, and state whether the image is real or virtual.",
+      "answer": "Using 1 / f = 1 / p + 1 / q with f = 15 cm and p = 20 cm: 1 / q = 1 / 15 - 1 / 20 = 4/60 - 3/60 = 1/60, so q = 60 cm. The image forms 60 cm on the far side of the lens, where it can be caught on a screen, so it is real. The magnification is M = q / p = 60 / 20 = 3, so the image is three times the size of the object and inverted.",
+      "explanation": "Tests the lens equation together with the magnification relation; keeping both distances in centimetres prevents unit errors."
+    },
+    {
+      "chapterNumber": 14,
+      "type": "sq",
+      "question": "Three capacitors of 2.0 μF, 3.0 μF and 6.0 μF are connected in series across a 12 V supply. Find the equivalent capacitance and the charge on each capacitor.",
+      "answer": "For capacitors in series 1 / Ceq = 1 / C1 + 1 / C2 + 1 / C3 = 1/2.0 + 1/3.0 + 1/6.0 = 3/6 + 2/6 + 1/6 = 6/6, so 1 / Ceq = 1.0 μF^-1 and Ceq = 1.0 μF. In a series combination the charge is the same on every capacitor and equals the charge supplied, Q = Ceq V = 1.0 μF × 12 V = 12 μC. As a check, the voltages add correctly: 6.0 V + 4.0 V + 2.0 V = 12 V.",
+      "explanation": "Checks the series capacitor rule; adding the capacitances as if they were in parallel is the usual mistake."
+    },
+    {
+      "chapterNumber": 15,
+      "type": "sq",
+      "question": "A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel across a 12 V battery of negligible internal resistance. Calculate the equivalent resistance, the current in each resistor and the total power delivered by the battery.",
+      "answer": "For the parallel pair 1 / Req = 1/6.0 + 1/3.0 = 2/6 + 1/6 = 3/6, so Req = 2.0 Ω. The full 12 V appears across each branch, so the currents are I(6 Ω) = 12 / 6.0 = 2.0 A and I(3 Ω) = 12 / 3.0 = 4.0 A, giving a total current of 6.0 A. The power delivered by the battery is P = V I = 12 × 6.0 = 72 W.",
+      "explanation": "Combines parallel resistance with branch currents and power; applying the series rule Req = R1 + R2 = 9 Ω is the common error."
+    },
+    {
+      "chapterNumber": 16,
+      "type": "sq",
+      "question": "Why is electrical energy transmitted across the country at very high voltage, and which type of transformer is used at the power station and which is used near homes?",
+      "answer": "The power wasted as heat in a transmission cable is I² R, so for a given power P = V I a higher transmission voltage means a smaller current and therefore a much smaller loss in the cables. A step-up transformer at the power station raises the voltage because its secondary coil has more turns than its primary. Near homes a step-down transformer with fewer secondary turns lowers the voltage to a safe value. Transformers work only with alternating current, because they rely on mutual induction produced by a changing magnetic flux.",
+      "explanation": "Tests the reason for high-voltage transmission and the direction of each transformer, not merely the turns equation."
+    },
+    {
+      "chapterNumber": 20,
+      "type": "sq",
+      "question": "Distinguish between nuclear fission and nuclear fusion, and give one practical application of each.",
+      "answer": "Fission is the splitting of a heavy nucleus such as uranium-235 into lighter fragments when it absorbs a slow neutron, and the energy released is used in nuclear power plants. Fusion is the joining of light nuclei such as hydrogen at extremely high temperature to form a heavier nucleus; this is the process that powers the Sun and is also used in the hydrogen bomb. Fission therefore needs heavy nuclei while fusion needs light ones.",
+      "explanation": "Tests the two nuclear energy processes and their applications; reversing which process occurs in the Sun is the common error."
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+ "subjectId": "islamiyat_xi",
+ "grade": "class_xi",
+ "subject": "Islamiyat",
+ "dataFile": "/data/class_xi_islamiyat.json",
+ "totalChapters": 5,
+ "totalQuestionsSolved": 145,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The Holy Quran",
+   "totalQuestions": 48,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 7
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 16
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Descriptive Questions",
+     "count": 21
+    },
+    {
+     "code": "EX1D",
+     "name": "Exercise 1 D",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "The word \"Quran\" is derived from which Arabic root?",
+     "options": [
+      "Kataba (to write)",
+      "Qara'a (to read/recite)",
+      "Samia (to hear)",
+      "Basara (to see)"
+     ],
+     "answer": "(b) Qara'a (to read/recite)"
+    },
+    {
+     "type": "short",
+     "sectionCode": "EX1B",
+     "question": "What is the meaning of \"Wahi\" (وحی)?",
+     "answer": "Wahi means divine revelation — the communication of Allah's message to His Prophets through the Angel Jibreel (Gabriel)."
+    },
+    {
+     "type": "descriptive",
+     "sectionCode": "EX1C",
+     "question": "Explain the importance and significance of the Holy Quran in the life of a Muslim.",
+     "answer": "The Holy Quran is the final and complete divine guidance for humanity. It serves as: (1) A source of law (Shariah) governing all aspects of life, (2) A moral compass guiding ethical conduct, (3) A spiritual guide connecting believers to Allah, (4) A historical record of past nations and Prophets, (5) A miracle of the Prophet Muhammad (PBUH) that remains unchanged since revelation. Every Muslim is required to believe in the Quran, recite it, understand it, and implement its teachings in daily li…"
+    },
+    {
+     "type": "short",
+     "sectionCode": "EX1D",
+     "question": "What is the difference between the Quran and Hadith in terms of preservation?",
+     "answer": "The Quran was preserved in its exact original Arabic text through both written compilation and mass memorization (Tawatur) during the Prophet's lifetime and immediately after. Hadith, while also preserved, were compiled systematically later — the major collections (Bukhari, Muslim, etc.) were compiled 200+ years after the Prophet (PBUH), with rigorous chains of narration (Isnad) verification."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Hadith — Translation & Meaning",
+   "totalQuestions": 15,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 3
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 Descriptive Questions",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "The first Hadith in this chapter is about:",
+     "options": [
+      "Actions are judged by intentions",
+      "Islam is built on five pillars",
+      "The halal is clear and the haram is clear",
+      "Part of good Islam is leaving what does not concern one"
+     ],
+     "answer": "(a) Actions are judged by intentions"
+    },
+    {
+     "type": "short",
+     "sectionCode": "EX2B",
+     "question": "Explain the Hadith \"The halal is clear and the haram is clear\" and its practical implications.",
+     "answer": "This Hadith (Hadith 3, narrated by Nu'man bin Bashir RA) states that the permissible (halal) and impermissible (haram) are clearly defined in Islam. Between them are doubtful matters (mushtabihat). A pious person avoids doubtful matters to protect their faith and honor. This teaches Muslims to be cautious in matters where the ruling is unclear."
+    },
+    {
+     "type": "descriptive",
+     "sectionCode": "EX2C",
+     "question": "Discuss the importance of Hadith in Islamic life with reference to the 20 Hadith studied in this chapter.",
+     "answer": "The 20 Hadith in this chapter cover fundamental aspects of Islamic life including faith, character, social relations, and worship. They demonstrate that Hadith serves as the practical guide for implementing Quranic teachings. Key themes include: (1) Intention and sincerity in actions, (2) The five pillars of Islam, (3) Clarity in halal and haram, (4) Controlling anger and self-discipline, (5) Rights of parents and family, (6) Brotherhood and empathy, (7) Mindful speech, (8) Service to humanity.…"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Hadith — Compilation & Preservation",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 7
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 3
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Descriptive Questions",
+     "count": 8
+    },
+    {
+     "code": "EX3D",
+     "name": "Exercise 3 D",
+     "count": 4
+    },
+    {
+     "code": "EX3E",
+     "name": "Exercise 3 E",
+     "count": 8
+    },
+    {
+     "code": "EX3F",
+     "name": "Exercise 3 F",
+     "count": 3
+    },
+    {
+     "code": "EX3G",
+     "name": "Exercise 3 G",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "The first pillar of Iman (faith) is belief in:",
+     "options": [
+      "Allah",
+      "Angels",
+      "Prophets",
+      "Day of Judgment"
+     ],
+     "answer": "(a) Allah"
+    },
+    {
+     "type": "short",
+     "sectionCode": "EX3B",
+     "question": "List and briefly explain the six pillars of Iman.",
+     "answer": "The six pillars of Iman are: (1) Belief in Allah — His oneness, attributes, and actions; (2) Belief in Angels — created from light, they carry out Allah's commands; (3) Belief in Books — Torah, Psalms, Gospel, and Quran as divine revelations; (4) Belief in Prophets — from Adam to Muhammad (PBUH), all brought the same message of Tawhid; (5) Belief in the Day of Judgment — when all will be held accountable; (6) Belief in Divine Decree (Qadr) — everything happens by Allah's knowledge and will."
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX3C",
+     "question": "How many daily prayers (Salah) are obligatory in Islam?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": "(c) 5"
+    },
+    {
+     "type": "short",
+     "sectionCode": "EX3D",
+     "question": "Explain the importance of Salah (prayer) in Islam.",
+     "answer": "Salah is the second pillar of Islam and the most important act of worship after Shahada. It is the direct connection between the believer and Allah. The Prophet (PBUH) called it the \"coolness of his eyes.\" Salah distinguishes a believer from a non-believer, and it will be the first deed questioned on the Day of Judgment."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Faith & Worship",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 6
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Descriptive Questions",
+     "count": 5
+    },
+    {
+     "code": "EX4D",
+     "name": "Exercise 4 D",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "\"Istiqamat\" (استقامت) means:",
+     "options": [
+      "Flexibility",
+      "Steadfastness / Consistency",
+      "Compromise",
+      "Patience only"
+     ],
+     "answer": "(b) Steadfastness / Consistency"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX4B",
+     "question": "\"Adl\" (عدل) in Islam means:",
+     "options": [
+      "Justice / Fairness",
+      "Mercy",
+      "Forgiveness",
+      "Generosity"
+     ],
+     "answer": "(a) Justice / Fairness"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX4C",
+     "question": "Huqooq-ul-Ibad (rights of people) include:",
+     "options": [
+      "Rights of parents",
+      "Rights of neighbors",
+      "Rights of orphans",
+      "All of the above"
+     ],
+     "answer": "(d) All of the above"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX4D",
+     "question": "A Muslim's responsibilities include:",
+     "options": [
+      "Worship of Allah",
+      "Service to humanity",
+      "Environmental stewardship",
+      "All of the above"
+     ],
+     "answer": "(d) All of the above"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Ethics & Islamic Values",
+   "totalQuestions": 27,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 7
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Descriptive Questions",
+     "count": 4
+    },
+    {
+     "code": "EX5D",
+     "name": "Exercise 5 D",
+     "count": 4
+    },
+    {
+     "code": "EX5E",
+     "name": "Exercise 5 E",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "The Prophet Muhammad (PBUH) migrated from Makkah to Madinah in:",
+     "options": [
+      "620 CE",
+      "622 CE",
+      "625 CE",
+      "630 CE"
+     ],
+     "answer": "(b) 622 CE"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX5B",
+     "question": "Hazrat Umar Farooq (RA) was the ___ Caliph of Islam.",
+     "options": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+     ],
+     "answer": "(b) 2nd"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX5C",
+     "question": "The Umayyad dynasty was established by:",
+     "options": [
+      "Hazrat Ali (RA)",
+      "Hazrat Muawiya (RA)",
+      "Hazrat Hasan (RA)",
+      "Abdul Malik bin Marwan"
+     ],
+     "answer": "(b) Hazrat Muawiya (RA)"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "EX5D",
+     "question": "The Abbasid dynasty replaced the Umayyad dynasty in:",
+     "options": [
+      "661 CE",
+      "712 CE",
+      "750 CE",
+      "800 CE"
+     ],
+     "answer": "(c) 750 CE"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

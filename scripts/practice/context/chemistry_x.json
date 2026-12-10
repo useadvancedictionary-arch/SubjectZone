@@ -1,0 +1,417 @@
+{
+ "subjectId": "chemistry_x",
+ "grade": "class_x",
+ "subject": "Chemistry",
+ "dataFile": "/data/class_x_chemistry.json",
+ "totalChapters": 8,
+ "totalQuestionsSolved": 183,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Chemical Equilibrium",
+   "totalQuestions": 28,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "D",
+     "name": "Numerical Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Which one of the following statements is false about dynamic equilibrium?",
+     "options": [
+      "It takes place in a closed container",
+      "Concentration of reactant and products are not changed",
+      "Rate of forward reaction is equal to rate of reverse reaction",
+      "Equilibrium cannot be disturbed by any external stress"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Define chemical equilibrium with example.",
+     "answer": "Chemical equilibrium is a dynamic state in a reversible chemical reaction occurring in a closed system where the rate of the forward reaction becomes equal to the rate of the reverse reaction, and the concentrations of reactants and products remain constant over time.Example:H2(g) + I2(g) <=> 2HI(g)In a sealed vessel at 425°C, hydrogen gas reacts with iodine vapor to form hydrogen iodide. Simultaneously, HI decomposes into H2 and I2 at the exact same rate."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Describe dynamic equilibrium with two examples.",
+     "answer": "Dynamic equilibrium refers to a state in a reversible chemical reaction where the rate of the forward reaction equals the rate of the reverse reaction, and the concentrations of reactants and products remain constant.Key Concepts:- At the start, reactant concentrations are maximum, so the forward rate is highest.- As products form, the reverse reaction begins and speeds up.- Eventually, Forward Rate = Reverse Rate.Example 1: Synthesis of Hydrogen IodideIn a closed vessel at 425°C, H2 gas and I2…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "D",
+     "question": "Dinitrogentetraoxide (N2O4) decomposes into nitrogen dioxide (NO2) in a reversible reaction. Derive equilibrium constant expression for the reaction of decomposition. Also interpret unit of Kc for balanced chemical reversible reaction.",
+     "answer": "Given Reaction:N2O4(g) <=> 2NO2(g)Derivation of Kc Expression:By Law of Mass Action:Rate of Forward Reaction Rf = Kf * [N2O4]Rate of Reverse Reaction Rr = Kr * [NO2]^2At Equilibrium: Rf = RrKf * [N2O4] = Kr * [NO2]^2Kf / Kr = [NO2]^2 / [N2O4]Kc = [NO2]^2 / [N2O4]Unit Interpretation:Unit of Kc = (mol/dm^3)^2 / (mol/dm^3) = mol dm^-3Interpretation: The unit 'mol dm^-3' indicates that Delta n = +1, meaning product moles exceed reactant moles by 1."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Acids, Bases and Salts",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 5
+    },
+    {
+     "code": "D",
+     "name": "Numerical Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Corrosive effect on skin is caused by:",
+     "options": [
+      "acid",
+      "base",
+      "salt",
+      "both a & b"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Discuss the properties of acid and base.",
+     "answer": "Properties of Acids:1. Taste: Sour taste (e.g., vinegar, citrus fruits).2. Indicator Effect: Turn blue litmus paper RED.3. Chemical Behavior: React with active metals to liberate H2 gas; react with carbonates to yield CO2 gas.4. pH: pH < 7 at 25°C.Properties of Bases:1. Taste & Feel: Bitter taste and slippery/soapy feel.2. Indicator Effect: Turn red litmus paper BLUE.3. Chemical Behavior: Neutralize acids to form salt and water.4. pH: pH > 7 at 25°C."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Describe salts, preparation of salts and types of salts.",
+     "answer": "Salts are ionic compounds composed of a cation (from a base) and an anion (from an acid).Preparation Methods:1. Direct Neutralization: Acid + Base -> Salt + Water HCl + NaOH -> NaCl + H2O2. Acid + Active Metal: Acid + Metal -> Salt + H2(g) 2HCl + Zn -> ZnCl2 + H23. Acid + Metallic Oxide: Acid + Metal Oxide -> Salt + Water H2SO4 + CuO -> CuSO4 + H2O4. Acid + Carbonate: Acid + Carbonate -> Salt + H2O + CO2(g) 2HCl + CaCO3 -> CaCl2 + H2O + CO25. Double Displacement (Precipitation): Salt1 + Salt2 -…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "D",
+     "question": "Calculate pH of 5M solution of NaOH.",
+     "answer": "Given Data:[NaOH] = 5 M = 5 mol dm^-3Since NaOH is a strong base, [OH-] = 5 M.Calculations:pOH = -log[OH-] = -log(5) = -0.699pH = 14 - pOH = 14 - (-0.699) = 14.70Final pH = 14.70 (Extremely basic solution exceeding standard 0-14 scale)."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Organic Chemistry",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The branch of chemistry which deals with the hydrocarbons and their derivatives is known as:",
+     "options": [
+      "Organic chemistry",
+      "Inorganic chemistry",
+      "Biochemistry",
+      "Physical chemistry"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Define Organic Chemistry and Organic Compounds.",
+     "answer": "Organic Chemistry: The branch of chemistry dealing with the study of covalent carbon compounds, specifically hydrocarbons and their derivatives.Organic Compounds: Compounds containing carbon as an essential element covalently bonded to hydrogen, oxygen, nitrogen, or halogens (e.g., Methane CH4, Ethanol C2H5OH). CO, CO2, carbonates, and bicarbonates are excluded due to inorganic mineral behavior."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Describe the main sources of organic compounds in detail.",
+     "answer": "1. Coal: Formed from dead plant matter buried for millions of years under high temperature/pressure. Destructive distillation (carbonization) at 1000°C produces Coal Gas, Coal Tar (rich in aromatics), Ammoniacal Liquor, and Coke.2. Petroleum (Crude Oil): Liquid fossil fuel formed from marine organisms. Fractional distillation yields refinery gas, petrol, naphtha, kerosene, diesel, and bitumen.3. Natural Gas: Composed primarily of methane (85%), used as domestic and industrial fuel (CNG) and fee…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Biochemistry",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 9
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Glucose is:",
+     "options": [
+      "vitamin",
+      "protein",
+      "carbohydrate",
+      "lipid"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "What are the proteins?",
+     "answer": "Proteins are complex macromolecules (polyamides) composed of carbon, hydrogen, oxygen, nitrogen, and sometimes sulfur. They are polymers built from 20 different alpha-amino acid monomers linked together by peptide bonds. Proteins serve structural, enzymatic, transport, and immune functions in living organisms."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "What are the carbohydrates? Explain sources and uses of carbohydrates.",
+     "answer": "Carbohydrates are polyhydroxy aldehydes or polyhydroxy ketones, or substances that yield such compounds on hydrolysis. General formula: C_n(H2O)_m.Classification:1. Monosaccharides: Simple sugars (Glucose, Fructose).2. Oligosaccharides: Yield 2-10 monosaccharide units (Sucrose, Lactose).3. Polysaccharides: Complex polymers (Starch, Cellulose).Sources:- Plants: Photosynthesis produces glucose, stored as starch in wheat, rice, corn, potatoes.- Fruits: Fructose in sweet fruits, sucrose in sugar ca…"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Environmental Chemistry I: The Atmosphere",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 8
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Major component of clean air is:",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Argon"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Enlist major air pollutants and their sources.",
+     "answer": "1. Carbon Monoxide (CO): Incomplete combustion of fossil fuels in automobiles and industrial furnaces.2. Sulfur Dioxide (SO2): Burning of coal and petroleum in power plants, smelting of sulfide ores.3. Nitrogen Oxides (NOx): High-temperature combustion in vehicle engines and thermal power stations.4. Methane (CH4): Cattle enteric fermentation, rice paddies, and anaerobic landfill decay."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Define atmosphere and explain its composition.",
+     "answer": "Atmosphere: The protective envelope of gases surrounding the Earth held by gravity.Composition of Dry Clean Air:- Nitrogen (N2): 78.09%- Oxygen (O2): 20.95%- Argon (Ar): 0.93%- Carbon Dioxide (CO2): 0.03% - 0.04%- Trace Gases: Neon, Helium, Methane, Krypton, Hydrogen, Xenon.- Variable Components: Water vapor (0-4%), dust, volcanic ash, pollen."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Environmental Chemistry II: Water",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 9
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 6
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Which of the following water borne diseases is of viral origin?",
+     "options": [
+      "Typhoid fever",
+      "Polio",
+      "Dysentery",
+      "Diarrhea"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Describe composition of water.",
+     "answer": "Water (H2O) is composed of two hydrogen atoms covalently bonded to one oxygen atom in a 2:1 atomic ratio (or 1:8 mass ratio). The molecule has a bent V-shaped geometry with a bond angle of 104.5°. Because oxygen is significantly more electronegative than hydrogen, the O-H bonds are polar, giving oxygen a partial negative charge (delta-) and hydrogen a partial positive charge (delta+)."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Write down the methods for removal of permanent hardness of water.",
+     "answer": "1. Washing Soda Method (Na2CO3): Sodium carbonate reacts with soluble Ca2+ and Mg2+ chlorides/sulfates to form insoluble precipitates: CaCl2 + Na2CO3 -> CaCO3(s) + 2NaCl MgSO4 + Na2CO3 -> MgCO3(s) + Na2SO42. Sodium Zeolite (Ion-Exchange) Method: Water is passed through a column of complex hydrated sodium aluminum silicate (Na2-Zeolite). Ca2+ and Mg2+ ions exchange with Na+ ions: Na2-Zeolite + Ca2+ -> Ca-Zeolite + 2Na+ Exhausted zeolite is regenerated by flushing with concentrated NaCl solution."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Analytical Chemistry",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The Analytical Chemistry deals with instruments and methods to .... and quantify the matter.",
+     "options": [
+      "Mix",
+      "Separate",
+      "Differentiate",
+      "Manipulate"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "What do you think which method is faster classical or instrumental?",
+     "answer": "Instrumental analytical methods are significantly faster than classical methods. While classical titrimetric or gravimetric steps require tedious manual precipitation, filtration, drying, and weighing taking hours, modern instrumental techniques (such as UV-Vis spectrophotometry or Gas Chromatography) process automated samples in seconds to minutes."
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Distinguish between following:(a) Quantitative Analysis and Qualitative Analysis(b) Titrametic Analysis and Gravimetric Analysis",
+     "answer": "(a) Qualitative vs Quantitative Analysis:- Qualitative Analysis: Identifies WHAT chemical species (elements, ions, functional groups) are present in a sample. Example: Flame test identifying Cu2+.- Quantitative Analysis: Determines HOW MUCH of the target component is present. Example: Titration determining 0.15 M HCl concentration.(b) Titrimetric vs Gravimetric Analysis:- Titrimetric (Volumetric) Analysis: Measures the VOLUME of a standard reagent required to react completely with analyte.- Gra…"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Industrial Chemistry",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 6
+    },
+    {
+     "code": "C",
+     "name": "Detailed Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Soap is the term for a salts of a:",
+     "options": [
+      "Carboxylic acid",
+      "citric acid",
+      "Sulphuric acid",
+      "fatty acid"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Define saponification process.",
+     "answer": "Saponification is the industrial alkaline hydrolysis of natural fats or oils (triglycerides) using concentrated aqueous alkali (NaOH or KOH) to produce glycerol (glycerine) and sodium/potassium salts of fatty acids (soap):Triglyceride + 3 NaOH -> Glycerol + 3 Soap (R-COONa)"
+    },
+    {
+     "type": "long",
+     "sectionCode": "C",
+     "question": "Describe fractions of petroleum in detail.",
+     "answer": "Crude oil is separated in a Fractionating Tower by Fractional Distillation based on boiling point ranges:1. Refinery Gas (BP < 20°C, C1-C4): Methane, propane, butane used for domestic LPG heating and cooking.2. Gasoline / Petrol (BP 40 – 110°C, C5-C10): Motor fuel for automobiles.3. Naphtha (BP 110 – 180°C, C8-C12): Feedstock for petrochemical plastics and solvents.4. Kerosene (BP 180 – 260°C, C10-C16): Aviation jet fuel and domestic heating.5. Diesel Oil (BP 260 – 320°C, C16-C20): Fuel for hea…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

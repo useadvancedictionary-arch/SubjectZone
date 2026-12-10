@@ -6,6 +6,9 @@
 
 import { QAEngine } from './qa-engine.js';
 import { speechEngine } from './speech-engine.js';
+import { InfoView } from './info-view.js';
+import { ReaderSettings } from './reader-settings.js';
+import { normalizeSubjectData, appendPracticeChapter } from './data-adapter.js';
 
 class SubjectZoneApp {
   constructor() {
@@ -19,6 +22,8 @@ class SubjectZoneApp {
 
     // Sub-components
     this.qaEngine = null;
+    this.infoView = new InfoView({ getStats: () => this.catalogStats() });
+    this.readerSettings = new ReaderSettings();
 
     this.init();
   }
@@ -49,6 +54,10 @@ class SubjectZoneApp {
       // 3. Load active subject
       await this.loadSubject(requestedSubject);
 
+      // 4. Deep link into Help & About, e.g. ?doc=privacy
+      const requestedDoc = urlParams.get('doc');
+      if (requestedDoc) this.infoView.open(requestedDoc);
+
     } catch (err) {
       console.error("Initialization error:", err);
     }
@@ -68,6 +77,22 @@ class SubjectZoneApp {
       (subject.totalQuestionsSolved || 0) > 0;
   }
 
+  catalogStats() {
+    const cfg = this.subjectsConfig;
+    if (!cfg || !cfg.subjects) return null;
+    let subjects = 0;
+    let solved = 0;
+    Object.values(cfg.subjects).forEach((list) => {
+      (list || []).forEach((subject) => {
+        subjects += 1;
+        solved += Number(subject.totalQuestionsSolved) || 0;
+      });
+    });
+    let classes = (cfg.grades || []).filter((grade) => grade.available).length;
+    if (classes === 0) classes = 4;
+    return { subjects, solved, classes };
+  }
+
   async loadSubject(subjectId) {
     try {
       const gradeSubjects = this.subjectsConfig.subjects[this.currentGrade] || [];
@@ -80,9 +105,25 @@ class SubjectZoneApp {
       this.activeSubjectId = subjConfig.id;
       this.activeSubjectConfig = subjConfig;
 
-      // Fetch dataset
+      // Fetch dataset (normalizes legacy flat-list and lessons schemas)
       const resp = await fetch(subjConfig.dataFile);
-      this.activeSubjectData = await resp.json();
+      this.activeSubjectData = normalizeSubjectData(await resp.json());
+
+      // Optional original practice set, appended as a final chapter
+      if (subjConfig.practiceFile) {
+        try {
+          const practiceResp = await fetch(subjConfig.practiceFile);
+          if (practiceResp.ok) {
+            appendPracticeChapter(
+              this.activeSubjectData,
+              await practiceResp.json(),
+              subjConfig.id
+            );
+          }
+        } catch (practiceErr) {
+          console.warn(`Practice set unavailable for ${subjectId}:`, practiceErr);
+        }
+      }
 
       // Update UI elements
       this.updateSubjectUI();
@@ -242,14 +283,14 @@ class SubjectZoneApp {
       const sections = this.unitSections(ch);
       const solvedCount = (ch.questions || []).length;
       html += `
-        <div class="chapter-item" id="chapter_item_${ch.number}">
+        <div class="chapter-item${ch.isPractice ? ' practice' : ''}" id="chapter_item_${ch.number}">
           <div class="chapter-item-header" data-ch="${ch.number}">
             <div class="chapter-header-left">
               <span class="chapter-number-pill">${ch.number}</span>
               <span class="chapter-name">${ch.title}</span>
             </div>
             <div class="chapter-header-right">
-              <span class="chapter-page-span">${solvedCount ? solvedCount + ' solved' : '—'}</span>
+              <span class="chapter-page-span">${solvedCount ? solvedCount + (ch.isPractice ? ' practice' : ' solved') : '—'}</span>
               <span class="chapter-arrow">›</span>
             </div>
           </div>
@@ -359,6 +400,17 @@ class SubjectZoneApp {
   bindUIEvents() {
     // Keyboard shortcuts (ArrowLeft / ArrowRight move between units)
     window.addEventListener('keydown', (e) => {
+      if (this.readerSettings && this.readerSettings.isOpen) {
+        if (e.key === 'F1') e.preventDefault();
+        return;
+      }
+      if (e.key === 'F1') {
+        e.preventDefault();
+        if (this.infoView.isOpen) this.infoView.close();
+        else this.infoView.open();
+        return;
+      }
+      if (this.infoView.isOpen) return;
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
       if (e.key === 'ArrowRight' || e.key === 'PageDown') {
         this.navigateUnitDelta(1);
@@ -366,6 +418,12 @@ class SubjectZoneApp {
         this.navigateUnitDelta(-1);
       }
     });
+
+    // Help & About overlay
+    const infoBtn = document.getElementById('btnOpenInfo');
+    if (infoBtn) {
+      infoBtn.addEventListener('click', () => this.infoView.open());
+    }
 
     // Master Toggle: Show / Hide All Answers
     const masterBtn = document.getElementById('btnMasterToggleAnswers');
@@ -463,13 +521,59 @@ class SubjectZoneApp {
       });
     }
 
-    // Mobile Sidebar Toggle
+    // Mobile Sidebar Toggle (drawer + scrim + measured header offset)
     const mobileSidebarBtn = document.getElementById('btnMobileSidebarToggle');
     const sidebar = document.getElementById('appSidebar');
+    const sidebarScrim = document.getElementById('sidebarScrim');
+    const headerEl = document.querySelector('.app-header');
+
+    const setSidebarOpen = (open) => {
+      if (!sidebar) return;
+      sidebar.classList.toggle('mobile-open', open);
+      document.body.classList.toggle('sidebar-open', open);
+      mobileSidebarBtn?.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (sidebarScrim) {
+        sidebarScrim.classList.toggle('visible', open);
+        sidebarScrim.setAttribute('aria-hidden', open ? 'false' : 'true');
+      }
+    };
+
     if (mobileSidebarBtn && sidebar) {
+      mobileSidebarBtn.setAttribute('aria-expanded', 'false');
       mobileSidebarBtn.addEventListener('click', () => {
-        sidebar.classList.toggle('mobile-open');
+        setSidebarOpen(!sidebar.classList.contains('mobile-open'));
       });
+
+      sidebarScrim?.addEventListener('click', () => setSidebarOpen(false));
+
+      // Close the drawer after jumping to a unit section
+      sidebar.addEventListener('click', (e) => {
+        if (e.target.closest('.chapter-quick-btn')) setSidebarOpen(false);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && sidebar.classList.contains('mobile-open')) {
+          setSidebarOpen(false);
+        }
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 768) setSidebarOpen(false);
+      });
+
+      // Keep the fixed drawer aligned with the real two-row header height
+      const syncHeaderHeight = () => {
+        if (!headerEl) return;
+        document.documentElement.style.setProperty(
+          '--mobile-header-h',
+          `${Math.round(headerEl.getBoundingClientRect().height)}px`
+        );
+      };
+      syncHeaderHeight();
+      if (headerEl && 'ResizeObserver' in window) {
+        new ResizeObserver(syncHeaderHeight).observe(headerEl);
+      }
+      window.addEventListener('resize', syncHeaderHeight);
     }
   }
 

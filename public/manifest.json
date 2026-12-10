@@ -1,7 +1,7 @@
 {
   "name": "SubjectZone - SSC & HSC All-Subjects Learning App",
   "short_name": "SubjectZone",
-  "description": "Cross-platform learning app for teachers and students with exact book page extraction, zoom controls, verified solutions, TTS & STT.",
+  "description": "Solved textbook exercises for Classes IX–XII: verified answers, show/hide solutions, read-aloud and voice navigation.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#090d16",

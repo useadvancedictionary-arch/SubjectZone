@@ -1,0 +1,491 @@
+{
+ "subjectId": "biology_xii",
+ "grade": "class_xii",
+ "subject": "Biology",
+ "dataFile": "/data/class_xii_biology.json",
+ "totalChapters": 10,
+ "totalQuestionsSolved": 289,
+ "chapters": [
+  {
+   "number": 15,
+   "title": "Chapter 15",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX15A",
+     "name": "Exercise 15 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX15B",
+     "name": "Exercise 15 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX15C",
+     "name": "Exercise 15 Descriptive Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX15A",
+     "question": "A self-regulating process by which biological systems maintain stability while adjusting to the changing conditions called",
+     "options": [
+      "Homeostasis",
+      "Osmoregulation",
+      "Excretion",
+      "Biological rhythms"
+     ],
+     "answer": "(a) Homeostasis"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX15B",
+     "question": "Why the physiological integration of internal body environment is important for living organisms?",
+     "answer": "Physiological integration of the internal body environment is important because: (1) It maintains stability of body functions despite changing external conditions. (2) It ensures proper functioning of cells, tissues, and organs. (3) It coordinates different body systems (nervous and endocrine) to work together. (4) It maintains optimal conditions for enzyme activity and metabolic reactions. (5) It prevents damage to cells from extreme changes in temperature, pH, or osmotic pressure."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX15C",
+     "question": "Explain the detailed structure of nephron with labelled diagram",
+     "answer": "Nephron is the functional unit of the kidney. Each kidney contains about 1 million nephrons. Structure: (1) Renal Corpuscle (Malpighian Body): Glomerulus (network of capillaries for filtration) and Bowman&#8217;s Capsule (double-walled cup with outer parietal layer of simple squamous epithelium and inner visceral layer of podocytes with filtration slits). (2) Renal Tubule: Proximal Convoluted Tubule (PCT) in cortex with brush border epithelium for reabsorption of glucose, amino acids, ions, wat…"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Chapter 16",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX16A",
+     "name": "Exercise 16 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX16B",
+     "name": "Exercise 16 Short Questions",
+     "count": 9
+    },
+    {
+     "code": "EX16C",
+     "name": "Exercise 16 Descriptive Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX16A",
+     "question": "The type of bone cell that tears down bone during the building and remodeling process are",
+     "options": [
+      "Osteocytes",
+      "Osteoblasts",
+      "Osteoclasts",
+      "Bone lining cells"
+     ],
+     "answer": "(c) Osteoclasts"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX16B",
+     "question": "How is the cartilage useful for our skeletal system?",
+     "answer": "Cartilage serves several important functions in the skeletal system: (1) Cushioning and shock absorption: Articular cartilage at joint surfaces reduces friction and absorbs shock during movement. (2) Structural support: Provides flexible support in nose, ears, trachea, and larynx. (3) Growth and development: Most of the skeleton is initially formed as cartilage, later replaced by bone through endochondral ossification. (4) Smooth movement: Allows bones to glide over each other with minimal fric…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX16C",
+     "question": "Explain the structure of skeletal muscles and ultra structure of skeletal muscle fiber with labelled diagram.",
+     "answer": "Structure of Skeletal Muscles: Multiple layers of organization: (1) Whole Muscle: Surrounded by epimysium (dense connective tissue). (2) Fascicles: Bundles of muscle fibers surrounded by perimysium. (3) Muscle Fibers (Cells): Individual muscle cells surrounded by endomysium. (4) Myofibrils: Rod-like structures within muscle fibers containing contractile proteins. (5) Sarcomeres: Functional units of contraction within myofibrils. Ultra Structure of Skeletal Muscle Fiber: Contains sarcolemma (pla…"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Chapter 17",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX17A",
+     "name": "Exercise 17 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX17B",
+     "name": "Exercise 17 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX17C",
+     "name": "Exercise 17 Descriptive Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX17A",
+     "question": "Most of the neurons in the human brain are",
+     "options": [
+      "Sensory neurons",
+      "Motor neurons",
+      "Interneurons",
+      "Auditory neurons"
+     ],
+     "answer": "(c) Interneurons"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX17B",
+     "question": "Why receptors are called transducers?",
+     "answer": "Receptors are called transducers because they convert (transduce) one form of energy into another. They convert environmental stimuli (physical or chemical energy) into electrical signals (nerve impulses) that can be processed by the nervous system. For example: photoreceptors convert light energy, mechanoreceptors convert mechanical pressure, chemoreceptors convert chemical energy, and thermoreceptors convert heat energy into electrical signals."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX17C",
+     "question": "Describe structure and function of neurons.",
+     "answer": "Structure: Neurons have three main parts: (1) Cell Body (Soma): Contains nucleus and organelles; Nissl bodies for protein synthesis; integrates signals. (2) Dendrites: Short, branched extensions; receive signals; increase surface area; conduct toward cell body. (3) Axon: Long extension; conducts away from cell body; may be myelinated; ends in axon terminals. Types: (1) Sensory (Afferent): Carry signals from receptors to CNS; unipolar. (2) Motor (Efferent): Carry signals from CNS to effectors; m…"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Chapter 18",
+   "totalQuestions": 87,
+   "sections": [
+    {
+     "code": "EX18A",
+     "name": "Exercise 18 MCQs",
+     "count": 40
+    },
+    {
+     "code": "EX18B",
+     "name": "Exercise 18 Short Questions",
+     "count": 29
+    },
+    {
+     "code": "EX18C",
+     "name": "Exercise 18 Descriptive Questions",
+     "count": 18
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX18A",
+     "question": "Which of the following statements about hormones is incorrect?",
+     "options": [
+      "They are produced by endocrine glands.",
+      "They are modified amino acids, peptides or steroid molecules.",
+      "They are carried by the circulatory system.",
+      "They are used to communicate between different organisms."
+     ],
+     "answer": "(d) They are used to communicate between different organisms."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18B",
+     "question": "Why hydrophilic hormones need secondary messengers?",
+     "answer": "Hydrophilic (water-soluble) hormones need secondary messengers because: (1) They are polar molecules that cannot pass through the lipid bilayer of the cell membrane. (2) They bind to specific receptor proteins on the plasma membrane. (3) The hormone-receptor complex activates intracellular signaling pathways. (4) Second messengers like cAMP, IP3, DAG, or calcium ions carry the signal inside the cell. (5) One hormone molecule can activate many second messenger molecules, amplifying the response.…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18C",
+     "question": "Define hormone? Describes hormone action with the help of suitable diagram.",
+     "answer": "Definition: A hormone is a chemical messenger produced by endocrine glands, secreted directly into bloodstream, travels to target cells with specific receptors, regulates physiological processes (metabolism, growth, development, reproduction, homeostasis). Characteristics: Produced by endocrine glands; secreted into blood; act on specific target cells; effective in small concentrations; regulate long-term processes; destroyed by liver after action. Mechanism of Hormone Action: Two main mechanis…"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Chapter 22",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX22A",
+     "name": "Exercise 22 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX22B",
+     "name": "Exercise 22 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX22C",
+     "name": "Exercise 22 Descriptive Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX22A",
+     "question": "W. Sutton and Theodor observed this behavior of chromosomes.",
+     "options": [
+      "Formation",
+      "Distribution",
+      "Staining",
+      "Replication"
+     ],
+     "answer": "(b) Distribution"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22B",
+     "question": "Why DNA is negatively charged molecules?",
+     "answer": "DNA is negatively charged because of the phosphate groups in its sugar-phosphate backbone. Each phosphate group (PO&#8324;&#8315;) carries a negative charge at physiological pH. These negatively charged phosphate groups face outward from the double helix, giving the entire DNA molecule a net negative charge. This property is exploited in gel electrophoresis, where DNA migrates toward the positive electrode (anode)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22C",
+     "question": "Describe the chromosomal theory of inheritance?",
+     "answer": "The chromosomal theory of inheritance, proposed by Walter Sutton and Theodor Boveri (1902-1903), states that chromosomes are the carriers of genetic material and are responsible for Mendelian inheritance. Key Postulates: (1) Chromosomes occur in pairs (homologous pairs) in diploid organisms, one from each parent. (2) Homologous chromosomes segregate (separate) during meiosis I, so each gamete receives one chromosome of each pair &#8212; this corresponds to Mendel&#8217;s Law of Segregation. (3)…"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Chapter 23",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX23A",
+     "name": "Exercise 23 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX23B",
+     "name": "Exercise 23 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX23C",
+     "name": "Exercise 23 Descriptive Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX23A",
+     "question": "Which of the following would cause phenotypic variations among organisms of the same genotype?",
+     "options": [
+      "Continuous variation within the species",
+      "Different varieties of the same species",
+      "Different sexes",
+      "Exposure to different environments"
+     ],
+     "answer": "(d) Exposure to different environments"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX23B",
+     "question": "Why Rh-incompatibility could be a danger to the developing foetus and mother?",
+     "answer": "Rh-incompatibility occurs when an Rh-negative mother carries an Rh-positive foetus. During the first pregnancy, foetal Rh+ red blood cells may enter the mother&#8217;s circulation during delivery, causing her to produce anti-Rh antibodies (sensitization). In subsequent pregnancies with an Rh+ foetus, these antibodies cross the placenta and attack the foetal red blood cells, causing haemolytic disease of the newborn (erythroblastosis foetalis). This leads to anaemia, jaundice, brain damage (kern…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX23C",
+     "question": "Explain epistasis with reference to the inheritance of coat colour in Labrador retriever.",
+     "answer": "Epistasis is a gene interaction where one gene (epistatic) masks or modifies the expression of another gene (hypostatic) at a different locus. Labrador Retriever Coat Colour: Two genes control coat colour in Labradors. Gene B (pigment type): B = black pigment (dominant), b = brown/chocolate pigment (recessive). Gene E (pigment deposition): E = pigment deposited in hair (dominant), e = no pigment deposited (recessive). The E gene is epistatic to the B gene. When ee genotype is present, no pigmen…"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Chapter 24",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX24A",
+     "name": "Exercise 24 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX24B",
+     "name": "Exercise 24 Short Questions",
+     "count": 10
+    },
+    {
+     "code": "EX24C",
+     "name": "Exercise 24 Descriptive Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX24A",
+     "question": "Which of the following was supporting the theory of special creation?",
+     "options": [
+      "George Buffon",
+      "Lamarck",
+      "Darwin",
+      "Su&#225;rez"
+     ],
+     "answer": "(d) Su&#225;rez"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX24B",
+     "question": "Differentiate between the following: a) Special Creation and Evolution, b) Lamarckism and Darwinism, c) Invagination theory and Endosymbiotic theory, d) Bottle-neck effect and Founder&#8217;s effect, e) Convergent and Divergent evolution.",
+     "answer": "a) Special Creation and Evolution: Special Creation: all species created independently by a divine creator in their present form; species do not change; no common ancestry; based on religious texts. Evolution: species change over time through natural processes; all life shares common ancestry; new species arise from existing ones; supported by fossil, anatomical, molecular, and biogeographical evidence. b) Lamarckism and Darwinism: Lamarckism (Lamarck, 1809): based on inheritance of acquired ch…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX24C",
+     "question": "State and explain the contribution of Lamarck in organic evolution.",
+     "answer": "Jean-Baptiste Lamarck (1744-1829) was a French naturalist who proposed one of the first comprehensive theories of evolution. Major Contributions: (1) Theory of Inheritance of Acquired Characters: Lamarck proposed that characteristics acquired by an organism during its lifetime (through use or disuse of organs) could be passed on to its offspring. Example: Giraffes stretching their necks to reach high leaves resulted in longer necks being passed to offspring. (2) Use and Disuse of Organs: Organs…"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Chapter 25",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX25A",
+     "name": "Exercise 25 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX25B",
+     "name": "Exercise 25 Short Questions",
+     "count": 8
+    },
+    {
+     "code": "EX25C",
+     "name": "Exercise 25 Descriptive Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX25A",
+     "question": "Which one of these mainly causes the greenhouse effect?",
+     "options": [
+      "Acid rain",
+      "Ozone layer depletion",
+      "Global warming",
+      "Forest fire"
+     ],
+     "answer": "Global warming is caused by greenhouse gases (CO&#8322;, CH&#8324;, N&#8320;O, water vapour) trapping infrared radiation in the atmosphere, which raises Earth&#8217;s average temperature. Acid rain and ozone depletion are separate environmental issues."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX25B",
+     "question": "Why biogeochemical cycle is named so?",
+     "answer": "A biogeochemical cycle is named so because it involves three components: bio (living organisms / biosphere), geo (earth / lithosphere, atmosphere, hydrosphere), and chemical (chemical elements and compounds). The term reflects that chemical elements cycle between living (biotic) and non-living (abiotic) components of the Earth through biological, geological, and chemical processes."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX25C",
+     "question": "What is a biogeochemical cycle? Explain nitrogen cycle in detail.",
+     "answer": "A biogeochemical cycle is the pathway by which chemical elements (C, N, P, S, etc.) move through the biotic (biosphere) and abiotic (lithosphere, atmosphere, hydrosphere) components of the Earth. Nitrogen Cycle: (1) Nitrogen Fixation &#8212; N&#8322; &#8594; NH&#8323; by Rhizobium (root nodules), Azotobacter (free-living), cyanobacteria; also by lightning and Haber process. (2) Ammonification &#8212; decomposers break down dead matter releasing NH&#8323;/NH&#8324;&#8314;. (3) Nitrification &#82…"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Chapter 26",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "EX26A",
+     "name": "Exercise 26 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX26B",
+     "name": "Exercise 26 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX26C",
+     "name": "Exercise 26 Descriptive Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX26A",
+     "question": "Cloning of genes creates an identical copy of a DNA sequence. The process of cloning is significant for what reason?",
+     "options": [
+      "To create a transgenic organism",
+      "To diagnose genetic disorders",
+      "To study gene function",
+      "All the above"
+     ],
+     "answer": "Gene cloning has multiple applications: creating transgenic organisms (by inserting cloned genes), diagnosing genetic disorders (by producing DNA probes), and studying gene function (by producing large quantities of a specific gene for analysis)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX26B",
+     "question": "Why Amp&#8319; and Lac&#12296; are used in construction of rDNA?",
+     "answer": "Amp&#8319; (ampicillin resistance gene) and Lac (lacZ gene for &#946;-galactosidase) are used as selectable markers in rDNA construction. Amp&#8319; allows selection of transformed bacteria &#8212; only bacteria with the plasmid survive on ampicillin media. LacZ enables blue-white screening: blue colonies = non-recombinant (intact lacZ), white colonies = recombinant (disrupted lacZ). Together they enable efficient selection and screening of successful recombinant DNA constructs."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX26C",
+     "question": "What is DNA sequencing, and how has it been used to study genetic mutations and diseases?",
+     "answer": "DNA sequencing determines the exact order of nucleotides (A, T, G, C) in DNA. Methods: (1) Sanger Sequencing (chain-termination) &#8212; uses ddNTPs to stop synthesis at specific bases; fragments separated by gel electrophoresis; used in Human Genome Project. (2) Next-Generation Sequencing (NGS) &#8212; high-throughput, millions of fragments simultaneously; faster and cheaper. Uses in studying mutations/diseases: (1) Identifying disease-causing mutations (e.g., CFTR in cystic fibrosis). (2) Can…"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Chapter 27",
+   "totalQuestions": 18,
+   "sections": [
+    {
+     "code": "EX27A",
+     "name": "Exercise 27 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX27B",
+     "name": "Exercise 27 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX27C",
+     "name": "Exercise 27 Descriptive Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX27A",
+     "question": "DT vaccine is used for",
+     "options": [
+      "Hepatitis",
+      "Measles",
+      "Common cold",
+      "Diphtheria toxoid"
+     ],
+     "answer": "DT vaccine stands for Diphtheria-Tetanus vaccine. It contains diphtheria toxoid (inactivated diphtheria toxin) and tetanus toxoid. It protects against diphtheria (serious bacterial infection of throat/respiratory system) and tetanus (lockjaw). It does not protect against hepatitis, measles, or common cold."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX27B",
+     "question": "Why vaccination is important for infectious disease?",
+     "answer": "Vaccination is important because: (1) Prevention &#8212; stimulates immune system to produce antibodies and memory cells without causing disease. (2) Herd immunity &#8212; when large portion vaccinated, disease transmission reduced, protecting unvaccinated. (3) Disease eradication &#8212; smallpox eradicated, polio nearly eradicated. (4) Cost-effective &#8212; prevention much cheaper than treatment. (5) Reduces morbidity and mortality &#8212; prevents severe complications and deaths. (6) Protec…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX27C",
+     "question": "Explain in detail different steps of sewage treatment.",
+     "answer": "Sewage treatment removes contaminants from wastewater in three stages: PRIMARY TREATMENT (Physical): (1) Screening &#8212; bar screens remove large objects (sticks, rags, plastics). (2) Grit removal &#8212; sand and gravel settle in grit chambers. (3) Sedimentation &#8212; suspended solids settle as primary sludge in settling tanks (50-60% solids removed). (4) Skimming &#8212; floating materials (oil, grease) removed. SECONDARY TREATMENT (Biological): (1) Aeration tank &#8212; air pumped in, ae…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

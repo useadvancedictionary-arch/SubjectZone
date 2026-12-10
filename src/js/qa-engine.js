@@ -40,8 +40,8 @@ export class QAEngine {
     let html = `
       <div class="questions-list-wrapper">
         <div class="unit-heading">
-          <h2>Unit ${chapter.number}: ${chapter.title}</h2>
-          <span class="unit-heading-count">${this.currentQuestions.length} solved questions</span>
+          <h2>${chapter.isPractice ? chapter.title : `Unit ${chapter.number}: ${chapter.title}`}</h2>
+          <span class="unit-heading-count">${this.currentQuestions.length} ${chapter.isPractice ? 'original questions' : 'solved questions'}</span>
         </div>
     `;
 
@@ -200,7 +200,11 @@ export class QAEngine {
   }
 
   renderPrepState(chapter) {
-    const title = chapter ? `Unit ${chapter.number}: ${chapter.title}` : 'No Unit Selected';
+    const title = chapter
+      ? chapter.isPractice
+        ? chapter.title
+        : `Unit ${chapter.number}: ${chapter.title}`
+      : 'No Unit Selected';
     this.container.innerHTML = `
       <div class="no-solutions-placeholder">
         <div class="placeholder-icon">🛠️</div>

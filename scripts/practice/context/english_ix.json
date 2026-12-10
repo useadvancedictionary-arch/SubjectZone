@@ -1,0 +1,531 @@
+{
+ "subjectId": "english_ix",
+ "grade": "class_ix",
+ "subject": "My English",
+ "dataFile": "/data/class_ix_english.json",
+ "totalChapters": 8,
+ "totalQuestionsSolved": 802,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Ethics – Character Building",
+   "totalQuestions": 87,
+   "sections": [
+    {
+     "code": "U11",
+     "name": "Unit 1 Reading Comprehension",
+     "count": 45
+    },
+    {
+     "code": "U12",
+     "name": "Unit 1 Listening and Speaking",
+     "count": 4
+    },
+    {
+     "code": "U13",
+     "name": "Unit 1 Language Practice",
+     "count": 18
+    },
+    {
+     "code": "U14",
+     "name": "Unit 1 Writing",
+     "count": 16
+    },
+    {
+     "code": "U15",
+     "name": "Unit 1 Study Skills",
+     "count": 2
+    },
+    {
+     "code": "U16",
+     "name": "Unit 1 Fun",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "activity",
+     "sectionCode": "U11",
+     "question": "Pre-Reading: Write on a piece of paper one quality that you think a good human being should have.",
+     "answer": "Model answer: 'Honesty'. A good human being must be honest, because honesty builds trust between people. If everyone dealt with one another truthfully, there would be far less cheating, corruption and suspicion in society, and people would live together with peace and confidence."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U12",
+     "question": "Discussion Topic 1: Some unfair means that students use in exams.",
+     "answer": "Model discussion points / presentation: Theme: Unfair means (cheating) in examinations. 1. Copying from a nearby candidate or from hidden notes ('cheating chits'). 2. Carrying smart phones, Bluetooth devices or micro-earpieces into the hall. 3. Getting the question paper or answers in advance through leaked papers. 4. Writing answers on the desk, arm, water bottle or ruler. 5. Hiring an impersonator ('regular' student) to sit the exam in one's place. 6. Asking the invigilator for help, or bribi…"
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U13",
+     "question": "Find the correct match from Column B and write it in the answer column: If all people in Pakistan became honest ...",
+     "answer": "If all people in Pakistan became honest (g) the country would progress very fast. [1 - g, given as the example]"
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U14",
+     "question": "Read the essay 'Deserts'. Discuss the introductory paragraph. Is the thesis statement at the end of the paragraph given in one sentence or two sentences? The thesis statement should contain all the key ideas that are covered in the essay.",
+     "answer": "Model response: The introductory paragraph begins by saying that it is difficult to imagine a desert without having seen one, then defines a desert (a vast plain of sands and stones, with mountains, hills and few roads), mentions the springs of water that create green spots and oases, and finally names the Sahara as one of the most remarkable deserts of the world. The thesis statement is given in one sentence - the last sentence of the paragraph ('One of the most remarkable deserts of the world…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Role Model",
+   "totalQuestions": 97,
+   "sections": [
+    {
+     "code": "U21",
+     "name": "Unit 2 Reading Comprehension",
+     "count": 50
+    },
+    {
+     "code": "U22",
+     "name": "Unit 2 Listening and Speaking",
+     "count": 6
+    },
+    {
+     "code": "U23",
+     "name": "Unit 2 Language Practice",
+     "count": 28
+    },
+    {
+     "code": "U24",
+     "name": "Unit 2 Writing",
+     "count": 9
+    },
+    {
+     "code": "U25",
+     "name": "Unit 2 Study Skills",
+     "count": 2
+    },
+    {
+     "code": "U26",
+     "name": "Unit 2 Fun",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "oral",
+     "sectionCode": "U21",
+     "question": "Who is your favourite poet?",
+     "answer": "My favourite poet is Allama Muhammad Iqbal, because his poetry awakens a sense of hope, self-respect and love for one's homeland. I also admire Shah Abdul Latif Bhitai, whose verses carry a message of love and devotion. Discussing my choice with my partner helped me learn why different people admire different poets."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U22",
+     "question": "What are some of the harmful things that people eat, drink or smoke?",
+     "answer": "Some of the harmful things that people eat, drink or smoke are cigarettes, bidi, sheesha, gutka, paan with tobacco, betel nut (chhaliya), naswar, alcohol, energy drinks, and too much junk food and sugary soft drinks. Many of these contain tobacco, nicotine, tobacco-specific nitrosamines and large amounts of sugar or harmful chemicals, which slowly damage the body. Student's sample answer: 'What do you think, what are some of the harmful things that people eat, drink or smoke? In my opinion, cig…"
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U23",
+     "question": "I ______ swim when I was a child but I ______ swim now.",
+     "answer": "I couldn't swim when I was a child but I can swim now."
+    },
+    {
+     "type": "comprehension",
+     "sectionCode": "U24",
+     "question": "Why was the twins' father worried?",
+     "answer": "The twins' father was worried because although Tanveer and Junaid looked exactly alike, they were quite different in nature. Junaid always thought carefully before doing anything, while Tanveer did things without thinking. The father was worried about Tanveer's careless habit and wanted to make him realize that he should think before doing things."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Education and Careers",
+   "totalQuestions": 161,
+   "sections": [
+    {
+     "code": "U31",
+     "name": "Unit 3 Reading Comprehension",
+     "count": 51
+    },
+    {
+     "code": "U32",
+     "name": "Unit 3 Listening and Speaking",
+     "count": 17
+    },
+    {
+     "code": "U33",
+     "name": "Unit 3 Language Practice",
+     "count": 28
+    },
+    {
+     "code": "U34",
+     "name": "Unit 3 Writing",
+     "count": 13
+    },
+    {
+     "code": "U35",
+     "name": "Unit 3 Study Skills",
+     "count": 37
+    },
+    {
+     "code": "U36",
+     "name": "Unit 3 Fun",
+     "count": 15
+    }
+   ],
+   "samples": [
+    {
+     "type": "activity",
+     "sectionCode": "U31",
+     "question": "Think of five professions that you think are interesting and write them down in the table below. Give reasons why you think they are interesting. These may not necessarily be the professions that you might choose to follow.",
+     "answer": "Interesting professions and why they are interesting: 1) Doctor - saves lives, cures the sick and is respected by everyone. 2) Teacher - shapes young minds, spreads knowledge and builds the future of the nation. 3) Pilot - flies people across the world, sees different countries and works with modern machines. 4) Software engineer - designs apps, games and websites that make everyday life easier and faster. 5) Journalist - travels to new places, investigates facts and informs the public about th…"
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U32",
+     "question": "Work in pairs and practise the following dialogue. First one student should take the role of Student A and the other of Student B. Then change roles and repeat the dialogue. Use your real names instead of saying Student A and Student B.",
+     "answer": "Model completed dialogue (using the real names Ali and Bilal): Ali: Assalam-o-Alaikum, Bilal. We missed you yesterday at the party. I wish you had been able to come. It was a nice party. Bilal: Wa Alaikum Assalam, Ali. I am sorry. Wish you a very happy birthday. Yes, I know the party was good. Everyone enjoyed it. I wish I had come. Ali: Yes, you really missed it. When are you going to Islamabad? Bilal: I know, but I had some urgent work. I am going tomorrow evening. Ali: Wish you a safe journe…"
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U33",
+     "question": "Write what type of sentence it is: Sabiha is shivering.",
+     "answer": "Declarative affirmative."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U34",
+     "question": "Email 1: Complete the table column-wise - Sent by, Sent to and Subject.",
+     "answer": "Email No. 1: Sent by - Iqbal. Sent to - fareed.khan@gmail.com (Fareed Khan). Cc to - sohail.ali@yahoo.com (Sohail Ali). Subject - sports day practice."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Pakistan and National Pride",
+   "totalQuestions": 78,
+   "sections": [
+    {
+     "code": "U41",
+     "name": "Unit 4 Reading Comprehension",
+     "count": 40
+    },
+    {
+     "code": "U42",
+     "name": "Unit 4 Listening and Speaking",
+     "count": 1
+    },
+    {
+     "code": "U43",
+     "name": "Unit 4 Language Practice",
+     "count": 19
+    },
+    {
+     "code": "U44",
+     "name": "Unit 4 Writing",
+     "count": 9
+    },
+    {
+     "code": "U45",
+     "name": "Unit 4 Study Skills",
+     "count": 8
+    },
+    {
+     "code": "U46",
+     "name": "Unit 4 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "activity",
+     "sectionCode": "U41",
+     "question": "Pre-reading 1: What qualities does a visionary have? Work in groups of three and decide which of the qualities given in the web is the most important for a visionary leader to have and which is the least important. Add one more quality that is not given. Number all the listed qualities in order of priority, with 1 being the most important and 13 being the least important.",
+     "answer": "The web lists twelve qualities of a visionary: inspiration, integrity, clear goals, good example, vision, clear communication, expects the best, support, encouragement, recognition, stimulating work, and focus on team interests and needs. One more quality that is not given can be added, for example 'honesty'. Model order of priority (1 = most important, 13 = least important): 1. vision 2. integrity 3. clear goals 4. clear communication 5. honesty (added) 6. good example 7. inspiration 8. suppor…"
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U42",
+     "question": "4.2 Listening and Speaking (Focus: Asking and responding to questions of academic nature): Work in groups of eight/ten students and hold a press conference. Three or four students represent one ministry while five or six are reporters from the media. Each group represents one ministry (Ministry of Health, Power, Water, Sanitation or Education). The ministry members each say one thing their minist…",
+     "answer": "Model press conference outline (for the Ministry of Education). Panelists' opening statements: 1. 'Our ministry is introducing interactive whiteboards and digital textbooks in all government high schools so that learning becomes more effective.' 2. 'We are launching a free midday meal programme so that no child has to study on an empty stomach.' 3. 'We are training ten thousand primary teachers every year in modern teaching methods.' Reporters' questions and model answers: Q1. 'How much of the …"
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U43",
+     "question": "4.3 Exercise 1 (Revision: Fluency practice for changing the voice in sentences): Get ready to play an oral game. Change the voice of the sentence without changing the meaning. Divide the class into two groups; each group writes a list of 8-10 active and passive voice sentences; Group A says a sentence and Group B changes its voice aloud, and vice versa.",
+     "answer": "Model sentences for the game (each active sentence with its passive version). 1. Active: The teacher praised the students. / Passive: The students were praised by the teacher. 2. Active: Ali ate the grapes. / Passive: The grapes were eaten by Ali. 3. Active: The government has released the funds. / Passive: The funds have been released by the government. 4. Active: The army is doing the rescue work. / Passive: The rescue work is being done by the army. 5. Active: Someone had emptied the cupboar…"
+    },
+    {
+     "type": "vocabulary",
+     "sectionCode": "U44",
+     "question": "4.4 Exercise 1 (Paraphrasing a Poem): Underline the following words in the poem and discuss their possible meanings with a partner, then check them in the glossary: longing, supplication, sparkling, attain, elegance, moth, supportive, suffering.",
+     "answer": "Meanings of the words in the poem 'A Child's Invocation': - longing - a strong, deep desire; a heartfelt wish. - supplication - a humble and earnest prayer or request made to God. - sparkling - shining brightly with small flashes of light; glittering. - attain - to reach or achieve something, especially after effort. - elegance - beauty and grace in appearance or style. - moth - a small winged insect that is attracted to a flame or light. - supportive - giving help, encouragement or backing to …"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Healthy Life Style",
+   "totalQuestions": 64,
+   "sections": [
+    {
+     "code": "U51",
+     "name": "Unit 5 Reading Comprehension",
+     "count": 22
+    },
+    {
+     "code": "U52",
+     "name": "Unit 5 Listening and Speaking",
+     "count": 4
+    },
+    {
+     "code": "U53",
+     "name": "Unit 5 Language Practice",
+     "count": 33
+    },
+    {
+     "code": "U54",
+     "name": "Unit 5 Writing",
+     "count": 2
+    },
+    {
+     "code": "U55",
+     "name": "Unit 5 Study Skills",
+     "count": 2
+    },
+    {
+     "code": "U56",
+     "name": "Unit 5 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "activity",
+     "sectionCode": "U51",
+     "question": "Pre-Reading: Work in groups of three and write down at least three health-related problems that people in your area face. Also list what steps people should take to protect themselves from some of these problems. Write these in your notebook in the given format (Health Problems - Problem 1 - Steps for protection).",
+     "answer": "HEALTH PROBLEMS. Problem 1: Mosquito-borne diseases such as malaria, dengue and chikungunya. Steps for protection: Do not let water collect around the house; clean water tanks, coolers and flower pots regularly; keep buckets, pots and tyres covered so that there is no stagnant water; use mosquito nets and wear clothes that cover the body; apply mosquito repellent; and seek medical help as soon as symptoms appear. Problem 2: Contaminated drinking water causing diarrhoea, cholera and typhoid. Ste…"
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U52",
+     "question": "Work in pairs. Practise the dialogue between Shama and Ahmer orally, then add one more dialogue of your own. Complete the missing lines (Ahmer and Shama).",
+     "answer": "Completed dialogue. Ahmer: Are you satisfied with the way the teacher explained the poem today? Shama: Well, to tell you the truth, I didn't really understand what he explained. I still have a number of things to ask him. What about you? Ahmer: No, I'm dissatisfied. I don't think the teacher was prepared. But yesterday he explained the vocabulary very well. What do you say? Shama: You're right. The class was fun. I loved the way he made us all get up and move around to find the right meanings. …"
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U53",
+     "question": "Look at the sentences in the table. Against each sentence put a tick in the column that identifies whether it is a simple or a compound sentence. Sentence 1: This year has started on a positive note for the students.",
+     "answer": "Simple sentence. (It has one subject and one predicate.)"
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U54",
+     "question": "Work in pairs and write a descriptive essay of at least four paragraphs on one of the following topics: 1. My favourite Aunt / Uncle 2. A teacher that I remember 3. Our school principal 4. My grandmother / grandfather.",
+     "answer": "A Teacher That I Remember. Of all the teachers I have met, the one I remember most fondly is Miss Saima, who taught us English in class seven. She was not just a teacher; she was a friend, a guide and an inspiration to the whole class. Even today, whenever I think of my early school days, her smiling face comes to my mind at once. Miss Saima was a slim and graceful lady of about forty. She always dressed neatly in simple, light-coloured shalwar kameez with a matching dupatta. Her hair was tied …"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Gender Equity",
+   "totalQuestions": 99,
+   "sections": [
+    {
+     "code": "U61",
+     "name": "Unit 6 Reading Comprehension",
+     "count": 48
+    },
+    {
+     "code": "U62",
+     "name": "Unit 6 Listening and Speaking",
+     "count": 1
+    },
+    {
+     "code": "U63",
+     "name": "Unit 6 Language Practice",
+     "count": 44
+    },
+    {
+     "code": "U64",
+     "name": "Unit 6 Writing",
+     "count": 3
+    },
+    {
+     "code": "U65",
+     "name": "Unit 6 Study Skills",
+     "count": 2
+    },
+    {
+     "code": "U66",
+     "name": "Unit 6 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U61",
+     "question": "Pre-Reading Q1: The title of the text is 'The Role of Women in Pakistan's Creation and Development'. What do you think the lesson will be about?",
+     "answer": "The title tells us that the lesson will be about the part played by women in the making of Pakistan and in its progress afterwards. I think it will describe women who worked shoulder to shoulder with men during the freedom movement, and also women who have served the country in education, health, social welfare and other fields since 1947. It will probably show that Pakistan could neither have been created nor developed without the sacrifices and services of its daughters."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U62",
+     "question": "Exercise 1 (Role play): Work in groups of four, each taking one character. It is time to go on study leave. You and your friends are discussing how to plan your studies so that you can revise all the subjects effectively and efficiently and be well prepared for the exams. Discuss your schedule, expressing your preferences of time, place and subject, giving reasons. Continue the dialogue that begi…",
+     "answer": "A model continuation of the dialogue: Zohair: Well, I am afraid I cannot agree with Saira. I prefer studying at night, because the house is quiet then and nobody disturbs me. However, since you all want to start early, I am ready to try the morning routine for one week and see how it works. Tariq: That is fair enough. As for me, I would rather revise in the afternoon, after a short rest, because I feel sleepy early in the morning. But I do agree that we should all sit together for group study a…"
+    },
+    {
+     "type": "mcq",
+     "sectionCode": "U63",
+     "question": "Exercise 1 Q1: Rewrite the sentence by replacing the bold synonym 'miniature' with an appropriate synonym from the options: He is a brilliant carpenter. He has made a doll house with miniature furniture for every room.",
+     "options": [
+      "pretty",
+      "tiny",
+      "fresh",
+      "tall"
+     ],
+     "answer": "He is a brilliant carpenter. He has made a doll house with tiny furniture for every room."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U64",
+     "question": "Exercise 1 (Narrative Essay - Further Practice): Imagine you are reporters for a newspaper. An important event has taken place in your area and you have to write a report and submit it for publication. Work in groups of three, share one important event or incident each, choose one of the stories and, following the steps given in Unit 2.4 Exercise 3, write a narrative essay of at least four paragr…",
+     "answer": "Model narrative report (newspaper style): A Free Medical Camp Brings Relief to the People of Our Town By: A Student Reporter, Class IX Our town, which has more than twenty thousand residents, has only one government dispensary and no proper hospital. For years the poor people of our area had to travel forty kilometres to the city even for a small check-up. Last Sunday, however, an important event took place that brought great relief to hundreds of families: a free medical camp was set up in the…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Life Skills",
+   "totalQuestions": 110,
+   "sections": [
+    {
+     "code": "U71",
+     "name": "Unit 7 Reading Comprehension",
+     "count": 34
+    },
+    {
+     "code": "U72",
+     "name": "Unit 7 Listening and Speaking",
+     "count": 16
+    },
+    {
+     "code": "U73",
+     "name": "Unit 7 Language Practice",
+     "count": 41
+    },
+    {
+     "code": "U74",
+     "name": "Unit 7 Writing",
+     "count": 6
+    },
+    {
+     "code": "U75",
+     "name": "Unit 7 Study Skills",
+     "count": 3
+    },
+    {
+     "code": "U76",
+     "name": "Unit 7 Fun",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U71",
+     "question": "Pre-reading: What is success?",
+     "answer": "Success means the achievement of a goal or the attainment of something we have worked hard for. For one person it may be passing an examination with good marks, for another it may be earning an honest living, helping others or becoming a good human being. In short, success is the happy result of honest effort, patience and determination, and it is measured not only by money or fame but also by the good we do for others."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U72",
+     "question": "Exercise 1 (Topic 1): Prepare a two-minute speech on 'Water problem' following the steps given.",
+     "answer": "Model two-minute speech - Water Problem: Introduction: Good morning, respected teacher and dear friends. Today I want to speak about one of the biggest problems of our city - the water problem. Point 1: Shortage of clean water - Our taps run dry for most of the day, and the little water we get is often dirty and unfit for drinking. Point 2: Causes - Old and leaking pipelines, careless use of water, and the fast-growing population are the main reasons for this shortage. Point 3: Effects and solu…"
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U73",
+     "question": "Translation introduction: Translate the following sentences into Urdu/Sindhi, noticing how the word 'spring' has a different meaning in each. (a) I will go to Murree in spring. (b) There is a spring of hot water at Manghopir, in Karachi. (c) Since a spring is broken, this clock is not working. (d) With a spring, the runner crossed the winning line.)",
+     "answer": "These examples show that the same English word can have different meanings in different contexts, so it cannot be translated word for word. Meanings of 'spring': (a) the season of spring; (b) a natural fountain or source of water; (c) a coiled metal part of a machine; (d) a jump or leap. Urdu translations: (a) میں بہار کے موسم میں مری جاؤں گا۔ (b) کراچی کے منگھوپیر میں گرم پانی کا چشمہ ہے۔ (c) چونکہ اس گھڑی کی کمانی ٹوٹی ہوئی ہے، اس لیے یہ چل نہیں رہی۔ (d) دوڑنے والا ایک جست لگا کر جیت کی لکیر …"
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U74",
+     "question": "Exercise 1: Write a compare and contrast essay (at least four paragraphs) on any one of the following topics: (i) Reading story books and reading course books (ii) What happens when a school has a good principal or a bad one.",
+     "answer": "MODEL ESSAY - Reading Story Books and Reading Course Books Reading is one of the most valuable habits a person can develop. Both story books and course books are read by students, yet they serve very different purposes. A course book is studied for examinations and knowledge, while a story book is read for pleasure and imagination. Although both improve our language and our thinking, comparing them helps us understand the special value of each. There are several points of similarity between the…"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "People and Places",
+   "totalQuestions": 106,
+   "sections": [
+    {
+     "code": "U81",
+     "name": "Unit 8 Reading Comprehension",
+     "count": 38
+    },
+    {
+     "code": "U82",
+     "name": "Unit 8 Listening and Speaking",
+     "count": 2
+    },
+    {
+     "code": "U83",
+     "name": "Unit 8 Language Practice",
+     "count": 50
+    },
+    {
+     "code": "U84",
+     "name": "Unit 8 Writing",
+     "count": 4
+    },
+    {
+     "code": "U85",
+     "name": "Unit 8 Study Skills",
+     "count": 2
+    },
+    {
+     "code": "U86",
+     "name": "Unit 8 Fun",
+     "count": 1
+    },
+    {
+     "code": "U87",
+     "name": "Unit 8 The Healthy Living",
+     "count": 3
+    },
+    {
+     "code": "U88",
+     "name": "Unit 8 You are what you eat",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "oral",
+     "sectionCode": "U81",
+     "question": "Pre-Reading 1: Work in groups of four. Share with each other some of the good things that you remember from your childhood. Remember to talk in English. Select one incident from all those shared in the group for sharing with the class.",
+     "answer": "Model response: In our group of four each member shared a happy childhood memory. Amina remembered flying kites with her cousins on the roof. Bilal recalled the day his grandfather took him to the fields to watch the sugarcane harvest. Sara spoke about a rainy day when the whole family made paper boats and floated them in the courtyard. I shared the memory of my first bicycle, which my father taught me to ride in the lane behind our house. We selected Sara's rainy-day incident to share with the…"
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U82",
+     "question": "Exercise 1: Work in groups of four and form two pairs, Pair A and Pair B. For each assigned topic, Pair A prepares and presents points in favour and Pair B against it, and then the group holds a quick debate following the simple conventions of debate. Prepare your debate on the suggested topics (e.g. 1. Girls are more intelligent than boys; 5. You get respect if you give respect; 7. It is the gov…",
+     "answer": "Model debate on the topic 'You get respect if you give respect': Pair A (in favour): (i) Respect is like a mirror - what you give comes back to you. (ii) When we treat others politely and fairly, they respond with the same warmth; for example, a student who respects teachers is respected by them in return. (iii) Respect builds trust and strong relationships in families, schools and society. (iv) Great leaders are respected only because they first respected the people they served. We therefore s…"
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U83",
+     "question": "Exercise 1 (Degrees of adverbs), Row 1: Positive = angrily. Write the comparative and superlative degrees.",
+     "answer": "Comparative: more angrily; Superlative: most angrily"
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U84",
+     "question": "Exercise 1: Choose a profession from the list you made at the beginning of this unit and write a job application for it, following the given format (Date, Name of recipient, Designation, Name of Institution, Name of city, Subject, Dear Sir/Madam, three paragraphs, Thanking You, Yours sincerely, Name of sender, Address of the sender).",
+     "answer": "15th March, 2024 The Principal, Government Boys' Secondary School, Karachi. Subject: Application for the post of Subject Teacher of English Dear Sir/Madam, With reference to your advertisement in the daily newspaper 'Dawn' dated 10th March, 2024, I have come to know that a vacancy exists for the post of Subject Teacher of English in your esteemed school. I wish to apply for this position because I have always been passionate about teaching English and I believe that I can help students improve …"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

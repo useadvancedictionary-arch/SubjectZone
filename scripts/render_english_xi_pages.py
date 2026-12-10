@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Render English XI (Class XI, Sindh board) pages to PNG for visual solving.
 
-PDF: Books and Solutions/Class XI/English XI.pdf (262 pages)
+PDF: Books and Solutions/Class XI/English EM 11-STBB.pdf (262 pages)
 Output: public/books/class_xi/english/pages/page_001.png ... page_262.png
 The text layer holds only running heads/page numbers; content is vector/outlined.
 """
 import os
 import fitz
 
-PDF = 'Books and Solutions/Class XI/English XI.pdf'
+PDF = 'Books and Solutions/Class XI/English EM 11-STBB.pdf'
 OUT = 'public/books/class_xi/english/pages'
 DPI = 140
 

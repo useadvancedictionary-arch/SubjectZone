@@ -1,0 +1,432 @@
+{
+ "subjectId": "biology_ix",
+ "grade": "class_ix",
+ "subject": "Biology",
+ "dataFile": "/data/class_ix_biology.json",
+ "totalChapters": 9,
+ "totalQuestionsSolved": 370,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Chapter 1",
+   "totalQuestions": 41,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 28
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Detailed Answers",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "A localized group of organisms that belong to the same species is called a:",
+     "options": [
+      "Biosphere",
+      "Community",
+      "Ecosystem",
+      "Population"
+     ],
+     "answer": "(d) Population"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX1B",
+     "question": "Techniques for manipulation of gene to achieve desirable characters are called __________.",
+     "answer": "Genetic engineering"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX1C",
+     "question": "Describe the role of Muslim scientists in the field of biology.",
+     "answer": "Muslim scientists made tremendous contributions to biology: 1. Abu Bakar Muhammad Bin Zakariya (Al-Razi, 865-925 AD): A great physician who identified many diseases like tuberculosis, meningitis, and other inflammations. He wrote extensively on medicine and clinical observation. 2. Abu Ali Al-Hussain Bin Abdullah Bin Sina (Avicenna, 980-1037 AD): Known as the prince of physicians. His famous book \"Al-Qanun fit-Tibb\" (The Canon of Medicine) was used as a textbook in European universities for cen…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Chapter 2",
+   "totalQuestions": 37,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 27
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "Select the correct sequence of biological method:",
+     "options": [
+      "Law → Theory → Reasoning → Hypothesis",
+      "Hypothesis → Theory → Law → Reasoning",
+      "Hypothesis → Reasoning → Theory → Law",
+      "Law → Hypothesis → Reasoning → Theory"
+     ],
+     "answer": "(c) Hypothesis → Reasoning → Theory → Law"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX2B",
+     "question": "Problem solving approach of biology and other sciences called __________.",
+     "answer": "Biological method"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Chapter 3",
+   "totalQuestions": 42,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 29
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Detailed Answers",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "Which of the following is the correct way of writing a scientific name of an organism?",
+     "options": [
+      "Houbara bustard",
+      "E.coli",
+      "Alium Cepa",
+      "canis lupis"
+     ],
+     "answer": "(b) E.coli"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX3B",
+     "question": "Degree of variation within or among the species exists on different regions of the earth called __________.",
+     "answer": "Biodiversity"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX3C",
+     "question": "Describe in detail five kingdom classification.",
+     "answer": "The five-kingdom classification system was proposed by R.H. Whittaker (1969). It classifies all living organisms into five kingdoms: 1. Kingdom Monera: Includes all prokaryotic organisms (bacteria, cyanobacteria, actinomycetes). They lack true nucleus and membrane-bound organelles. Unicellular, with non-cellulose cell wall. 2. Kingdom Protista: Includes all unicellular eukaryotic organisms (amoeba, paramecium, euglena, diatoms). They have true nucleus and membrane-bound organelles. Mostly aquat…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Chapter 4",
+   "totalQuestions": 42,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 29
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Detailed Answers",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "What is responsible for the high resolution of the electron microscope?",
+     "options": [
+      "High magnification",
+      "Short wavelength of the electron beam",
+      "Use of heavy metals strains",
+      "Very thin section"
+     ],
+     "answer": "(b) Short wavelength of the electron beam"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX4B",
+     "question": "Microscopes are instrument designed to produce __________ visual image.",
+     "answer": "Magnified"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX4C",
+     "question": "Describe structure and function of nucleus with the help of diagram.",
+     "answer": "[Diagram required] The nucleus is the control center of the cell: Structure: 1. Nuclear membrane (envelope): Double membrane with nuclear pores that regulate passage of materials. 2. Nucleoplasm: Semi-fluid matrix inside the nucleus. 3. Chromatin/Chromosomes: Thread-like structures made of DNA and histone proteins; carry genetic information. 4. Nucleolus: Dense, spherical body within the nucleus; site of ribosome synthesis. Functions: 1. Controls all cellular activities (growth, metabolism, rep…"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Chapter 5",
+   "totalQuestions": 40,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 28
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Detailed Answers",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "Which processes involve mitosis?",
+     "options": [
+      "Growth, reduction division and asexual reproduction",
+      "Growth, repair and asexual reproduction",
+      "Growth, repair and semiconservative replication",
+      "Growth, reduction division and repair"
+     ],
+     "answer": "(b) Growth, repair and asexual reproduction."
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX5B",
+     "question": "Chromosomes are thread like structures appear at the time of __________.",
+     "answer": "Cell division"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX5C",
+     "question": "Describe various stages of mitosis with suitable diagrams.",
+     "answer": "[Diagrams required] Mitosis has four stages: 1. Prophase: Chromosomes condense and become visible; each chromosome has two sister chromatids; centrioles separate and move to poles; spindle fibers begin to form; nuclear membrane and nucleolus disappear. 2. Metaphase: Chromosomes align at the cell equator (metaphase plate); spindle fibers attach to centromeres of each chromosome; chromosomes are most condensed and clearly visible. 3. Anaphase: Centromeres divide; sister chromatids separate and mo…"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Chapter 6",
+   "totalQuestions": 39,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 Short Questions",
+     "count": 27
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 Detailed Answers",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "All are characters of enzymes except:",
+     "options": [
+      "Enzyme speed up a biochemical reaction",
+      "Enzymes are sensitive to minor change in pH",
+      "Enzyme activity enhanced by inhibitors",
+      "Enzyme portion where substrate attach called active site"
+     ],
+     "answer": "(c) Enzyme activity enhanced by inhibitors"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX6B",
+     "question": "There are __________ types of metabolic reactions.",
+     "answer": "Two (2)"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX6C",
+     "question": "What are enzymes? Describes characteristics of enzymes.",
+     "answer": "Enzymes are biological catalysts — protein molecules that speed up biochemical reactions without being consumed. Characteristics of enzymes: 1. Protein in nature: All enzymes are proteins made of amino acids. 2. Specificity: Each enzyme acts on a specific substrate (lock and key / induced fit model). 3. Lower activation energy: Enzymes speed up reactions by reducing activation energy. 4. Not consumed: Enzymes are not used up in reactions and can be reused. 5. Do not change end products: The nat…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Chapter 7",
+   "totalQuestions": 41,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 Short Questions",
+     "count": 28
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 Detailed Answers",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "In an oxidation process 14135KJ energy is released, how many moles of glucose consume during this process?",
+     "options": [
+      "1",
+      "5",
+      "8",
+      "10"
+     ],
+     "answer": "(b) 5"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX7B",
+     "question": "The only source of energy on earth is __________.",
+     "answer": "Sun (Solar energy)"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX7C",
+     "question": "What is energy currency of cell? Describe chemical process of energy transmission.",
+     "answer": "ATP (Adenosine Triphosphate) is the energy currency of the cell. Structure: ATP consists of adenine (nitrogenous base), ribose (sugar), and three phosphate groups. Energy transmission process: 1. When a cell needs energy, ATP is hydrolyzed: ATP + H₂O → ADP + Pi + Energy (7.3 kcal/mole) The terminal phosphate bond is broken, releasing energy. 2. When energy is available (from respiration), ADP is phosphorylated: ADP + Pi + Energy → ATP + H₂O Energy is stored in the new phosphate bond. 3. This AT…"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Chapter 8",
+   "totalQuestions": 45,
+   "sections": [
+    {
+     "code": "EX8A",
+     "name": "Exercise 8 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX8B",
+     "name": "Exercise 8 Short Questions",
+     "count": 30
+    },
+    {
+     "code": "EX8C",
+     "name": "Exercise 8 Detailed Answers",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX8A",
+     "question": "Select the mismatched:",
+     "options": [
+      "Protein → Amino acid",
+      "Carbohydrate → Glucose",
+      "Fats → Starch",
+      "Nucleic acid → Nucleotide"
+     ],
+     "answer": "(c) Fats → Starch"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX8B",
+     "question": "Sea food is an excellent source of protein because it's usually low in __________.",
+     "answer": "Fat"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX8C",
+     "question": "Describe environmental hazards related to chemical fertilizers.",
+     "answer": "Chemical fertilizers cause several environmental hazards: 1. Water pollution (Eutrophication): - High solubility causes fertilizers to wash into rivers, lakes, and oceans. - Excess nutrients (N, P) cause algal blooms. - Algae deplete oxygen when they die and decompose. - Fish and aquatic organisms die (dead zones). 2. Soil degradation: - Continuous use destroys soil structure. - Reduces microbial activity. - Makes soil acidic or alkaline. - Reduces long-term fertility. 3. Air pollution: - Nitro…"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Chapter 9",
+   "totalQuestions": 43,
+   "sections": [
+    {
+     "code": "EX9A",
+     "name": "Exercise 9 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX9B",
+     "name": "Exercise 9 Short Questions",
+     "count": 30
+    },
+    {
+     "code": "EX9C",
+     "name": "Exercise 9 Detailed Answers",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX9A",
+     "question": "The movement of organic materials (food) takes place through:",
+     "options": [
+      "Xylem",
+      "Vessels",
+      "Tracheid",
+      "Phloem"
+     ],
+     "answer": "(d) Phloem"
+    },
+    {
+     "type": "fill",
+     "sectionCode": "EX9B",
+     "question": "Loss of internal water of plant in the form of vapours from aerial parts of plants is called __________.",
+     "answer": "Transpiration"
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "EX9C",
+     "question": "Describe structure of human heart with suitable diagram.",
+     "answer": "[Diagram required] The human heart: Location: In the chest cavity, between the lungs, slightly tilted to the left. Structure: 1. Size: About the size of a fist; weighs about 300g. 2. Covering: Pericardium (double-layered membrane) protects the heart. 3. Four chambers: - Right atrium: Receives deoxygenated blood from body (via vena cava). - Right ventricle: Pumps deoxygenated blood to lungs (via pulmonary artery). - Left atrium: Receives oxygenated blood from lungs (via pulmonary veins). - Left …"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

@@ -1,0 +1,174 @@
+{
+  "subjectId": "math_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "The complex number 5 − 12i is one root of a quadratic equation with real coefficients. Which equation has this root together with its conjugate?",
+      "options": [
+        "x^2 − 10x + 169 = 0",
+        "x^2 − 10x + 25 = 0",
+        "x^2 − 24x + 169 = 0",
+        "x^2 − 10x − 119 = 0"
+      ],
+      "correctAnswer": "(a) x^2 − 10x + 169 = 0",
+      "answer": "Because the coefficients are real, the conjugate 5 + 12i must also be a root. The sum of the two roots is (5 − 12i) + (5 + 12i) = 10 and their product is (5 − 12i)(5 + 12i) = 5^2 + 12^2 = 25 + 144 = 169. A quadratic with sum 10 and product 169 is x^2 − 10x + 169 = 0. Substitution checks it: (5 − 12i)^2 = −119 − 120i and −10(5 − 12i) = −50 + 120i, so the left side is −119 − 120i − 50 + 120i + 169 = 0.",
+      "explanation": "Tests the conjugate-pair rule and building an equation from sum and product of roots; (b) takes 5^2 = 25 as the product, (c) takes 2 × 12 = 24 as the sum, and (d) takes the real part −119 of z^2 as the constant."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "Find every complex number z = a + bi, where a and b are real, for which z + z̄ = 10 and z z̄ = 29.",
+      "answer": "Write z = a + bi, so z̄ = a − bi and z + z̄ = 2a. Hence 2a = 10, giving a = 5. Also z z̄ = (a + bi)(a − bi) = a^2 + b^2, so 25 + b^2 = 29 and b^2 = 4, which gives b = 2 or b = −2. Therefore z = 5 + 2i or z = 5 − 2i. Check: (5 + 2i) + (5 − 2i) = 10 and (5 + 2i)(5 − 2i) = 25 + 4 = 29.",
+      "explanation": "Tests the facts z + z̄ = 2Re(z) and z z̄ = |z|^2; the usual slip is to forget b = −2 and report only one answer."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "For A = [[2, 1], [3, 4]] and B = [[1, −1], [2, 3]], what is AB − BA?",
+      "options": [
+        "[[5, 4], [−2, −5]]",
+        "[[5, 4], [−2, 23]]",
+        "[[0, 0], [0, 0]]",
+        "[[4, 1], [11, 9]]"
+      ],
+      "correctAnswer": "(a) [[5, 4], [−2, −5]]",
+      "answer": "Multiplying rows of the first matrix by columns of the second, AB = [[2(1) + 1(2), 2(−1) + 1(3)], [3(1) + 4(2), 3(−1) + 4(3)]] = [[4, 1], [11, 9]]. In the opposite order, BA = [[1(2) + (−1)(3), 1(1) + (−1)(4)], [2(2) + 3(3), 2(1) + 3(4)]] = [[−1, −3], [13, 14]]. Subtracting entry by entry gives AB − BA = [[4 − (−1), 1 − (−3)], [11 − 13, 9 − 14]] = [[5, 4], [−2, −5]]. The result is not the zero matrix, so AB ≠ BA and matrix multiplication is not commutative.",
+      "explanation": "Tests multiplication of 2 × 2 matrices and non-commutativity; (c) is chosen by students who assume AB = BA, (d) is AB left unsubtracted, and (b) adds the (2,1) entries (9 + 14 = 23) instead of subtracting them."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "Use Cramer's rule to solve the system 2x + 3y = 13 and 4x − y = 5.",
+      "answer": "The coefficient determinant is D = 2(−1) − 3(4) = −2 − 12 = −14, which is non-zero, so the solution is unique. Replacing the x-column by the constants, Dx = 13(−1) − 3(5) = −13 − 15 = −28, and replacing the y-column, Dy = 2(5) − 13(4) = 10 − 52 = −42. Therefore x = Dx/D = −28/−14 = 2 and y = Dy/D = −42/−14 = 3. Check: 2(2) + 3(3) = 13 and 4(2) − 3 = 5, so the solution is (x, y) = (2, 3).",
+      "explanation": "Tests Cramer's rule for a 2 × 2 system; the common error is to form Dx and Dy with the columns in the wrong order, which reverses their signs."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A constant force F = 2i − 3j + 4k newtons acts on a particle that moves from A(1, 2, −1) to B(4, 0, 3), distances being in metres. What is the work done by the force?",
+      "options": [
+        "29 J",
+        "16 J",
+        "28 J",
+        "12 J"
+      ],
+      "correctAnswer": "(c) 28 J",
+      "answer": "The displacement is d = AB = (4 − 1)i + (0 − 2)j + (3 + 1)k = 3i − 2j + 4k. Work is the dot product W = F·d = (2)(3) + (−3)(−2) + (4)(4) = 6 + 6 + 16 = 28. The product of the two negative components is positive, so the force does positive work of 28 joules.",
+      "explanation": "Tests work as a dot product of force and displacement; 29 J comes from multiplying |F| = |d| = √29, 16 J from dropping the minus sign in −2j, and 12 J from omitting the k-component."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "Find the area of the parallelogram whose adjacent sides are a = 3i + j − 2k and b = i − 2j + 4k, and give a unit vector perpendicular to its plane.",
+      "answer": "The area equals |a × b|. Expanding the determinant, a × b = [(1)(4) − (−2)(−2)]i − [(3)(4) − (−2)(1)]j + [(3)(−2) − (1)(1)]k = (4 − 4)i − (12 + 2)j + (−6 − 1)k = −14j − 7k. Its length is sqrt(14^2 + 7^2) = sqrt(245) = 7√5 ≈ 15.65, so the area is 7√5 square units. Dividing a × b by its length gives the unit normal (0i − 14j − 7k)/(7√5) = −(2j + k)/√5.",
+      "explanation": "Tests the cross product as a vector area; using the dot product a·b instead, or forgetting to divide by the length to get a unit vector, are the usual mistakes."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "The 4th term of an arithmetic progression is 17 and its 9th term is 42. What is the sum of the first 15 terms?",
+      "options": [
+        "780",
+        "525",
+        "615",
+        "555"
+      ],
+      "correctAnswer": "(d) 555",
+      "answer": "With first term a and common difference d, a + 3d = 17 and a + 8d = 42. Subtracting the first equation from the second gives 5d = 25, so d = 5, and then a = 17 − 3(5) = 2. The 15th term is a15 = 2 + 14(5) = 72, so S15 = (15/2)(a + a15) = (15/2)(2 + 72) = 15 × 37 = 555. A quick check uses the other formula: S15 = (15/2)[2(2) + 14(5)] = (15/2)(74) = 555.",
+      "explanation": "Tests finding a and d before summing; 780 comes from treating the 4th term 17 as the first term, and 525 or 615 from slips in the last term."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "An infinite geometric series has sum 12, and the sum of its first two terms is 9. Find its first term and common ratio, and write the first three terms of each possible series.",
+      "answer": "Let the first term be a and the common ratio r, with |r| < 1. Then a/(1 − r) = 12 and a(1 + r) = 9; dividing the first equation by the second gives (1 + r)(1 − r) = 9/12, that is 1 − r^2 = 3/4, so r^2 = 1/4 and r = 1/2 or r = −1/2. Using a = 12(1 − r), r = 1/2 gives a = 6 and the series 6 + 3 + 3/2 + ..., while r = −1/2 gives a = 18 and the series 18 − 9 + 9/2 − .... Both check out: 6 + 3 = 9 with 6/(1/2) = 12, and 18 − 9 = 9 with 18/(3/2) = 12.",
+      "explanation": "Tests combining S∞ = a/(1 − r) with the sum of the first two terms; reporting only r = 1/2 is the usual slip, although both ratios give a valid series."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "From 6 men and 5 women, a committee of 4 people is to be chosen. In how many ways can it be formed if it must contain at least 2 women?",
+      "options": [
+        "150",
+        "215",
+        "330",
+        "60"
+      ],
+      "correctAnswer": "(b) 215",
+      "answer": "Count the cases by the number of women on the committee. Exactly 2 women: 5C2 × 6C2 = 10 × 15 = 150. Exactly 3 women: 5C3 × 6C1 = 10 × 6 = 60. Exactly 4 women: 5C4 = 5. Adding the three cases gives 150 + 60 + 5 = 215. For comparison, choosing any 4 of the 11 people gives 11C4 = 330, which ignores the condition.",
+      "explanation": "Tests case-splitting with combinations; 150 stops after the first case and 330 drops the 'at least 2 women' restriction."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "A bag contains 5 red, 3 green and 2 white balls. Three balls are drawn at random without replacement. Find the probability that the three balls are all of different colours.",
+      "answer": "There are 10 balls in all, so the number of equally likely unordered samples is 10C3 = (10 × 9 × 8)/6 = 120. To get three different colours the draw must contain one red, one green and one white ball, and this can happen in 5 × 3 × 2 = 30 ways. Hence the probability is 30/120 = 1/4. Since the balls are drawn without replacement, order is irrelevant and every unordered triple has been counted exactly once in the numerator and once in the denominator.",
+      "explanation": "Tests the classical definition of probability with combinations; dividing 30 by 10P3 or by 1000 counts ordered draws and gives a wrong, smaller probability."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "Find the term independent of x in the expansion of (2x − 1/x^2)^6.",
+      "options": [
+        "60",
+        "240",
+        "120",
+        "960"
+      ],
+      "correctAnswer": "(b) 240",
+      "answer": "The general term is 6Cr (2x)^(6 − r) (−1/x^2)^r = 6Cr 2^(6 − r) (−1)^r x^(6 − 3r). The term independent of x needs 6 − 3r = 0, so r = 2. Substituting r = 2 gives 6C2 × 2^4 × (−1)^2 = 15 × 16 × 1 = 240.",
+      "explanation": "Tests the general term and the exponent equation; 60 comes from using 2^2 instead of 2^4, 120 from 2^3, and 960 from 2^6 without solving 6 − 3r = 0."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "Expand (1 − 2x)^(1/2) up to the term in x^3, and use the result to estimate sqrt(0.98) to five decimal places.",
+      "answer": "From the binomial series (1 + u)^(1/2) = 1 + u/2 − u^2/8 + u^3/16 − ..., put u = −2x. Then (1 − 2x)^(1/2) = 1 − x − (4x^2)/8 + (−8x^3)/16 = 1 − x − x^2/2 − x^3/2 + .... Since 0.98 = 1 − 2(0.01), take x = 0.01: sqrt(0.98) ≈ 1 − 0.01 − 0.00005 − 0.0000005 = 0.9899495, that is 0.98995 to five decimal places. The true value is 0.98994949..., so the three-term estimate is already correct to six decimal places.",
+      "explanation": "Tests the binomial series with a fractional index; the common error is to halve the coefficient of x^2 as well as that of x."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "mcq",
+      "question": "If tan α = 3/4 and tan β = 5/12, where α and β are acute, what is tan(α + β)?",
+      "options": [
+        "33/56",
+        "56/33",
+        "8/3",
+        "8/9"
+      ],
+      "correctAnswer": "(b) 56/33",
+      "answer": "Use tan(α + β) = (tan α + tan β)/(1 − tan α tan β). The numerator is 3/4 + 5/12 = 9/12 + 5/12 = 14/12 = 7/6, and tan α tan β = (3/4)(5/12) = 15/48 = 5/16, so the denominator is 1 − 5/16 = 11/16. Hence tan(α + β) = (7/6) divided by (11/16) = (7 × 16)/(6 × 11) = 112/66 = 56/33, which is about 1.70.",
+      "explanation": "Tests the tangent sum formula; 33/56 inverts the final fraction, 8/9 uses 1 + tan α tan β in the denominator, and 8/3 adds numerators over denominators."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "sq",
+      "question": "A student writes sin 2θ = 2 sin θ as a formula. Explain why this is not an identity and give one value of θ for which it fails.",
+      "answer": "An identity must hold for every value of the variable, but the double-angle formula gives sin 2θ = 2 sin θ cos θ, so sin 2θ equals 2 sin θ only when cos θ = 1, that is θ = 2nπ. For example, θ = π/2 gives sin 2θ = sin π = 0, while 2 sin θ = 2 sin(π/2) = 2, so the two sides are different. The correct statement is sin 2θ = 2 sin θ cos θ; the factor cos θ may be cancelled to reach 2 sin θ only for those θ where cos θ is not zero, and the printed equation leaves that condition out.",
+      "explanation": "Tests the difference between an equation and an identity, using the double-angle formula; cancelling the factor cos θ without stating when it is non-zero is the underlying mistake."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "sq",
+      "question": "For a triangle whose sides are 13 cm, 14 cm and 15 cm, find its area, its circumradius R and its inradius r.",
+      "answer": "The semi-perimeter is s = (13 + 14 + 15)/2 = 21 cm. By Hero's formula the area is sqrt(21 × (21 − 13) × (21 − 14) × (21 − 15)) = sqrt(21 × 8 × 7 × 6) = sqrt(7056) = 84 square cm. The circumradius is R = abc/(4Δ) = (13 × 14 × 15)/(4 × 84) = 2730/336 = 8.125 cm. The inradius is r = Δ/s = 84/21 = 4 cm, and indeed Δ = rs = 4 × 21 = 84, which checks the area.",
+      "explanation": "Tests Hero's formula together with the relations R = abc/(4Δ) and r = Δ/s; using s instead of 4Δ in R, or forgetting the semi-perimeter, are the usual errors."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "mcq",
+      "question": "What is the general solution of the equation cos 2x = −1/2, where x is in radians?",
+      "options": [
+        "x = nπ ± π/3",
+        "x = 2nπ ± π/3",
+        "x = nπ ± 2π/3",
+        "x = nπ/2 ± π/3"
+      ],
+      "correctAnswer": "(a) x = nπ ± π/3",
+      "answer": "The angle between 0 and π whose cosine is −1/2 is 2π/3, so cos 2x = cos(2π/3) gives 2x = 2nπ ± 2π/3 for n an integer. Dividing every term by 2 gives x = nπ ± π/3. Checking the two branches: x = π/3 gives cos(2π/3) = −1/2 and x = 2π/3 gives cos(4π/3) = −1/2. Since the period of cos 2x is π, the full solution set repeats with period π.",
+      "explanation": "Tests the general solution of a cosine equation; (b) forgets that halving 2nπ gives nπ, and (c) forgets to halve the principal angle 2π/3."
+    }
+  ]
+}

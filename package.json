@@ -1,6 +1,6 @@
 {
   "name": "subjectzone",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "SubjectZone - SSC & HSC All-Subjects Learning App for Teachers and Students",
   "type": "module",
   "main": "electron/main.cjs",

@@ -1,0 +1,675 @@
+{
+ "subjectId": "chemistry_xi",
+ "grade": "class_xi",
+ "subject": "Chemistry",
+ "dataFile": "/data/class_xi_chemistry.json",
+ "totalChapters": 12,
+ "totalQuestionsSolved": 267,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Stoichiometry",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 Short Questions",
+     "count": 4
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 Descriptive Questions",
+     "count": 4
+    },
+    {
+     "code": "EX1D",
+     "name": "Exercise 1 Numerical Questions",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "If the volume occupied by oxygen gas (O₂) at STP is 44.8 dm³, the number of molecules of O₂ in the vessels are:",
+     "options": [
+      "3.01 × 10²³",
+      "6.02 × 10²³",
+      "12.04 × 10²³",
+      "24.08 × 10²³"
+     ],
+     "answer": "(c) 12.04 × 10²³"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "Define the following: (i) Stoichiometry (ii) Exponential Notation (iii) Molar Volume",
+     "answer": "(i) Stoichiometry: The branch of chemistry that deals with the quantitative relationships between the amounts (masses, moles or volumes) of reactants and products in a balanced chemical equation. For example, 2H₂ + O₂ → 2H₂O shows that 2 mol H₂ react with 1 mol O₂ to give 2 mol H₂O. (ii) Exponential Notation: A method of writing very large or very small numbers in the form a × 10ⁿ, where a is a number between 1 and 10 (1 ≤ a < 10) and n is an integer. For example, 602,000,000,000,000,000,000,00…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX1C",
+     "question": "Define theoretical yield, actual yield and percent yield. Why the practical yield is often less than theoretical yield?",
+     "answer": "Theoretical yield: The maximum amount of product that can be obtained from a given amount of limiting reactant, calculated from the stoichiometry of the balanced chemical equation, assuming that the reaction goes to completion and no product is lost. Actual yield: The amount of product actually obtained when the reaction is carried out experimentally. Percent yield: The ratio of the actual yield to the theoretical yield, expressed as a percentage: Percent yield = (actual yield / theoretical yie…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX1D",
+     "question": "Calculate the number of moles and molecules in: (i) 38g of carbon disulphide (CS₂) (ii) 68.4g of sucrose (C₁₂H₂₂O₁₁)",
+     "answer": "(i) Molar mass of CS₂ = 12.01 + 2(32.06) = 76.13 g mol⁻¹. Number of moles = mass/molar mass = 38/76.13 = 0.499 mol. Number of molecules = n × N_A = 0.499 × 6.02 × 10²³ = 3.00 × 10²³ molecules. (ii) Molar mass of C₁₂H₂₂O₁₁ = 12(12.01) + 22(1.008) + 11(16.00) = 342.3 g mol⁻¹. Number of moles = 68.4/342.3 = 0.1998 ≈ 0.199 mol. Number of molecules = 0.199 × 6.02 × 10²³ = 1.20 × 10²³ molecules (the book rounds this to 1.19 × 10²³). Printed answers: (i) 0.499 moles and 3.0 × 10²³ molecules; (ii) 0.19…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Atomic Structure",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 Descriptive Questions",
+     "count": 5
+    },
+    {
+     "code": "EX2D",
+     "name": "Exercise 2 Numerical Questions",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "Bohr's theory is not applicable to which of the following species.",
+     "options": [
+      "H",
+      "H⁺",
+      "He⁺¹",
+      "Li⁺²"
+     ],
+     "answer": "(b) H⁺"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "Differentiate between Continuous and Line spectrum.",
+     "answer": "Continuous spectrum: • It is produced by incandescent solids or liquids (black-body radiation), e.g. white light from the Sun. • It contains radiations of all wavelengths over a wide range; the colours merge continuously into one another with no dark gaps. • It appears as an unbroken coloured band when the light is dispersed by a prism or grating. Line spectrum: • It is produced when atoms of a gas or vapour are excited, e.g. by heating or by an electric discharge. • It consists of a limited nu…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX2C",
+     "question": "(a) State the postulates of Bohr atomic theory. (b) Drive an expression for the frequency of radiation emitted from an electron. Given that E = −me⁴/(8ε₀²h²n²).",
+     "answer": "(a) Postulates of Bohr's atomic theory: (i) The electron in a hydrogen atom revolves around the nucleus in certain fixed circular orbits called stationary states, and it does not radiate energy while moving in such an orbit. (ii) Each stationary orbit has a definite energy, so the orbits are also called energy levels or shells. The orbit nearest the nucleus (n = 1) has the lowest energy. (iii) The angular momentum of the electron is quantized: mvr = nh/2π, where n = 1, 2, 3, ... and h is Planck…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX2D",
+     "question": "Calculate the radius of hydrogen in 3rd orbit (Bohr constant for hydrogen is 0.529 Å).",
+     "answer": "Given: n = 3; Bohr radius (radius of the first orbit) r₁ = 0.529 Å = 0.529 × 10⁻¹⁰ m. Formula: rₙ = r₁n² = 0.529n² Å, since rₙ = n²h²ε₀/(πme²). Calculation: r₃ = 0.529 × (3)² = 0.529 × 9 = 4.761 Å. Answer: the radius of the third orbit of hydrogen is 4.761 Å (4.761 × 10⁻¹⁰ m, about 4.76 Å)."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Theories of Covalent Bonding and Shapes of Molecules",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 Descriptive Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "If the bond angle in AB₂ type molecule is 104.5°, it geometry should be:",
+     "options": [
+      "Linear",
+      "Pyramidal",
+      "Bent",
+      "Planar Trigonal"
+     ],
+     "answer": "(c) Bent"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "Define the following: (i) Bond Energy (ii) Bond length",
+     "answer": "(i) Bond energy: The bond energy (bond enthalpy) is the average amount of energy required to break one mole of a particular type of covalent bond in gaseous molecules, or the energy released when one mole of such bonds is formed. It is expressed in kJ mol⁻¹. For a diatomic molecule it equals the bond dissociation energy, i.e. the energy needed to separate the two gaseous atoms, e.g. H–H 436 kJ mol⁻¹, Cl–Cl 242 kJ mol⁻¹ and H–Cl 431 kJ mol⁻¹. For a polyatomic molecule an average value is quoted …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX3C",
+     "question": "(a) Write down the postulate of VSEPR theory (b) Predict the shape of following molecules on the basis of VSEPR theory. AlCl₃, CCl₄, PH₃, H₂S",
+     "answer": "(a) Postulates of VSEPR theory: (i) The shape of a molecule is determined by the number and arrangement of the electron pairs (bond pairs and lone pairs) in the valence shell of the central atom. These electron pairs repel one another and arrange themselves as far apart as possible. (ii) The electron pairs around the central atom occupy positions of maximum angular separation: two pairs give a linear arrangement (180°), three give trigonal planar (120°), four give tetrahedral (109.5°), five giv…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "State of Matter I: Gas",
+   "totalQuestions": 27,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 Descriptive Questions",
+     "count": 4
+    },
+    {
+     "code": "EX4D",
+     "name": "Exercise 4 Numerical Questions",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "According to Graham's Law of diffusion, the ratio of diffusion of H₂ and O₂ are respectively:",
+     "options": [
+      "1:2",
+      "2:1",
+      "1:4",
+      "4:1"
+     ],
+     "answer": "(d) 4:1"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "State the following gas laws. (i) Avogadro's law (ii) Charles law",
+     "answer": "(i) Avogadro's law: Equal volumes of all gases, measured at the same temperature and pressure, contain an equal number of molecules (equal number of moles). Mathematically, at constant temperature and pressure, V ∝ n, so V/n = constant and V₁/n₁ = V₂/n₂. One mole of any gas at STP occupies 22.4 dm³ and contains 6.02 × 10²³ molecules. (ii) Charles law: At constant pressure, the volume of a fixed mass of a gas is directly proportional to its absolute (Kelvin) temperature, V ∝ T at constant P and …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX4C",
+     "question": "State and explain Dalton's law of partial pressure. Give practical applications of Dalton's law.",
+     "answer": "Statement: Dalton's law of partial pressure states that the total pressure exerted by a mixture of two or more non-reacting gases in a fixed volume at a given temperature is equal to the sum of the partial pressures of the individual gases. P(total) = P₁ + P₂ + P₃ + ... Explanation: The partial pressure of a gas in a mixture is the pressure that gas would exert if it alone occupied the same volume at the same temperature. In a mixture the molecules of each gas fill the whole container and strik…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX4D",
+     "question": "Gorakh hill station is coldest area of Sindh province and has 83 kPa barometer pressure. What will be the pressure of this area in psi and atm units?",
+     "answer": "Given: P = 83 kPa. Conversion factors: 1 atm = 101.325 kPa; 1 atm = 14.696 psi (≈ 14.7 psi). (i) Pressure in atm: P = 83 kPa × (1 atm/101.325 kPa) = 0.819 atm ≈ 0.82 atm. (ii) Pressure in psi: P = 0.819 atm × 14.696 psi atm⁻¹ = 12.04 psi. Directly, 83 kPa × 0.14504 psi kPa⁻¹ = 12.04 psi. Answer: the barometric pressure at Gorakh hill station is 0.819 atm (≈ 0.82 atm) and 12.04 psi (≈ 12 psi). No printed [Ans] is given for this question."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "State of Matter II: Liquids",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 Descriptive Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "The boiling point of water (H₂O) is 100°C whereas that of hydrogen sulphide (H₂S) is 42°C. This can be attributed to:",
+     "options": [
+      "Smaller bond angle of H₂S than H₂O",
+      "Smaller radii of oxygen than sulphur",
+      "High I.P of oxygen than sulphur",
+      "Tendency of water to form hydrogen bond"
+     ],
+     "answer": "(d) Tendency of water to form hydrogen bond"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "Explain the following in terms of kinetic molecular interpretation of liquids: (a) Diffusion (b) Compression (c) Expansion (d) Molecular motion",
+     "answer": "(a) Diffusion: In a liquid the molecules are in constant random motion and are separated by roughly one molecular diameter, but they are free to slide past one another. Diffusion is the net migration of molecules from a region of higher concentration to one of lower concentration, produced by this random motion and by molecular collisions. Because the molecules are close together and attract one another, each molecule collides frequently and travels only a short distance before its direction ch…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX5C",
+     "question": "What is surface tension? Explain it with example. Give its unit and describe the factors that affect on surface tension of liquids?",
+     "answer": "Definition: Surface tension is the force per unit length acting along the surface of a liquid, perpendicular to any line drawn on the surface, which tends to contract the surface to the smallest possible area. It is numerically equal to the surface free energy per unit area. It is denoted by γ (or T). Explanation: A molecule deep inside a liquid is surrounded by neighbours on all sides, so the attractive forces on it cancel and the net force is zero. A molecule at the surface has neighbours onl…"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "State of Matter III: Solids",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 Short Questions",
+     "count": 7
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 Descriptive Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "Quantity of energy released when 1 mole of the ionic crystal is formed from the gaseous ions is called:",
+     "options": [
+      "Bond energy",
+      "Potential energy",
+      "Ionization energy",
+      "Lattice energy"
+     ],
+     "answer": "(d) Lattice energy"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "Define the following terms: (i) Allotropy (ii) Sublimation (iii) Melting point (iv) Unit cell",
+     "answer": "(i) Allotropy: Allotropy is the existence of an element in two or more different forms, called allotropes, in the same physical state, the forms differing in the arrangement of the atoms in their crystal lattices and hence in their physical properties. The allotropes contain the same kind of atoms but have different structures, for example carbon exists as diamond, graphite and fullerene, sulfur as rhombic and monoclinic sulfur, and phosphorus as white, red and black phosphorus. The temperature…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX6C",
+     "question": "Define unit cell. Draw a diagram to show its axial distances and axial angles.",
+     "answer": "Definition: A unit cell is the smallest repeating unit of a crystal lattice, the smallest portion of the crystal which, when translated repeatedly in three dimensions, builds up the entire crystal. It is a parallelepiped whose corners are occupied by lattice points and which contains the complete structural pattern of the crystal; the whole crystal is obtained by stacking identical unit cells side by side in the three directions. A unit cell is described by six parameters: the three axial lengt…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Chemical Equilibrium",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 Short Questions",
+     "count": 4
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 Descriptive Questions",
+     "count": 4
+    },
+    {
+     "code": "EX7D",
+     "name": "Exercise 7 Numerical Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "In the equilibrium system of PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), the correct relationship between Kc and Kp is:",
+     "options": [
+      "Kp > Kc",
+      "Kp < Kc",
+      "Kp = Kc",
+      "Kp/Kc = 1"
+     ],
+     "answer": "(a) Kp > Kc"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7B",
+     "question": "Define the following: (i) Reversible reaction (ii) Chemical equilibrium",
+     "answer": "(i) Reversible reaction: A reversible reaction is a chemical reaction in which the products formed can react together, under the same conditions, to give back the original reactants, so the change proceeds in both the forward and the reverse directions. It is written with a double arrow (⇌) and never goes to completion; it ends in a state of equilibrium in which both reactants and products are present. The reaction can be started from either the reactants or the products side, and at a given te…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX7C",
+     "question": "State Law of mass action and derive Kc expression of a general reversible reaction.",
+     "answer": "Law of mass action: The law of mass action, proposed by Guldberg and Waage in 1864, states that the rate of a chemical reaction is directly proportional to the product of the active masses (molar concentrations) of the reactants, each raised to the power equal to its stoichiometric coefficient in the balanced chemical equation. For a general reversible reaction aA + bB ⇌ cC + dD, the rate of the forward reaction is proportional to [A]ᵃ[B]ᵇ and the rate of the reverse reaction is proportional to…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX7D",
+     "question": "At 444°C reaction of hydrogen and iodine is performed in a sealed 1 dm³ steel vessel. H₂(g) + I₂(g) ⇌ 2HI(g) If equilibrium mixture contains 1 mole of H₂, 1 mole of I₂ and 7 moles of HI. Calculate (a) Equilibrium constant (Kc) (b) Initial concentration of H₂ and I₂",
+     "answer": "Given: volume of vessel V = 1 dm³; at equilibrium, n(H₂) = 1 mol, n(I₂) = 1 mol, n(HI) = 7 mol. Since V = 1 dm³, the equilibrium concentrations are [H₂] = 1 mol dm⁻³, [I₂] = 1 mol dm⁻³ and [HI] = 7 mol dm⁻³. ICE table (amounts in mol; V = 1 dm³): H₂(g) + I₂(g) ⇌ 2HI(g) Initial: a a 0 Change: −x −x +2x Equilibrium: 1 1 7 From the HI column, 2x = 7, so x = 3.5 mol. From the H₂ column, a − x = 1, so a = 1 + 3.5 = 4.5 mol; the same value is obtained for I₂. (a) Kc = [HI]²/([H₂][I₂]) = (7)²/(1 × 1) …"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Acids, Bases and Salts",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX8A",
+     "name": "Exercise 8 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX8B",
+     "name": "Exercise 8 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX8C",
+     "name": "Exercise 8 Descriptive Questions",
+     "count": 5
+    },
+    {
+     "code": "EX8D",
+     "name": "Exercise 8 Numerical Questions",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX8A",
+     "question": "H₂SO₄ is stronger acid than CH₃COOH because:",
+     "options": [
+      "It gives two H⁺ ion per molecule",
+      "Its boiling point is high",
+      "Its degree of ionization is high",
+      "It is highly corrosive"
+     ],
+     "answer": "(c) Its degree of ionization is high"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8B",
+     "question": "Define pH & pOH of a solution? Also show that pH + pOH = 14.",
+     "answer": "pH: The pH of a solution is the negative logarithm to the base 10 of its hydrogen ion (hydronium ion) concentration expressed in moles per cubic decimetre: pH = −log₁₀[H⁺], or pH = −log₁₀[H₃O⁺]. It measures the acidity of a solution on a scale that usually runs from 0 to 14 at 25 °C: pH < 7 for an acidic solution, pH = 7 for a neutral solution and pH > 7 for a basic solution. Because the scale is logarithmic, a change of one pH unit means a tenfold change in [H⁺]; for example [H⁺] = 10⁻³ M give…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX8C",
+     "question": "Explain Bronsted-Lowry theory of acids and bases. What is meant by conjugate acid-base pair give examples?",
+     "answer": "Brønsted-Lowry theory: In 1923 Brønsted and Lowry proposed that an acid is a proton (H⁺) donor and a base is a proton acceptor. An acid-base reaction is therefore a proton-transfer reaction: the acid gives up a proton and the base takes it up. For example, in HCl + H₂O → H₃O⁺ + Cl⁻, HCl donates a proton (acid) and water accepts it (base); in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water donates a proton (acid) and ammonia accepts it (base). The theory does not require water as the solvent, so it also describes…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX8D",
+     "question": "A solution is made by dissolving 14.8g HCl in water at 25°C. If the volume of solution is 750cm³ and HCl is assumed to be completely ionized, calculate its pH. [Ans: pH = 1.2]",
+     "answer": "Given: mass of HCl = 14.8 g; volume of solution V = 750 cm³ = 750/1000 = 0.750 dm³; molar mass of HCl = 1.0 + 35.5 = 36.5 g mol⁻¹; HCl is completely ionized. Step 1, moles of HCl: n = mass/molar mass = 14.8 g ÷ 36.5 g mol⁻¹ = 0.405 mol. Step 2, molarity of the solution: c = n/V = 0.405 mol ÷ 0.750 dm³ = 0.541 mol dm⁻³. Step 3, hydrogen ion concentration: since HCl is completely ionized, HCl → H⁺ + Cl⁻, so [H⁺] = c = 0.541 mol dm⁻³. Step 4, pH: pH = −log₁₀[H⁺] = −log₁₀(0.541) = −(−0.267) = 0.27.…"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Chemical Kinetics",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "EX9A",
+     "name": "Exercise 9 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX9B",
+     "name": "Exercise 9 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX9C",
+     "name": "Exercise 9 Descriptive Questions",
+     "count": 3
+    },
+    {
+     "code": "EX9D",
+     "name": "Exercise 9 Numerical Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX9A",
+     "question": "For a hypothetical reaction x + y → z, if the conc. of x is double, the rate increases by square and if the conc. of y is doubled the rate increases by twice. The experimental rate law of this reaction is:",
+     "options": [
+      "R = K [x]¹ [y]¹",
+      "R = K [x]¹ [y]²",
+      "R = K [x]² [y]¹",
+      "R = K [x]² [y]²"
+     ],
+     "answer": "(c) R = K [x]² [y]¹"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9B",
+     "question": "Define the following: (a) Rate of reaction (b) Velocity of reaction (c) Order of reaction (d) Rate constant",
+     "answer": "(a) Rate of reaction: the change in concentration of a reactant or a product per unit time. If the concentration of a reactant falls by Δx in time Δt, the average rate = −Δ[reactant]/Δt; if a product is formed, rate = +Δ[product]/Δt. It is always positive and is expressed in mol dm⁻³ s⁻¹. It depends on concentration, surface area, temperature, nature of the reactants and the presence of a catalyst. (b) Velocity of reaction: the rate of change of concentration of a reactant or product at a given…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX9C",
+     "question": "Enlist various factors which influence on the rate of chemical reactions and describe the effect of concentration and surface area of reactants on the reaction rate.",
+     "answer": "Factors which influence the rate of a chemical reaction: 1. Concentration of the reactants. 2. Surface area of the reactants, for solids. 3. Temperature. 4. Nature of the reactants (ionic or covalent, strength of bonds). 5. Presence of a catalyst, positive or negative. 6. Pressure or volume, for gaseous reactions. 7. Light, for photochemical reactions. Effect of concentration: the rate of a reaction generally increases with the concentration of the reactants, because a higher concentration mean…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX9D",
+     "question": "Decomposition of NO₂ into NO and O₂ is of second order reaction. 2NO₂ → 2NO + O₂ If the rate constant at certain temperature is 3.8 × 10⁻⁴ dm³ mol⁻¹ s⁻¹ and the initial concentration of NO₂ is 0.38M, calculate the initial rate of the reaction. [Ans: 5.48 × 10⁻⁵ mol/dm³.s]",
+     "answer": "Given: rate constant k = 3.8 × 10⁻⁴ dm³ mol⁻¹ s⁻¹; initial concentration [NO₂] = 0.38 M = 0.38 mol dm⁻³; the decomposition is second order with respect to NO₂. Formula: rate = k[NO₂]². Substitution: rate = (3.8 × 10⁻⁴ dm³ mol⁻¹ s⁻¹)(0.38 mol dm⁻³)² = (3.8 × 10⁻⁴ dm³ mol⁻¹ s⁻¹)(0.1444 mol² dm⁻⁶) = 5.4872 × 10⁻⁵ mol dm⁻³ s⁻¹ ≈ 5.48 × 10⁻⁵ mol dm⁻³ s⁻¹ (as printed). Unit check: dm³ mol⁻¹ s⁻¹ × mol² dm⁻⁶ = mol dm⁻³ s⁻¹, the unit of rate. Printed answer: [Ans: 5.48 × 10⁻⁵ mol/dm³.s]."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Solution & Colloids",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX10A",
+     "name": "Exercise 10 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX10B",
+     "name": "Exercise 10 Short Questions",
+     "count": 5
+    },
+    {
+     "code": "EX10C",
+     "name": "Exercise 10 Descriptive Questions",
+     "count": 5
+    },
+    {
+     "code": "EX10D",
+     "name": "Exercise 10 Numerical Questions",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX10A",
+     "question": "Only one pair of liquid in the following set does not obey Raoult law, identify it:",
+     "options": [
+      "Methanol and Ethanol",
+      "Benzene and toluene",
+      "n-Hexane and n-heptane",
+      "Ethanol and Acetone"
+     ],
+     "answer": "(d) Ethanol and Acetone"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10B",
+     "question": "Name various units of concentration and explain mole fraction.",
+     "answer": "The units of concentration commonly used are: (1) percentage by mass, w/w; (2) percentage by volume, v/v; (3) mass/volume percentage, w/v; (4) molarity, M = moles of solute per dm³ of solution (mol dm⁻³); (5) molality, m = moles of solute per kg of solvent (mol kg⁻¹); (6) mole fraction, X; (7) normality, N = gram equivalents of solute per dm³ of solution; (8) parts per million, ppm; and (9) formality, F. Mole fraction is the ratio of the number of moles of one component to the total number of m…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX10C",
+     "question": "State Raoult's law and derive its mathematical expression.",
+     "answer": "Statement: at a given temperature, the partial vapour pressure of each volatile component of a solution is directly proportional to its mole fraction in the solution. For a binary solution of liquids A and B, p_A = p°_A X_A and p_B = p°_B X_B, where p°_A and p°_B are the vapour pressures of the pure liquids and X_A and X_B are their mole fractions in the liquid. Derivation: consider a solution of A and B in a closed vessel. In pure liquid A the whole surface is occupied by A molecules and the v…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX10D",
+     "question": "Automotive antifreeze is a 60% (w/w) aqueous solution of ethylene glycol (C₂H₆O₂). Determine: (a) molality of solution (b) mole fraction of ethylene glycol in the solution. [Ans: molality = 24.19 mol/kg, X = 0.3]",
+     "answer": "Given: 60% (w/w) ethylene glycol solution, so every 100 g of solution contains 60 g of ethylene glycol and 40 g of water; molar mass of C₂H₆O₂ = 2(12.0) + 6(1.0) + 2(16.0) = 62.0 g mol⁻¹; molar mass of H₂O = 18.0 g mol⁻¹. (a) Molality: moles of ethylene glycol = 60 g ÷ 62.0 g mol⁻¹ = 0.9677 mol. Mass of solvent = 40 g = 0.0400 kg. Molality = 0.9677 mol ÷ 0.0400 kg = 24.19 mol kg⁻¹. Check: m = 1000 × 60/(62 × 40) = 24.19 mol kg⁻¹. (b) Mole fraction: moles of water = 40 g ÷ 18.0 g mol⁻¹ = 2.222 m…"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Thermochemistry",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX11A",
+     "name": "Exercise 11 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX11B",
+     "name": "Exercise 11 Short Questions",
+     "count": 3
+    },
+    {
+     "code": "EX11C",
+     "name": "Exercise 11 Descriptive Questions",
+     "count": 4
+    },
+    {
+     "code": "EX11D",
+     "name": "Exercise 11 Numerical Questions",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX11A",
+     "question": "Least entropy found in which of the following state of water:",
+     "options": [
+      "Liquid water at 4°C",
+      "Liquid water at 25°C",
+      "Steam at 100°C",
+      "Ice at 0°C"
+     ],
+     "answer": "(d) Ice at 0°C"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11B",
+     "question": "State precisely the meaning of each of the following terms. (i) System and surrounding (ii) State and state function (iii) Internal energy and Enthalpy",
+     "answer": "(i) System and surroundings: The system is the specific part of the universe selected for study, separated from the rest by a real or imaginary boundary. The surroundings are everything outside the system that can exchange energy or matter with it. System + surroundings = universe. A system may be open (both matter and energy cross the boundary), closed (only energy crosses) or isolated (neither matter nor energy crosses). (ii) State and state function: The state of a system is its condition at…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX11C",
+     "question": "State and explain First law of Thermodynamics. Derive pressure–volume work of a system.",
+     "answer": "First law of thermodynamics (law of conservation of energy): energy can neither be created nor destroyed, but can be converted from one form to another; the total energy of the universe (system + surroundings) remains constant. For a closed system, the change in internal energy equals the heat absorbed by the system plus the work done on the system: ΔE = q + w, where q is positive when heat is absorbed by the system and w is positive when work is done on the system; for an infinitesimal change,…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX11D",
+     "question": "A thermochemical process is carried out at constant pressure of 8.52 atm. If it absorbs 15.4 kJ energy from the surrounding due to which an expansion in the volume of 4.7 dm³ is occurred. Calculate its change in internal energy. [Ans: 11.34 kJ]",
+     "answer": "Given: P = 8.52 atm (constant), q = +15.4 kJ (heat absorbed by the system), ΔV = +4.7 dm³ (expansion). Formula: ΔE = q + w, with w = −PΔV for expansion against a constant external pressure. Substitution: w = −(8.52 atm)(4.7 dm³) = −40.044 atm dm³. Conversion: 1 atm dm³ = 101.3 J, so w = −40.044 × 101.3 J = −4056.5 J = −4.0565 kJ. Computation: ΔE = (+15.4 kJ) + (−4.0565 kJ) = +11.3435 kJ ≈ +11.34 kJ. [Ans: 11.34 kJ]"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Electrochemistry",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX12A",
+     "name": "Exercise 12 MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX12B",
+     "name": "Exercise 12 Short Questions",
+     "count": 6
+    },
+    {
+     "code": "EX12C",
+     "name": "Exercise 12 Descriptive Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX12A",
+     "question": "The outer body of dry cell serves as anode, it is made up of:",
+     "options": [
+      "Copper",
+      "Zinc",
+      "Lead",
+      "Iron"
+     ],
+     "answer": "(b) Zinc"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12B",
+     "question": "Define the following: (i) Primary and secondary cell (ii) Oxidizing agent and reducing agent (iii) Redox reactions (iv) Oxidation and reduction (v) Oxidation number",
+     "answer": "(i) Primary and secondary cell: A primary cell is a cell in which the chemical reaction is irreversible, so it cannot be recharged; the reactants are sealed inside it and the cell delivers current only until the active material is used up, after which it is discarded. Examples are the dry (Leclanché) cell, the alkaline MnO₂ cell and the mercury cell. A secondary cell is a cell in which the electrode reactions are reversible, so it can be recharged by passing a current in the opposite direction …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX12C",
+     "question": "(a) What is meant by electrode potential and standard Hydrogen electrode (SHE). (b) Describe how the electrode potential of copper is determined.",
+     "answer": "(a) Electrode potential: When a metal is dipped into a solution of its own ions, an equilibrium is established between the metal atoms leaving the lattice as ions (M → Mⁿ⁺ + ne⁻) and the ions in solution taking electrons and depositing as metal (Mⁿ⁺ + ne⁻ → M). If the tendency to dissolve is the greater, the metal becomes negatively charged with respect to the solution; if the tendency to deposit is greater, it becomes positively charged, and the solution acquires the opposite charge. The poten…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

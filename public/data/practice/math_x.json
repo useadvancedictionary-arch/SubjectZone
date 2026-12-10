@@ -1,0 +1,174 @@
+{
+  "subjectId": "math_x",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 17,
+      "type": "mcq",
+      "question": "For the universal set U = {1, 2, 3, ..., 15}, let A = {2, 4, 6, 8, 10, 12} and B = {3, 6, 9, 12, 15}. Which set is (A ∪ B)' and how many elements does it contain?",
+      "options": [
+        "{1, 5, 7, 11, 13, 14}, with 6 elements",
+        "{1, 5, 7, 11, 13}, with 5 elements",
+        "{1, 5, 7, 11, 13, 14, 15}, with 7 elements",
+        "{2, 3, 4, 6, 8, 9, 10, 12, 15}, with 9 elements"
+      ],
+      "correctAnswer": "(a) {1, 5, 7, 11, 13, 14}, with 6 elements",
+      "answer": "First form the union: A ∪ B = {2, 3, 4, 6, 8, 9, 10, 12, 15}. The complement consists of those members of U that are not in this union, so (A ∪ B)' = {1, 5, 7, 11, 13, 14}. These are exactly six elements of U. Notice that 6 and 12 are shared by A and B, so they belong to the union and are left out of the complement.",
+      "explanation": "Tests the complement of a union; option (d) stops at the union, and option (c) removes only the elements of A, wrongly keeping 15 from B."
+    },
+    {
+      "chapterNumber": 18,
+      "type": "mcq",
+      "question": "y varies directly as x and inversely as the square of z. If y = 12 when x = 8 and z = 2, what is y when x = 27 and z = 3?",
+      "options": [
+        "27",
+        "54",
+        "18",
+        "12"
+      ],
+      "correctAnswer": "(c) 18",
+      "answer": "Write the relation as y = kx/z^2. Substituting y = 12, x = 8 and z = 2 gives 12 = 8k/4 = 2k, so k = 6 and y = 6x/z^2. For x = 27 and z = 3, y = 6 × 27/9 = 162/9 = 18.",
+      "explanation": "Tests combined direct and inverse variation; 54 comes from dividing by z instead of z^2, and 27 from working out k with the wrong power of z."
+    },
+    {
+      "chapterNumber": 19,
+      "type": "mcq",
+      "question": "Evaluate the determinant of the matrix [2, 1, 3; 0, 4, -1; 5, -2, 1], where the semicolons separate the rows.",
+      "options": [
+        "29",
+        "-61",
+        "-51",
+        "59"
+      ],
+      "correctAnswer": "(b) -61",
+      "answer": "Expand along the first row: det = 2(4 × 1 - (-1)(-2)) - 1(0 × 1 - (-1)(5)) + 3(0 × (-2) - 4 × 5). The bracketed minors are 4 - 2 = 2, 0 + 5 = 5 and 0 - 20 = -20. Hence det = 2(2) - 5 - 60 = 4 - 65 = -61.",
+      "explanation": "Tests cofactor expansion of a 3×3 determinant; sign slips in the second and third terms usually produce -51 or 59."
+    },
+    {
+      "chapterNumber": 20,
+      "type": "mcq",
+      "question": "If alpha and beta are the roots of 5x^2 - 9x + 4 = 0, what is the value of alpha^2 + beta^2?",
+      "options": [
+        "41/25",
+        "81/25",
+        "9/5",
+        "49/25"
+      ],
+      "correctAnswer": "(a) 41/25",
+      "answer": "From the coefficients, alpha + beta = 9/5 and alpha beta = 4/5. Using alpha^2 + beta^2 = (alpha + beta)^2 - 2 alpha beta gives (9/5)^2 - 2(4/5) = 81/25 - 8/5 = 81/25 - 40/25 = 41/25, that is 1.64. Check: the roots are 1 and 4/5, and 1 + 16/25 = 41/25.",
+      "explanation": "Tests symmetric functions of the roots; option (b) drops the -2 alpha beta term and option (c) simply repeats the sum of the roots."
+    },
+    {
+      "chapterNumber": 21,
+      "type": "mcq",
+      "question": "Which form of partial fractions suits (3x^2 - 2x + 5)/((x + 1)(x^2 + 2x + 5)), given that x^2 + 2x + 5 cannot be split into real linear factors?",
+      "options": [
+        "A/(x + 1) + B/(x^2 + 2x + 5)",
+        "A/(x + 1) + (Bx + C)/(x^2 + 2x + 5)",
+        "A/(x + 1) + B/(x + 1)^2 + C/(x^2 + 2x + 5)",
+        "(Ax + B)/(x + 1) + (Cx + D)/(x^2 + 2x + 5)"
+      ],
+      "correctAnswer": "(b) A/(x + 1) + (Bx + C)/(x^2 + 2x + 5)",
+      "answer": "The denominator contains one non-repeated linear factor (x + 1) and one non-repeated quadratic factor (x^2 + 2x + 5) that has no real linear factors. A linear factor is matched with a constant numerator A, while an irreducible quadratic factor is matched with a linear numerator Bx + C. Hence the correct decomposition is A/(x + 1) + (Bx + C)/(x^2 + 2x + 5). The fraction is proper, since the numerator has degree 2 and the denominator degree 3.",
+      "explanation": "Tests choosing the correct decomposition form; putting a single constant over an irreducible quadratic, as in option (a), leaves too few unknowns to match the numerator."
+    },
+    {
+      "chapterNumber": 22,
+      "type": "mcq",
+      "question": "The mean of eight observations is 15. When a ninth observation is included, the mean of all nine becomes 16. What is the ninth observation?",
+      "options": [
+        "23",
+        "24",
+        "8",
+        "16"
+      ],
+      "correctAnswer": "(b) 24",
+      "answer": "The total of the first eight observations is 8 × 15 = 120. The total of all nine observations is 9 × 16 = 144. The ninth observation is the difference of the totals, 144 - 120 = 24. Check: (120 + 24)/9 = 144/9 = 16, which agrees with the stated mean.",
+      "explanation": "Tests the mean through totals of observations; option (c) comes from subtracting the two means instead of the two totals."
+    },
+    {
+      "chapterNumber": 23,
+      "type": "mcq",
+      "question": "In a right-angled triangle one leg is 20 cm and the hypotenuse is 29 cm. What is the length of the other leg?",
+      "options": [
+        "21 cm",
+        "9 cm",
+        "23 cm",
+        "24 cm"
+      ],
+      "correctAnswer": "(a) 21 cm",
+      "answer": "By Pythagoras' theorem, (other leg)^2 + 20^2 = 29^2, so (other leg)^2 = 841 - 400 = 441. Taking the square root, the other leg is sqrt(441) = 21 cm. Check: 21^2 + 20^2 = 441 + 400 = 841 = 29^2.",
+      "explanation": "Tests finding a leg when the hypotenuse is given; option (b) comes from subtracting the sides (29 - 20) instead of their squares."
+    },
+    {
+      "chapterNumber": 30,
+      "type": "mcq",
+      "question": "A circle has radius 21 cm. What is the length of the arc that subtends an angle of 2π/3 radians at the centre?",
+      "options": [
+        "14π cm",
+        "28π cm",
+        "7π cm",
+        "42π cm"
+      ],
+      "correctAnswer": "(a) 14π cm",
+      "answer": "For an angle θ measured in radians, the arc length is l = rθ. Here r = 21 cm and θ = 2π/3, so l = 21 × 2π/3 = 42π/3 = 14π cm, which is about 43.98 cm. The formula needs the radius, so using the diameter 42 cm would wrongly give 28π cm.",
+      "explanation": "Tests the arc length formula in radians; option (b) uses the diameter and option (c) halves the angle."
+    },
+    {
+      "chapterNumber": 17,
+      "type": "sq",
+      "question": "Let A = {1, 2, 3, 4} and B = {5, 7, 9, 11, 13}, and let f = {(1, 5), (2, 7), (3, 9), (4, 11)}. State the domain and the range of f, decide whether f is one-one, into or onto, and name the type of correspondence.",
+      "answer": "The domain is the set of first elements, {1, 2, 3, 4}, which is the whole set A, and the range is {5, 7, 9, 11}. The element 13 of the co-domain B is never used, so the range is a proper subset of the co-domain and f is an into function. The four images 5, 7, 9, 11 are all different, so no two domain elements share an image and f is one-one. Being one-one but not onto, f is not a one-one correspondence.",
+      "explanation": "Checks the definitions of domain, range, one-one and into functions; a common error is to quote the co-domain B as the range."
+    },
+    {
+      "chapterNumber": 18,
+      "type": "sq",
+      "question": "The time t in days needed to build a boundary wall varies inversely as the number n of masons working on it. Twelve masons finish the wall in 20 days. Find the equation connecting t and n, the time needed by 16 masons, and the number of masons needed to finish in 10 days.",
+      "answer": "Inverse variation means t = k/n. Substituting t = 20 when n = 12 gives k = 20 × 12 = 240, so the equation is t = 240/n. For n = 16, t = 240/16 = 15 days. For t = 10, 10 = 240/n, so n = 240/10 = 24 masons. The answers are consistent with the situation, since more masons reduce the time.",
+      "explanation": "Tests inverse variation and the constant of variation; a common mistake is to write t = kn, which would make the time increase with the number of masons."
+    },
+    {
+      "chapterNumber": 19,
+      "type": "sq",
+      "question": "Use Cramer's rule to solve 2x + 3y = 18 and 4x - y = 8. Show the values of D, Dx and Dy, then state x and y.",
+      "answer": "The coefficient determinant is D = |2 3; 4 -1| = 2(-1) - 3(4) = -2 - 12 = -14. Replacing the x-column by the constants gives Dx = |18 3; 8 -1| = 18(-1) - 3(8) = -18 - 24 = -42, so x = Dx/D = -42/-14 = 3. Replacing the y-column gives Dy = |2 18; 4 8| = 2(8) - 18(4) = 16 - 72 = -56, so y = Dy/D = -56/-14 = 4. Check: 2(3) + 3(4) = 18 and 4(3) - 4 = 8, so x = 3 and y = 4.",
+      "explanation": "Tests Cramer's rule with a non-zero determinant; a common slip is to place the constants into the wrong column or to drop the negative signs."
+    },
+    {
+      "chapterNumber": 20,
+      "type": "sq",
+      "question": "Two positive integers differ by 3 and the sum of their squares is 89. Form a quadratic equation, solve it, and state the two integers.",
+      "answer": "Let the smaller integer be x, so the larger is x + 3. Then x^2 + (x + 3)^2 = 89, which gives 2x^2 + 6x + 9 = 89 and hence 2x^2 + 6x - 80 = 0, or x^2 + 3x - 40 = 0 after dividing by 2. Factorising, (x + 8)(x - 5) = 0, so x = 5 or x = -8. The integers must be positive, so x = 5 and the numbers are 5 and 8. Check: 8 - 5 = 3 and 25 + 64 = 89.",
+      "explanation": "Tests forming and solving a quadratic from a word condition; the common error is to keep the negative root although the numbers must be positive."
+    },
+    {
+      "chapterNumber": 21,
+      "type": "sq",
+      "question": "Resolve (3x + 14)/((x - 2)(x + 3)) into partial fractions and check the result by substituting x = 0.",
+      "answer": "Write (3x + 14)/((x - 2)(x + 3)) = A/(x - 2) + B/(x + 3). Multiplying through by (x - 2)(x + 3) gives 3x + 14 = A(x + 3) + B(x - 2). Putting x = 2 gives 20 = 5A, so A = 4; putting x = -3 gives 5 = -5B, so B = -1. Hence the fraction equals 4/(x - 2) - 1/(x + 3). Check at x = 0: the left side is 14/((-2)(3)) = -7/3 and the right side is 4/(-2) - 1/3 = -7/3.",
+      "explanation": "Tests non-repeated linear factors; a common mistake is to lose the minus sign of B when dividing 5 by -5."
+    },
+    {
+      "chapterNumber": 22,
+      "type": "sq",
+      "question": "For the data 3, 5, 7, 9, 11, find the range, the arithmetic mean, the variance and the standard deviation.",
+      "answer": "The range is the largest value minus the smallest, 11 - 3 = 8. The arithmetic mean is (3 + 5 + 7 + 9 + 11)/5 = 35/5 = 7. The deviations from the mean are -4, -2, 0, 2, 4, whose squares 16, 4, 0, 4, 16 add to 40. The variance is 40/5 = 8, so the standard deviation is sqrt(8) = 2 sqrt(2) ≈ 2.83.",
+      "explanation": "Tests spread measures on ungrouped data; a common error is to report the variance as the standard deviation or to leave out the negative deviations when squaring."
+    },
+    {
+      "chapterNumber": 23,
+      "type": "sq",
+      "question": "An isosceles triangle has two equal sides of 25 cm each and a base of 14 cm. Find the altitude drawn to the base and the area of the triangle.",
+      "answer": "The altitude drawn from the apex to the base bisects the base, so each half of the base is 14/2 = 7 cm. Applying Pythagoras' theorem to either right triangle formed, h^2 + 7^2 = 25^2, so h^2 = 625 - 49 = 576 and h = 24 cm. The area is 1/2 × base × height = 1/2 × 14 × 24 = 168 cm^2.",
+      "explanation": "Tests the fact that the altitude to the base of an isosceles triangle bisects it; a common mistake is to use the whole base 14 cm as a leg of the right triangle."
+    },
+    {
+      "chapterNumber": 30,
+      "type": "sq",
+      "question": "A vertical flagpole stands on level ground. From a point 60 m from the foot of the pole, the angle of elevation of the top is 30°. Find the height of the pole and the distance from that point to the top of the pole.",
+      "answer": "In the right triangle formed, tan 30° = h/60, so h = 60 tan 30° = 60/ sqrt(3) = 20 sqrt(3) ≈ 34.64 m. The distance from the point to the top is the hypotenuse, h/sin 30° = (20 sqrt(3))/(1/2) = 40 sqrt(3) ≈ 69.28 m. Check with Pythagoras: 60^2 + (20 sqrt(3))^2 = 3600 + 1200 = 4800 and sqrt(4800) = 40 sqrt(3), as found.",
+      "explanation": "Tests angle-of-elevation problems with a standard angle; a common error is to use cosine instead of tangent, or to leave 60/ sqrt(3) without simplifying."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "subjectId": "physics_xii",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 15,
+      "type": "mcq",
+      "question": "A flask of oxygen gas and a flask of helium gas are kept in the same room for several hours. Compared with the oxygen molecules, the helium atoms have:",
+      "options": [
+        "the same average translational kinetic energy and the same rms speed",
+        "a greater average translational kinetic energy and a greater rms speed",
+        "the same average translational kinetic energy but a greater rms speed",
+        "a smaller average translational kinetic energy but a greater rms speed"
+      ],
+      "correctAnswer": "(c) the same average translational kinetic energy but a greater rms speed",
+      "answer": "The mean translational kinetic energy depends only on temperature, KE = (3/2)kT, so both gases have the same value. The rms speed is sqrt(3RT/M), so the lighter helium atoms (4 g/mol) move faster than the oxygen molecules (32 g/mol).",
+      "explanation": "Tests whether students separate temperature-dependent kinetic energy from mass-dependent speed; the common error is to assume the heavier gas must be faster."
+    },
+    {
+      "chapterNumber": 17,
+      "type": "mcq",
+      "question": "A refrigerator is switched on in a small, closed and perfectly insulated kitchen, and its door is left open. Which outcome is expected, and why?",
+      "options": [
+        "The kitchen air cools, because the fridge keeps removing heat from the air",
+        "The kitchen air warms, because the fridge discharges the extracted heat plus the work supplied to its compressor",
+        "The kitchen air temperature stays constant, because heat removed equals heat returned",
+        "The kitchen air first cools and then stays cool once the thermostat settles"
+      ],
+      "correctAnswer": "(b) The kitchen air warms, because the fridge discharges the extracted heat plus the work supplied to its compressor",
+      "answer": "The refrigerator extracts heat Q2 from the kitchen air and rejects Q1 = Q2 + W at its coils, where W is the compressor work. Because both Q1 and W end up in the same closed room, the net effect is heating, and the total entropy rises.",
+      "explanation": "Applies the second law to a reversed heat engine; the common mistake is to assume the cooling effect dominates when the door is open."
+    },
+    {
+      "chapterNumber": 18,
+      "type": "mcq",
+      "question": "In a sensitive instrument, a toroidal coil is often chosen instead of a long straight solenoid. What is the main magnetic reason for this choice?",
+      "options": [
+        "The field is confined inside the core, so there is almost no stray field at neighbouring components",
+        "The toroid produces a much stronger field at its centre than any solenoid can",
+        "The toroid needs no current because its closed shape sustains the field by itself",
+        "The toroid's field is zero everywhere inside, so it cannot disturb the instrument"
+      ],
+      "correctAnswer": "(a) The field is confined inside the core, so there is almost no stray field at neighbouring components",
+      "answer": "In an ideal toroid the field is confined to the core: an Amperian loop outside the windings encloses zero net current, so B is nearly zero there. That absence of fringe or stray field is why toroids are used where nearby components must not be disturbed.",
+      "explanation": "Tests Ampere's law applied to a toroid; students often think the toroid's field is stronger simply because its shape is closed."
+    },
+    {
+      "chapterNumber": 19,
+      "type": "mcq",
+      "question": "A bar magnet is thrust into a coil and then withdrawn from it at the same steady speed. How does the induced current behave during the withdrawal compared with the insertion?",
+      "options": [
+        "It keeps the same direction, because the magnet is still moving through the same coil",
+        "It becomes zero, because the magnet is moving away from the coil",
+        "It reverses direction only if the magnet is withdrawn faster than it was inserted",
+        "It reverses direction, because the flux linkage is now decreasing instead of increasing"
+      ],
+      "correctAnswer": "(d) It reverses direction, because the flux linkage is now decreasing instead of increasing",
+      "answer": "While the magnet is withdrawn the flux linkage through the coil is decreasing, so by Lenz's law the induced current sets up flux in the same direction as the magnet's field, opposite to the current induced during insertion. The magnitude is the same for the same speed because the rate of change of flux has the same size.",
+      "explanation": "Tests Lenz's law for the two halves of the motion; a common error is to say the current keeps the same direction because the motion continues."
+    },
+    {
+      "chapterNumber": 20,
+      "type": "mcq",
+      "question": "An inductor is connected first to a DC supply and then to an AC supply of the same rms voltage. Why is the steady current smaller in the AC case?",
+      "options": [
+        "The inductor's resistance increases when the supply alternates",
+        "The inductor has reactance XL = 2πfL in the AC case, while its only opposition to steady DC is the small resistance of its winding",
+        "The AC supply reverses the direction of the current, so no current can flow at all",
+        "The inductor stores charge in the AC case, which blocks the current completely"
+      ],
+      "correctAnswer": "(b) The inductor has reactance XL = 2πfL in the AC case, while its only opposition to steady DC is the small resistance of its winding",
+      "answer": "For steady DC the only opposition is the winding resistance, so a relatively large current flows. For AC the inductor also has reactance XL = 2πfL, which rises with frequency, and this reactance limits the current without dissipating power.",
+      "explanation": "Contrasts resistance with inductive reactance; a common mistake is to say the inductor blocks AC or that its resistance changes with frequency."
+    },
+    {
+      "chapterNumber": 22,
+      "type": "mcq",
+      "question": "In a common-base connection a transistor has an emitter current of 8.0 mA and a collector current of 7.6 mA. What are the base current and the current gain β?",
+      "options": [
+        "0.40 mA and 20",
+        "1.60 mA and 4.75",
+        "0.40 mA and 19",
+        "0.40 mA and 0.95"
+      ],
+      "correctAnswer": "(c) 0.40 mA and 19",
+      "answer": "IB = IE − IC = 8.0 − 7.6 = 0.40 mA. The current gain in common base is α = IC/IE = 0.95, and β = α/(1 − α) = 0.95/0.05 = 19.",
+      "explanation": "Tests the relation between emitter, base and collector currents and the conversion from α to β; forgetting that β = α/(1 − α) gives the distractor 20."
+    },
+    {
+      "chapterNumber": 25,
+      "type": "mcq",
+      "question": "An electron and a proton have the same kinetic energy. Which one has the longer de Broglie wavelength, and why?",
+      "options": [
+        "The proton, because its larger mass gives it more momentum",
+        "Both have the same wavelength, because their kinetic energies are equal",
+        "The electron, because its charge is smaller than that of the proton",
+        "The electron, because λ = h/sqrt(2mK) and its smaller mass gives a smaller momentum"
+      ],
+      "correctAnswer": "(d) The electron, because λ = h/sqrt(2mK) and its smaller mass gives a smaller momentum",
+      "answer": "For a given kinetic energy K the momentum is p = sqrt(2mK), so the lighter electron has the smaller momentum. Since λ = h/p, the electron therefore has the longer de Broglie wavelength.",
+      "explanation": "Tests the mass dependence hidden in λ = h/p when kinetic energy is fixed; the common error is to assume equal energies mean equal wavelengths."
+    },
+    {
+      "chapterNumber": 27,
+      "type": "mcq",
+      "question": "A radioactive nucleus emits one alpha particle and then two beta-minus particles. How do its mass number A and atomic number Z change from the original nucleus?",
+      "options": [
+        "A decreases by 4 and Z is unchanged",
+        "A decreases by 4 and Z decreases by 2",
+        "A is unchanged and Z increases by 2",
+        "A decreases by 4 and Z increases by 2"
+      ],
+      "correctAnswer": "(a) A decreases by 4 and Z is unchanged",
+      "answer": "An alpha particle removes two protons and two neutrons, so A falls by 4 and Z falls by 2. Each beta-minus emission converts a neutron into a proton, leaving A unchanged and raising Z by 1, so two of them restore Z to its original value. The net result is A − 4 with Z unchanged.",
+      "explanation": "Tests the bookkeeping of alpha and beta-minus decay; the usual mistake is to change A during beta decay."
+    },
+    {
+      "chapterNumber": 15,
+      "type": "sq",
+      "question": "A car tyre is checked on a cool morning and again after a long motorway drive, when the tyre is much hotter. Use the kinetic theory to explain why the pressure reading rises, although no air has been added and the tyre's volume is almost unchanged.",
+      "answer": "In the kinetic theory a gas exerts pressure through the momentum delivered by molecules striking the walls. Heating raises the absolute temperature, so the mean translational kinetic energy (3/2)kT and the rms speed increase. The molecules then hit the wall more often and each impact transfers more momentum, so the force per unit area grows. With the volume and the number of molecules fixed, P is proportional to T, which is why the gauge reads higher.",
+      "explanation": "Tests whether the pressure rise is attributed to faster molecular impacts rather than to more air; a common error is to say the gas molecules themselves expand."
+    },
+    {
+      "chapterNumber": 17,
+      "type": "sq",
+      "question": "A refrigerator is described by a coefficient of performance. Explain what this ratio compares, and why a value greater than 1 does not break the second law of thermodynamics.",
+      "answer": "The coefficient of performance is K = Q2/W, the heat removed from the cold interior divided by the work supplied to the compressor. It can exceed 1 because the refrigerator does not create energy: it uses work to move heat from a cold place to a warmer one, and the heat delivered to the room is Q1 = Q2 + W. The second law forbids heat flowing from cold to hot without work, not the pumping of heat with work, so a large K is allowed. Real values are finite because friction, conduction and other irreversibilities raise the work needed.",
+      "explanation": "Checks the meaning of K and the Clausius form of the second law; the common mistake is to treat K > 1 as an efficiency exceeding 100%."
+    },
+    {
+      "chapterNumber": 18,
+      "type": "sq",
+      "question": "A straight cable 0.90 m long carries a current of 12 A and lies at 30° to a uniform magnetic field of 0.50 T. Calculate the magnetic force on the cable and state how the direction of the force is found.",
+      "answer": "F = B I L sinθ = 0.50 × 12 × 0.90 × sin 30° = 0.50 × 12 × 0.90 × 0.50 = 2.7 N. The force is perpendicular both to the cable and to the field; its direction follows from the right-hand rule for F = I L × B, so it points out of the plane containing B and the current. Reversing either the current or the field reverses the force.",
+      "explanation": "Tests the sinθ factor for a conductor not at right angles to B; forgetting sinθ and using F = BIL gives the wrong value of 5.4 N."
+    },
+    {
+      "chapterNumber": 19,
+      "type": "sq",
+      "question": "An ideal transformer has 750 turns on its primary and 150 turns on its secondary. The primary is connected to a 220 V AC supply and the secondary feeds a 12 Ω resistor. Find the secondary voltage, the secondary current and the primary current.",
+      "answer": "Vs = Vp × Ns/Np = 220 × 150/750 = 44 V. The secondary current is Is = Vs/R = 44/12 = 3.67 A, so the secondary delivers P = 44 × 3.67 ≈ 161 W. For an ideal transformer power in equals power out, so Ip = P/Vp = 161/220 ≈ 0.73 A; the turns ratio agrees, since Ip = Is × Ns/Np = 3.67 × 0.2 ≈ 0.73 A.",
+      "explanation": "Tests the turns ratio combined with power conservation; a common error is to apply 220/12 directly to the secondary, ignoring the turns ratio."
+    },
+    {
+      "chapterNumber": 20,
+      "type": "sq",
+      "question": "A series RLC circuit contains R = 25 Ω, L = 0.40 H and C = 10 μF. Find the resonant frequency, the impedance at resonance and the rms current when it is driven by a 120 V (rms) supply at that frequency.",
+      "answer": "At resonance XL = XC, so f0 = 1/(2π sqrt(LC)) = 1/(2π sqrt(0.40 × 10×10^-6)) = 1/(2π × 2.0×10^-3) ≈ 79.6 Hz. The reactances cancel, leaving Z = R = 25 Ω; as a check XL = 2πf0L ≈ 200 Ω equals XC = 1/(2πf0C). The current is then I = V/Z = 120/25 = 4.8 A, the largest possible for this supply voltage.",
+      "explanation": "Tests that resonance is identified with minimum impedance, not maximum; a common error is to add R to the reactances instead of cancelling them."
+    },
+    {
+      "chapterNumber": 22,
+      "type": "sq",
+      "question": "An LED and a photodiode both use a p-n junction. State one similarity and one difference in how they are operated and in what they do with light.",
+      "answer": "Both are p-n junction devices whose behaviour depends on carriers crossing the junction region. An LED is forward biased: electrons and holes recombine and the junction emits photons whose energy is close to the band gap. A photodiode is reverse biased: light absorbed in or near the depletion region creates electron-hole pairs, and the field sweeps them out to give a photocurrent. Thus the LED converts electrical energy into light, while the photodiode converts light into an electrical signal.",
+      "explanation": "Contrasts the bias and energy-conversion direction of two junction devices; mixing up forward and reverse bias is the usual mistake."
+    },
+    {
+      "chapterNumber": 25,
+      "type": "sq",
+      "question": "Light of wavelength 400 nm falls on a metal surface whose work function is 2.5 eV. Calculate the photon energy, the maximum kinetic energy of the emitted electrons, the stopping potential and the threshold wavelength.",
+      "answer": "Using hc = 1240 eV·nm, E = 1240/400 = 3.10 eV. The photoelectric equation gives Kmax = E − φ = 3.10 − 2.5 = 0.60 eV. The stopping potential is Vs = Kmax/e = 0.60 V. The threshold wavelength is λ0 = 1240/2.5 = 496 nm, so the 400 nm light has a frequency above the threshold and emission occurs.",
+      "explanation": "Tests the photoelectric equation and the meaning of stopping potential; a common error is to set Kmax equal to the photon energy."
+    },
+    {
+      "chapterNumber": 27,
+      "type": "sq",
+      "question": "A radioactive sample contains 4.8×10^18 nuclei and has a half-life of 6.0 days. Calculate the decay constant in s^-1, the initial activity in becquerel, and the number of nuclei left after 18 days.",
+      "answer": "λ = ln2/T½ = 0.693/(6.0 × 86400) = 1.34×10^-6 s^-1. The activity is A = λN = 1.34×10^-6 × 4.8×10^18 ≈ 6.4×10^12 Bq. Eighteen days is three half-lives, so N = 4.8×10^18 × (1/2)^3 = 6.0×10^17 nuclei.",
+      "explanation": "Tests the relation between half-life, decay constant and activity; a common error is to insert the half-life in days into λ = ln2/T without converting to seconds."
+    }
+  ]
+}

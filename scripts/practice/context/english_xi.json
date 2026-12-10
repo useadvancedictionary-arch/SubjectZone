@@ -1,0 +1,634 @@
+{
+ "subjectId": "english_xi",
+ "grade": "class_xi",
+ "subject": "English",
+ "dataFile": "/data/class_xi_english.json",
+ "totalChapters": 12,
+ "totalQuestionsSolved": 852,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Democratic Citizenship",
+   "totalQuestions": 92,
+   "sections": [
+    {
+     "code": "U1S1",
+     "name": "Unit 1.1 — Reading Comprehension",
+     "count": 48
+    },
+    {
+     "code": "U1S2",
+     "name": "Unit 1.2 — Writing",
+     "count": 8
+    },
+    {
+     "code": "U1S3",
+     "name": "Unit 1.3 — Oral Communication",
+     "count": 3
+    },
+    {
+     "code": "U1S4",
+     "name": "Unit 1.4 — Grammar",
+     "count": 33
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U1S1",
+     "question": "What do you know about the Quaid-e-Azam Muhammad Ali Jinnah?",
+     "answer": "Muhammad Ali Jinnah (1876–1948) was born in Karachi and trained as a barrister at Lincoln’s Inn, London. He became the foremost leader of the All-India Muslim League and led the Pakistan Movement until the establishment of Pakistan on 14 August 1947. Because of his tireless struggle for the Muslims of the sub-continent he is called Quaid-e-Azam, meaning “the Great Leader”. He became the first Governor-General of Pakistan and presided over its first Constituent Assembly, whose inaugural session …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U1S2",
+     "question": "Now, practice the clustering individually on the following topics and check your work in pairs. (a) Social Media",
+     "answer": "Centre: SOCIAL MEDIA Branch 1 — Platforms: Facebook, WhatsApp, Instagram, YouTube, X (Twitter), TikTok, LinkedIn. Branch 2 — Uses: chatting and calls, news and updates, online classes, business marketing, entertainment, freelancing. Branch 3 — Benefits: instant connectivity, fast access to information, online learning, work from home, cheap advertising. Branch 4 — Drawbacks: fake news, addiction, cyberbullying, loss of privacy, wasted time, weak face-to-face skills. Branch 5 — Effects on studen…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U1S3",
+     "question": "Work individually and prepare a presentation on the topics given below. Use above table to introduce yourself and the topic of presentation. 1. Gender Equality",
+     "answer": "Good morning and a warm welcome to you all. My name is Ayesha Khan and I belong to Grade XI. It is my privilege to make a presentation on gender equality. Gender equality means that women and men enjoy the same rights, opportunities and dignity. It does not mean that men and women are identical; it means that a person’s sex should never decide their education, employment or worth. My first point is education. In many families a daughter is withdrawn from school earlier than a son. If we keep ha…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U1S4",
+     "question": "There is only one reason for this problem he never learned to drive properly.",
+     "answer": "There is only one reason for this problem: he never learned to drive properly."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Preservation of Nature",
+   "totalQuestions": 44,
+   "sections": [
+    {
+     "code": "U2S1",
+     "name": "Unit 2.1 — Reading Comprehension",
+     "count": 26
+    },
+    {
+     "code": "U2S2",
+     "name": "Unit 2.2 — Writing",
+     "count": 5
+    },
+    {
+     "code": "U2S3",
+     "name": "Unit 2.3 — Oral Communication",
+     "count": 6
+    },
+    {
+     "code": "U2S4",
+     "name": "Unit 2.4 — Grammar",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U2S1",
+     "question": "Look at the pictures and compare and contrast them.",
+     "answer": "The left-hand picture shows a mountain lake that is still unspoiled: clear turquoise water, a pine forest along the shore, snow-capped peaks reflected in the lake, and no people or litter in sight. The right-hand picture shows a city waterway that has been badly polluted: grey, muddy water, heaps of plastic bags and rubbish on the bank and in the water, a concrete bridge and high-rise buildings behind, and people picking through the waste. Similarities: both are inland water bodies with banks a…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U2S2",
+     "question": "Look at the compare-contrast essay given below and pay attention to its elements.",
+     "answer": "THE ELEMENTS OF THE MODEL COMPARE-CONTRAST ESSAY 1. Topic — “Basketball and Football”. The essay compares two items of the same class (team games played with a ball), which is the first requirement of a fair comparison. 2. Introduction (developing a ground) — “Basketball and football are sports with many similarities and differences. Both sports are fun and each has many beneficial properties. Here are some of the similarities and differences between basketball and football.” Developing a groun…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U2S3",
+     "question": "Now, work in pairs and discuss orally the following conversation of Aakash and Dharti on Nature. Identify how the phrases of sharing information and ideas are used.",
+     "answer": "PHRASES OF SHARING INFORMATION AND IDEAS IN THE DIALOGUE No. | Phrase in the dialogue | Speaker | Category in the table | Function in the conversation 1 | “I’m afraid I’ve got some bad news that air pollution could ruin our nature completely.” | Aakash | Phrase to share bad news (“I’m afraid I’ve got some bad news…”) | opens the topic and warns Dharti that what follows is unpleasant, so the listener is prepared 2 | “My goodness! Can you tell me in detail?” | Dharti | Responding to disturbing in…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U2S4",
+     "question": "(i) All the shops in our area used to be closed during the lockdown now they’re open all day.",
+     "answer": "All the shops in our area used to be closed during the lockdown; now they’re open all day."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Managing Change",
+   "totalQuestions": 66,
+   "sections": [
+    {
+     "code": "U3S1",
+     "name": "Unit 3.1 — Reading Comprehension",
+     "count": 31
+    },
+    {
+     "code": "U3S2",
+     "name": "Unit 3.2 — Writing",
+     "count": 5
+    },
+    {
+     "code": "U3S3",
+     "name": "Unit 3.3 — Oral Communication",
+     "count": 5
+    },
+    {
+     "code": "U3S4",
+     "name": "Unit 3.4 — Grammar",
+     "count": 25
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U3S1",
+     "question": "What makes you a happy person?",
+     "answer": "For me happiness does not come from one big event; it grows out of small, repeatable things. I am happiest when I have finished a piece of work I had been putting off, because the relief and self-respect that follow are worth more than the task itself. I am also happy at the dinner table when my mother tells us something funny about her day and my younger brother laughs with his mouth full. A walk in the evening, a message from an old friend, a book that keeps me awake, and the feeling that I h…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U3S2",
+     "question": "Look at the following sample of a narrative writing which contains many elements. Some of them are illustrated in sample below.",
+     "answer": "The sample 'Older Sister' illustrates every element of the narrative structure given on page 44: 1. The 'Hook': the story opens with the mother's shouted line, 'Hurry up you guys, you'll be late for school!' - a dramatic, everyday sound that pulls the reader straight into the scene. 2. Set the Scene: we learn the characters (Mom, Hina the narrator, Sara the little sister), the time (morning, Sara's first day of Kindergarten) and the place (home, the front walkway, the street to school). 3. Thes…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U3S3",
+     "question": "Work in group of three. Take turns and acknowledge orally the contribution of the following people for the community. Remember to use the phrases given in the table above. Scenario 1: The forest officer of the area visits your college for further plantation drive.",
+     "answer": "Student A (host): Assalam-o-Alaikum, sir. Thank you for sparing time from your busy schedule to visit our college today. Student B: Sir, our college has planted two hundred saplings this year, and the whole drive began because of the guidance your office gave us last spring. On behalf of the students, I would like to express my deepest appreciation to you for the saplings, the fencing wire and, above all, the training your staff gave our volunteers. Student C: I agree with my friend. This would…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U3S4",
+     "question": "Work in pairs and read the following paragraph. Look especially for errors in agreement between pronouns and their antecedents. When you find a pronoun error, cross out the incorrect pronoun and write the correct one above it. There will not be a mistake in every sentence. After you have completed, share your work with your partner.",
+     "answer": "1. Kathy has always liked dollhouses, and she got an idea for a business from their hobby. WRONG: their -> her (antecedent: Kathy, singular feminine). Corrected: ...from her hobby. 2. Now, she and her brothers make dollhouses for sale. CORRECT - no pronoun error. 3. Neither she nor her brothers give all of her time to the business. WRONG: her -> their (with neither...nor the pronoun agrees with the nearer antecedent, 'her brothers', plural). Corrected: ...all of their time... 4. Still, the team…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Technology Smart & Tech-Savvy",
+   "totalQuestions": 36,
+   "sections": [
+    {
+     "code": "U4S1",
+     "name": "Unit 4.1 — Reading Comprehension",
+     "count": 27
+    },
+    {
+     "code": "U4S2",
+     "name": "Unit 4.2 — Writing",
+     "count": 1
+    },
+    {
+     "code": "U4S3",
+     "name": "Unit 4.3 — Oral Communication",
+     "count": 3
+    },
+    {
+     "code": "U4S4",
+     "name": "Unit 4.4 — Grammar",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U4S1",
+     "question": "What does this picture show? Think out a minute and write down the names of devices.",
+     "answer": "The picture shows a collection of modern digital devices, most of them small, portable and wireless. Reading from the top left I can name: an action camera fixed on a selfie stick or gimbal; a small wearable camera clipped to clothing; a pair of true-wireless earbuds in their blue charging case; a group of mobile phones, including an old keypad phone, a touchscreen smartphone and a portable music player (the white device with the circular control pad); a handheld gaming console with a controlle…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U4S2",
+     "question": "Work in pairs. Write the précis of the following paragraph and suggest a suitable title. Remember to use steps given above. After completing, share the précis with your partner. Trees give shade for the benefit of others, and while they themselves stand in the sun and endure the heat, they produce the fruit of which others profit. The character of good human is like that of trees. Sandalwood, the…",
+     "answer": "Title: Trees - The Model of Selfless Service Précis: Trees bear heat to give others shade and fruit. Good people resemble them, like sandalwood that yields more fragrance when rubbed and sugarcane that gives more juice when crushed. Praise or death hardly matters to such people, who never leave the right path. A life lived only for itself is purposeless."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U4S3",
+     "question": "Practise the following dialogue in groups of three. Three friends, Babar, Akmal and Zeeshan, were discussing about their future plan after completing intermediate. One dialogue has been left blank for each of the character. Each one should think of one more dialogue related to situation and say it; the others can agree or state another view point.",
+     "answer": "Model added turn for each character, to be spoken after the printed dialogue: Babar: In my opinion, we should also think about the cost. Medical and engineering both need long years of study and heavy fees, while a legal career needs years of reading before it pays. Speaking personally, I would rather choose a field where I can serve people and support my family at the same time. Akmal: I agree with Babar that cost matters, but I have the feeling that talent and hard work attract scholarships. …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U4S4",
+     "question": "Work in pairs. Look at the picture below and illustrate the use of prepositions of place and time and fill in the blanks. After completing, share your work with your partner.",
+     "answer": "Completed sentences (the filled prepositions are shown in brackets): No. | Completed sentence 1 | There is a doll on the sofa that was purchased on Monday last. [place: on; time: on] 2 | There is a ball on the table. It will be taken to play in half an hour. [place: on; time: in] 3 | There is a cat on the armchair. [place: on] 4 | There is an apple on the table. [place: on] 5 | There is a dog under the table. [place: under] 6 | There is an umbrella behind the sofa. [place: behind] 7 | There is …"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Civic Sense and Civic Activities",
+   "totalQuestions": 38,
+   "sections": [
+    {
+     "code": "U5S1",
+     "name": "Unit 5.1 — Reading Comprehension",
+     "count": 26
+    },
+    {
+     "code": "U5S2",
+     "name": "Unit 5.2 — Writing",
+     "count": 2
+    },
+    {
+     "code": "U5S3",
+     "name": "Unit 5.3 — Oral Communication",
+     "count": 3
+    },
+    {
+     "code": "U5S4",
+     "name": "Unit 5.4 — Grammar",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U5S1",
+     "question": "Pre-reading 1. Look at the pictures and quickly describe different activities.",
+     "answer": "Picture 1: A young man with a shoulder bag stands at an ATM (automated teller machine). He has inserted his card, is pressing the keys to enter his PIN and is about to collect the cash that the machine will dispense. He is doing his own banking - withdrawing money - without going to a clerk at a counter. Picture 2: The busy hall of a bank. A customer in a red shawl stands at the counter being served by a clerk behind the grille, while a small child in a red shirt holds on to her. A man in a gre…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U5S2",
+     "question": "Exercise 1. Work in pairs and write a letter to the National Book Foundation for provision of English Grammar books for your library. Follow the tips and format provided above. After completing, share your work with your partner.",
+     "answer": "14 August 20XX The Director, National Book Foundation, Islamabad. Subject: Request for the provision of English Grammar books for our college library Dear Sir, I am writing on behalf of the Students' Library Committee of Government Degree College, Latifabad, Hyderabad, to request the provision of English Grammar books for our library. Our library serves more than twelve hundred students of Classes XI and XII. At present we have only two copies of an old grammar book, and both are in poor condit…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U5S3",
+     "question": "Exercise 1. Work in groups of three and practise the following dialogue. You will have to practise the dialogue three times, each time taking the role of one another.",
+     "answer": "Model performance of the printed dialogue The three friends are planning a farewell party for their seniors. Their negotiation runs as follows: Bashir (proposal): 'I think we should arrange a farewell party for all our seniors.' Zamir (partial disagreement): 'I agree, but we have so many seniors and we have collected limited amount of money.' Kashif (reason): every year Class XI arranges a farewell, so it must be done. Bashir (proposal): invite all the seniors if the menu is kept limited. Zamir…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U5S4",
+     "question": "Exercise 1. Each of the following sentences has an error in the use of comparative or superlative adjectives. Work individually and identify the error, and write corrected sentences in your notebook.",
+     "answer": "1. My bed is more big than my desk. -> My bed is bigger than my desk. (Error: 'more big' doubles the comparison. A one-syllable adjective takes -er, not 'more'.) 2. Zaheer can run fast than me. -> Zaheer can run faster than I can. (Error: 'than' needs a comparative form, so 'fast' must become 'faster'.) 3. You are most generous than my brother. -> You are more generous than my brother. (Error: a superlative ('most generous') cannot be followed by 'than'; a two-syllable adjective with -ous forms…"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Respecting Self & Others",
+   "totalQuestions": 41,
+   "sections": [
+    {
+     "code": "U6S1",
+     "name": "Unit 6.1 — Reading Comprehension",
+     "count": 27
+    },
+    {
+     "code": "U6S2",
+     "name": "Unit 6.2 — Writing",
+     "count": 4
+    },
+    {
+     "code": "U6S3",
+     "name": "Unit 6.3 — Oral Communication",
+     "count": 4
+    },
+    {
+     "code": "U6S4",
+     "name": "Unit 6.4 — Grammar",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U6S1",
+     "question": "Think of an event occurred in your life that has positively impacted you and share it with the class.",
+     "answer": "One event that changed the way I work happened in Class IX. I had prepared for a physics test by memorising solved examples, and I failed it with 28 marks out of 75. Instead of hiding the paper I took it to my teacher and asked her where I had gone wrong. She made me solve two problems on the board every day for a month and explain every step aloud to the class. The first week was humiliating; by the fourth week it was easy. In the annual examination I scored 68. What stayed with me was not the…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U6S2",
+     "question": "Look at the following passages. First one is draft passage and the other is edited passage. Now, work in pairs and compare the draft and the edited passage and note down the difference. After you have completed, exchange your work with your partner. (Passage 1: the bats passage)",
+     "answer": "No. | Draft passage | Edited passage | Difference noted 1 | did you no | Did you know | 'did' is capitalised at the beginning of a question, and 'no' is corrected to 'know'. 2 | mammals. | mammals? | The full stop is replaced by a question mark, because the sentence asks a question. 3 | we no | We know | A new sentence begins with a capital 'We', and 'no' is corrected to 'know'. 4 | becaus | because | Spelling corrected. 5 | warm blooded | warm-blooded | A hyphen is added in the compound adject…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U6S3",
+     "question": "Work in groups of three. Follow the above guidelines and prepare a presentation on one of the following topics. You will then have to give a group presentation in front of the class. 1. The Importance of Female Education",
+     "answer": "Speaker 1: Good morning, respected teacher and dear class fellows. I am Ayesha from grade XI, and I am speaking first for our group. My presentation will be in three parts. In the first part I will explain why female education matters, in the second my group fellows will give the evidence from Pakistan, and finally we will sum up with what students our age can do. Today's topic is the importance of female education. Speaker 2: Let me turn to the first part. An educated woman earns, saves and de…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U6S4",
+     "question": "Work individually and make at least three sentences of each kind of adverb. After you have made the sentences, share your work with your class fellows.",
+     "answer": "1. Adverb of manner (a) She sang the national anthem sweetly. (b) The driver turned the bus carefully at the corner. (c) The carpenter finished the door skilfully. 2. Adverb of frequency (a) I always brush my teeth before going to bed. (b) He rarely misses a cricket match. (c) We usually walk to school together. 3. Adverb of degree (a) The soup is very hot today. (b) She was extremely tired after the match. (c) He almost missed the last train. 4. Adverb of time (a) We will meet the principal to…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Self-Grooming",
+   "totalQuestions": 40,
+   "sections": [
+    {
+     "code": "U7S1",
+     "name": "Unit 7.1 — Reading Comprehension",
+     "count": 30
+    },
+    {
+     "code": "U7S2",
+     "name": "Unit 7.2 — Writing",
+     "count": 3
+    },
+    {
+     "code": "U7S3",
+     "name": "Unit 7.3 — Oral Communication",
+     "count": 2
+    },
+    {
+     "code": "U7S4",
+     "name": "Unit 7.4 — Grammar",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U7S1",
+     "question": "Why do you attend school, college or institution?",
+     "answer": "I attend school for several reasons that reinforce one another. The first is learning itself: school gives me the knowledge and skills - reading, writing, arithmetic, science, a second language - that I could not pick up reliably on my own. The second is discipline: fixed timings, deadlines and examinations teach me to finish work even when I do not feel like it. The third is company: in class I meet people from different backgrounds and learn to argue, cooperate and make friends. The fourth is…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U7S2",
+     "question": "Work in pairs and analyse the following sample formal email. Identify the sections of email and the formal tone used in the email. After completing, share your work with your partner for feedback. (Sample email: To: principal@abc.edu.pk; CC: inchargestudentsaffairs@abc.edu.pk; BCC: classteacher.gradeXI@abc.edu.pk; Subject: Request for calling the meeting of teachers.)",
+     "answer": "1. Address block. 'To: principal@abc.edu.pk' names the principal, the person who alone can grant the request. 'CC: inchargestudentsaffairs@abc.edu.pk' keeps the in-charge of students' affairs informed without asking him to act. 'BCC: classteacher.gradeXI@abc.edu.pk' sends a blind copy to the class teacher, whose address is therefore hidden from the other recipients. 2. Subject line. 'Request for calling the meeting of teachers.' It is a concise phrase rather than a sentence, and it names both t…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U7S3",
+     "question": "Now, work in pairs and prepare a presentation on anyone of the following topics. Remember to follow aspects of an effective delivery of presentation given in the table. (Topic 1: Importance of Education in our Society)",
+     "answer": "Slide 1 - Title: 'The Importance of Education in Our Society'. Greeting: 'Good morning. My name is ____ and this is my partner ____. In the next five minutes we will show you that education is not a private benefit but a public necessity.' Slide 2 - Main idea (stated in one sentence): Education is the cheapest and most reliable way for a society to become healthier, wealthier and more peaceful. Slide 3 - Supporting point 1, the individual: literacy and numeracy let a person read a medicine labe…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U7S4",
+     "question": "Work in pairs and identify the types of following sentences by structure. After completing, share your work with your partner. (1 I had a beautiful plant by my window but it died since I forgot to water it regularly. 2 With lightning speed, the pilot turned the plane and saved the passengers. 3 My favourite novel, which I have read many times, depicts an epic battle between good and evil. 4 To Sa…",
+     "answer": "No. | Sentence | Type | Reason 1 | I had a beautiful plant by my window but it died since I forgot to water it regularly. | Compound-complex (compound in the book's three-type scheme) | Two independent clauses - 'I had a beautiful plant by my window' and 'it died' - are joined by the coordinating conjunction 'but', and the second contains the dependent clause 'since I forgot to water it regularly'. 2 | With lightning speed, the pilot turned the plane and saved the passengers. | Simple | One sub…"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Places of Historical / Cultural Importance",
+   "totalQuestions": 45,
+   "sections": [
+    {
+     "code": "U8S1",
+     "name": "Unit 8.1 — Reading Comprehension",
+     "count": 26
+    },
+    {
+     "code": "U8S2",
+     "name": "Unit 8.2 — Writing",
+     "count": 2
+    },
+    {
+     "code": "U8S3",
+     "name": "Unit 8.3 — Oral Communication",
+     "count": 5
+    },
+    {
+     "code": "U8S4",
+     "name": "Unit 8.4 — Grammar",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U8S1",
+     "question": "1. Which country you would like to visit and why?",
+     "answer": "I would like to visit Turkey. Turkey is the country where the East and the West meet: in Istanbul alone a visitor can see the Blue Mosque, Hagia Sophia, the Topkapi Palace and the Bosphorus, the strait that separates Asia from Europe. I am equally attracted by the Turkish countryside – the rock valleys of Cappadocia and the white terraces of Pamukkale – and by the warmth and hospitality of the Turkish people, which the reading text itself brings out when Ali says that the Turkish people were ‘s…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U8S2",
+     "question": "Exercise 1: Work individually and write an informal report on ‘Celebration of Independence Day on 14th August at your college’. Follow the guidelines given above. Once you have completed, edit your work for correct spellings, grammar, and punctuations.",
+     "answer": "INDEPENDENCE DAY CELEBRATED AT OUR COLLEGE (Reported by Ayesha Khan, Class XI-B, 15 August) The 14th of August was celebrated with great enthusiasm in the premises of our college. The ceremony began at 8:00 a.m. on the college ground, where the national flag was hoisted by the Principal, who was the chief guest of the day. All the students, the teaching staff and a large number of parents were present on the occasion. After the flag-hoisting, the national anthem was sung by the students' choir,…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U8S3",
+     "question": "Exercise 1: Now, work individually and prepare a presentation on any of the following topics. Follow the evaluative elements of delivering presentation as it will be evaluated. (i) Tourism and its Impacts",
+     "answer": "PRESENTATION PLAN: ‘TOURISM AND ITS IMPACTS’ Opening (clarity, 30 seconds): ‘Good morning, respected teacher and fellow students. My topic is tourism and its impacts, and my purpose is to show that tourism is a powerful engine of income, but only when it is managed carefully. I shall deal with three points: economic gains, social and cultural effects, and environmental costs, and I shall close with one suggestion.’ Point 1 – Economic gains (sufficiency): tourism earns foreign exchange, creates …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U8S4",
+     "question": "Exercise 1: A conversation between Raza and Ali is given below in direct speech. Orally discuss the conversation in the class. (Raza: What are you doing here, Ali? I haven't seen you since June. Ali: I've just come back from my holiday in Turkey. Raza: Did you enjoy it? Ali: I love Turkey. And the Turkish people were so friendly and hospitable. Raza: Did you visit Istanbul? Ali: It was my first t…",
+     "answer": "Model oral discussion – the conversation reported in indirect speech: Raza asked Ali what he was doing there and said that he had not seen him since June. Ali replied that he had just come back from his holiday in Turkey. Raza asked him whether he had enjoyed it. Ali said that he loved Turkey and that the Turkish people had been very friendly and hospitable. Raza then asked whether he had visited Istanbul. Ali answered that it had been his first trip and added that he could show him some pictur…"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Choosing Career",
+   "totalQuestions": 55,
+   "sections": [
+    {
+     "code": "U9S1",
+     "name": "Unit 9.1 — Reading Comprehension",
+     "count": 30
+    },
+    {
+     "code": "U9S2",
+     "name": "Unit 9.2 — Writing",
+     "count": 3
+    },
+    {
+     "code": "U9S3",
+     "name": "Unit 9.3 — Oral Communication",
+     "count": 14
+    },
+    {
+     "code": "U9S4",
+     "name": "Unit 9.4 — Grammar",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U9S1",
+     "question": "What comes to your mind after seeing the above pictures?",
+     "answer": "The pictures bring to mind the enormous variety of work that people do. Every figure is dressed for a different job - a carpenter with a plank of wood, a doctor in a white coat, a farmer with a pitchfork, a pilot in uniform, a musician with a guitar - and each one is doing something useful for society. The first thought that comes to my mind is that no single occupation is more important than another, because the carpenter's table, the farmer's wheat and the doctor's medicine are all needed by …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U9S2",
+     "question": "Look at the advertisement and identify its components.",
+     "answer": "No. | Component | How it appears in the advertisement 1 | Job title | The post is announced in bold at the very top of the notice, under the company's name and logo: the advertisement is for the position of 'Head of Operations'. 2 | Job location | The place of posting (the company's head office/city) is stated with the company's name and address in the heading of the notice, above the duties. 3 | Duties and responsibilities | A bulleted block headed 'Duties and Responsibilities' lists what the …"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U9S3",
+     "question": "Work in pairs and practice the following dialogues. First, one of you should take the role of the interviewer and the other that of interviewee. Then, reverse the roles and practice again.",
+     "answer": "Full dialogue for practice: Interviewer: Tell me briefly about yourself? Interviewee: I have spent the last six years developing my skills as a customer service manager for OGDCL, where I have won several performance awards and been promoted twice. I love managing teams and solving customer problems and am looking for a new role that will challenge me. Interviewer: What are your strengths? Interviewee: I am highly motivated, enthusiastic and work well in team. I also handle pressure smartly whi…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U9S4",
+     "question": "The following paragraph is on 'Unsustainable Environment'. Work in group of three. Each group is required to write a paragraph proposing solutions to this issue. After completing, exchange your paragraphs to the other group.",
+     "answer": "The paragraph tells us that fish is one of Pakistan's favourite foods and that the average person eats about 16 kg of fish a year, but that many kinds of fish in the river are disappearing because people and poachers catch too many of them; environmentalists say that 90 per cent of the biggest fish are already gone from the River Indus, and that if we catch too many big fish now there will be no baby fish in the future. The present way of fishing is therefore not sustainable. If the government …"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Practicing Positive Work Ethics",
+   "totalQuestions": 39,
+   "sections": [
+    {
+     "code": "U10S1",
+     "name": "Unit 10.1 — Reading Comprehension",
+     "count": 24
+    },
+    {
+     "code": "U10S2",
+     "name": "Unit 10.2 — Writing",
+     "count": 6
+    },
+    {
+     "code": "U10S3",
+     "name": "Unit 10.3 — Oral Communication",
+     "count": 3
+    },
+    {
+     "code": "U10S4",
+     "name": "Unit 10.4 — Grammar",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "U10S1",
+     "question": "What comes in your mind after reading following quotations given in the bubbles? (1) \"Patience accomplishes its object, while hurry speeds to its ruin.\" (Saadi) (2) \"Desires make slaves out of kings and patience makes kings out of slaves.\" (Al-Ghazali) (3) \"Yesterday, I was clever, so I wanted to change the world. Today, I am wise, so I am changing myself.\" (Rumi) (4) \"Independence is of more val…",
+     "answer": "1. Saadi, \"Patience accomplishes its object, while hurry speeds to its ruin\": The quotation reminds me that worthwhile things take time. Patience is not idleness; it is steady, purposeful effort, while haste makes us take wrong decisions and spoil our own work. 2. Al-Ghazali, \"Desires make slaves out of kings and patience makes kings out of slaves\": Real freedom lies in controlling our wants. A person ruled by his desires is a slave even if he is rich and powerful, while a patient person who ma…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U10S2",
+     "question": "Exercise 1: Write at least two sentences about each of the following topics in your notebook. Then, exchange your notebooks with your classmates to proofread. After you have completed, exchange your notebook with any of your class mates. Read each other's work and give feedback. Make changes in your work if needed. (Write what you say about……) 1. Getting education is ________",
+     "answer": "Getting education is the most valuable investment a person can make in himself. It is not only about memorising facts for examinations; it trains the mind to think clearly, to question what is wrong and to choose wisely. An educated person can earn an honourable living, support his family and serve society, and he can stand on his own feet with dignity. In short, education gives us both knowledge and the character needed to use it well."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U10S3",
+     "question": "Exercise 1: Look at the following sets of conversations and identify active listener and the one who responds properly. Set A — Ahmed: \"I'm just really stressed about work at the moment.\" Kinza: \"Me too, you wouldn't believe what one of my co-workers did yesterday.\" Ahmed: \"And it's hard for me to pay enough attention to the kids when I have this much on my plate and just want to relax when I get…",
+     "answer": "Set B shows the active listener and the person who responds properly, and that person is Kinza. In Set B Kinza pays attention to Ahmed's words, asks a clarifying question (\"Why is it more stressful than usual right now?\"), lets him finish his explanation, gives feedback that shows she has understood (\"you shouldn't be doing someone else's job as well as your own\") and offers a practical, respectful suggestion about speaking to his boss. In Set A Kinza is not an active listener: she turns the ta…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "U10S4",
+     "question": "Exercise 1: Given below is a sample of brief synopsis of a research report. It is written in active voice. Work in pairs and change the following from active voice into passive voice. After you have completed, share your work with your partner. \"In this research, I administered a research survey. I created a compelling sample of 100 scientists. I invited them to participate in the survey by sendi…",
+     "answer": "Passive version: \"In this research, a research survey was administered by me. A compelling sample of 100 scientists was created by me. They were invited by me to participate in the survey by being sent an invitation through emails. E-mail addresses were received by me from different research centres of the country.\" Notes: (i) the object of each active sentence becomes the subject; (ii) the subject 'I' becomes 'me' after 'by'; (iii) simple past 'administered/created/invited/received' becomes 'w…"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Section B: Poetry",
+   "totalQuestions": 298,
+   "sections": [
+    {
+     "code": "P0S1",
+     "name": "Elements of Poetry",
+     "count": 32
+    },
+    {
+     "code": "P1S1",
+     "name": "Poem 1 — The Character of a Happy Life",
+     "count": 35
+    },
+    {
+     "code": "P2S1",
+     "name": "Poem 2 — Don't Quit",
+     "count": 28
+    },
+    {
+     "code": "P3S1",
+     "name": "Poem 3 — Ozymandias",
+     "count": 24
+    },
+    {
+     "code": "P4S1",
+     "name": "Poem 4 — Good Timber",
+     "count": 25
+    },
+    {
+     "code": "P5S1",
+     "name": "Poem 5 — Lucy Gray",
+     "count": 47
+    },
+    {
+     "code": "P6S1",
+     "name": "Poem 6 — The Abbot of Canterbury",
+     "count": 66
+    },
+    {
+     "code": "P7S1",
+     "name": "Poem 7 — Surr Khahori",
+     "count": 41
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "P0S1",
+     "question": "Recite any of your favourite poems in Sindhi, Urdu or English.",
+     "answer": "I would recite Allama Iqbal's well-known Urdu poem 'Lab pe aati hai dua ban ke tamanna meri'. I choose it because it is short, its rhymes fall easily on the tongue ('tamanna meri' / 'zindagi shama ki surat ho khudaya meri'), and its prayer for a life of light and service says in eight lines what the whole of Section B says about living well. My recitation would follow the poem's own movement: the first two lines softly, as a child speaking to God; the middle lines, which ask for love of the cou…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "P1S1",
+     "question": "What is happiness according to you?",
+     "answer": "Happiness, to me, is not a mood that arrives but a way of standing in my own life. It is the feeling of being at peace with what I have done - the evening after an examination I prepared for honestly, when I can close my books without shame. It is also being needed: my mother asking me to read a letter to her, my friend telephoning because something has gone wrong. And it is a certain lightness in ordinary things - tea on a cold morning, rain that arrives after a hot day, a joke that makes us a…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "P2S1",
+     "question": "Read about the following famous personalities who turned their failures into success.",
+     "answer": "The three boxes tell one story three times. Abraham Lincoln failed in business three times and lost seven campaigns before he became President of the United States. Albert Einstein was expelled from school and described by his teachers as 'mentally slow', yet became the greatest scientist of his age. J.K. Rowling's 'Harry Potter' was rejected by twelve publishing houses before it became the world's number one best-selling book. In each case the failure was real, public and repeated - not a smal…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "P3S1",
+     "question": "Read the following quote and guess the theme of the poem: \"Graveyards are full of the people who thought themselves indispensable\"",
+     "answer": "The quote suggests that no one is indispensable: the people who believed the world could not go on without them are lying in graveyards like everybody else, and the world has gone on. From this I guess that the poem will be about the vanity of human pride and the shortness of power and fame. The theme is likely to be that greatness, wealth and authority are temporary, that monuments cannot preserve a name, and that time and nature finally level every human boast. The poem is 'Ozymandias', and t…"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Section C: Play — A Visit to a Small Planet",
+   "totalQuestions": 58,
+   "sections": [
+    {
+     "code": "C1S1",
+     "name": "Play — Exercises 1–11",
+     "count": 58
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "C1S1",
+     "question": "Work in pairs and scan the text to write the synonym of the following words contextually. Use them in sentences. After completing, share your work with your partner. (Table columns: No, Word, Contextual meaning, Sentence. Words: 1. impromptu, 2. lunatic, 3. blazing, 4. giddy, 5. reconnoitring, 6. disposition, 7. primitive, 8. seethe, 9. unctuous, 10. fidgets, 11. sordid, 12. resonant)",
+     "answer": "No. 1 | impromptu | unplanned, done on the spur of the moment | Kreton admits that 'this visit was all rather impromptu' - he had made no plan to land in the Speldings' garden. No. 2 | lunatic | mad, insane, wildly foolish (person) | Spelding tells the nation that the 'spaceship' is only the fancy of 'certain lunatic elements'. No. 3 | blazing | burning fiercely, extremely hot | Ellen argues that the object cannot be a meteor, because 'meteors are blazing hot', while this one is cold. No. 4 | g…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

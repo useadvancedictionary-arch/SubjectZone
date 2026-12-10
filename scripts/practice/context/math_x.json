@@ -1,0 +1,751 @@
+{
+ "subjectId": "math_x",
+ "grade": "class_x",
+ "subject": "Mathematics",
+ "dataFile": "/data/class_x_math.json",
+ "totalChapters": 14,
+ "totalQuestionsSolved": 832,
+ "chapters": [
+  {
+   "number": 17,
+   "title": "Sets and Functions",
+   "totalQuestions": 116,
+   "sections": [
+    {
+     "code": "EX17.1",
+     "name": "Exercise 17.1",
+     "count": 26
+    },
+    {
+     "code": "EX17.2",
+     "name": "Exercise 17.2",
+     "count": 32
+    },
+    {
+     "code": "EX17.3",
+     "name": "Exercise 17.3",
+     "count": 18
+    },
+    {
+     "code": "REV17",
+     "name": "Review Exercise 17",
+     "count": 40
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX17.1",
+     "question": "Write the set A = Set of all integers between &minus;3 and 3 in tabular form.",
+     "answer": "A = {&minus;2, &minus;1, 0, 1, 2}"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX17.2",
+     "question": "Classify {1,2,3,5,7} and {4,6,8,9,10} as disjoint, overlapping, exhaustive, or cells.",
+     "answer": "Disjoint, Exhaustive, Cells (assuming U = {1,2,...,10})"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX17.3",
+     "question": "Verify commutative property of union for A = {a,b,c,d,e} and B = {a,e,i,o,u}.",
+     "answer": "A &cup; B = B &cup; A = {a, b, c, d, e, i, o, u}"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REV17",
+     "question": "Which one is subset of N? (a) Z (b) Q (c) E (d) P",
+     "answer": "(d) P"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Variations",
+   "totalQuestions": 109,
+   "sections": [
+    {
+     "code": "EX18.1",
+     "name": "Exercise 18.1",
+     "count": 19
+    },
+    {
+     "code": "EX18.2",
+     "name": "Exercise 18.2",
+     "count": 16
+    },
+    {
+     "code": "EX18.3",
+     "name": "Exercise 18.3",
+     "count": 16
+    },
+    {
+     "code": "EX18.4",
+     "name": "Exercise 18.4",
+     "count": 11
+    },
+    {
+     "code": "EX18.5",
+     "name": "Exercise 18.5",
+     "count": 9
+    },
+    {
+     "code": "EX18.6",
+     "name": "Exercise 18.6",
+     "count": 8
+    },
+    {
+     "code": "EX18.7",
+     "name": "Exercise 18.7",
+     "count": 5
+    },
+    {
+     "code": "REV18",
+     "name": "Review Exercise 18",
+     "count": 25
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX18.1",
+     "question": "Find the ratio: 70 kg and 28 kg.",
+     "answer": "5 : 2"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18.2",
+     "question": "If y varies directly as x, and y = 10 when x = 3, find y in terms of x.",
+     "answer": "y = (10/3)x"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18.3",
+     "question": "Find the third proportional to 6, 18 and 54.",
+     "answer": "18"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18.4",
+     "question": "If x : y = z : w, prove: (4x + 3y)/(4x &minus; 3y) = (4z + 3w)/(4z &minus; 3w).",
+     "answer": "Proved (LHS = RHS = (4k + 3)/(4k &minus; 3))"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Matrices and Determinants",
+   "totalQuestions": 102,
+   "sections": [
+    {
+     "code": "EX19.1",
+     "name": "Exercise 19.1",
+     "count": 43
+    },
+    {
+     "code": "EX19.2",
+     "name": "Exercise 19.2",
+     "count": 26
+    },
+    {
+     "code": "REV19",
+     "name": "Review Exercise 19",
+     "count": 33
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX19.1",
+     "question": "Specify the type of the matrix [2, &minus;1; 3, 0].",
+     "answer": "Square matrix (2&times;2, equal rows and columns)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX19.2",
+     "question": "Evaluate |&minus;5, &minus;3; 3, &minus;4|.",
+     "answer": "29"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REV19",
+     "question": "If m = n, then matrix is called ______ matrix.",
+     "answer": "(c) Square"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Theory of Quadratic Equations",
+   "totalQuestions": 131,
+   "sections": [
+    {
+     "code": "EX20.1",
+     "name": "Exercise 20.1",
+     "count": 24
+    },
+    {
+     "code": "EX20.2",
+     "name": "Exercise 20.2",
+     "count": 13
+    },
+    {
+     "code": "EX20.3",
+     "name": "Exercise 20.3",
+     "count": 14
+    },
+    {
+     "code": "EX20.4",
+     "name": "Exercise 20.4",
+     "count": 11
+    },
+    {
+     "code": "EX20.5",
+     "name": "Exercise 20.5",
+     "count": 17
+    },
+    {
+     "code": "EX20.6",
+     "name": "Exercise 20.6",
+     "count": 9
+    },
+    {
+     "code": "EX20.7",
+     "name": "Exercise 20.7",
+     "count": 15
+    },
+    {
+     "code": "REV20",
+     "name": "Review Exercise 20",
+     "count": 28
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX20.1",
+     "question": "Discuss the nature of the roots of x&sup2; &minus; 5x + 6 = 0.",
+     "answer": "Real, rational and unequal."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX20.2",
+     "question": "Find the cube roots of unity.",
+     "answer": "1, &omega; = (&minus;1+i&radic;3)/2, &omega;&sup2; = (&minus;1&minus;i&radic;3)/2"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX20.3",
+     "question": "Without solving, find the sum and product of the roots of x&sup2; &minus; x &minus; 1 = 0.",
+     "answer": "Sum = 1, Product = &minus;1"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX20.4",
+     "question": "Express (&alpha;&minus;&beta;)&sup2; in terms of &alpha;+&beta; and &alpha;&beta;.",
+     "answer": "(&alpha;+&beta;)&sup2; &minus; 4&alpha;&beta;"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Partial Fractions",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX21.1",
+     "name": "Exercise 21.1",
+     "count": 7
+    },
+    {
+     "code": "EX21.2",
+     "name": "Exercise 21.2",
+     "count": 5
+    },
+    {
+     "code": "EX21.3",
+     "name": "Exercise 21.3",
+     "count": 5
+    },
+    {
+     "code": "EX21.4",
+     "name": "Exercise 21.4",
+     "count": 5
+    },
+    {
+     "code": "REV21",
+     "name": "Review Exercise 21",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX21.1",
+     "question": "Resolve 12/(x&sup2;&minus;9) into partial fractions.",
+     "answer": "2/(x&minus;3) &minus; 2/(x+3)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX21.2",
+     "question": "Resolve (4x&minus;3)/(x+1)&sup2; into partial fractions.",
+     "answer": "4/(x+1) &minus; 7/(x+1)&sup2;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX21.3",
+     "question": "Resolve (x&sup2;&minus;x&minus;13)/((x&sup2;+7)(x&minus;2)) into partial fractions.",
+     "answer": "(2x+3)/(x&sup2;+7) &minus; 1/(x&minus;2)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX21.4",
+     "question": "Resolve x&sup2;/((x&sup2;+1)&sup2;(1&minus;x)) into partial fractions.",
+     "answer": "(x+1)/(4(x&sup2;+1)) &minus; (x+1)/(2(x&sup2;+1)&sup2;) + 1/(4(1&minus;x))"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Basic Statistics",
+   "totalQuestions": 69,
+   "sections": [
+    {
+     "code": "EX22.1",
+     "name": "Exercise 22.1",
+     "count": 20
+    },
+    {
+     "code": "EX22.2",
+     "name": "Exercise 22.2",
+     "count": 4
+    },
+    {
+     "code": "EX22.3",
+     "name": "Exercise 22.3",
+     "count": 16
+    },
+    {
+     "code": "EX22.4",
+     "name": "Exercise 22.4",
+     "count": 13
+    },
+    {
+     "code": "EX22.5",
+     "name": "Exercise 22.5",
+     "count": 6
+    },
+    {
+     "code": "REV22",
+     "name": "Review Exercise 22",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX22.1",
+     "question": "Identify type of data (discrete/continuous/nominal/ordinal) and total number of observations: Number of visitors in a shopping mall per day for 30 days.",
+     "answer": "Discrete; n = 30"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22.2",
+     "question": "Obtain percentage histogram, frequency polygon, cumulative frequency table and ogive for the following data. Marks of Students: 1, 2, 3, 4, 5; Number of Students: 2, 5, 4, 3, 1.",
+     "answer": "Percentage frequencies: 13.33%, 33.33%, 26.67%, 20%, 6.67%. Cumulative frequencies: 2, 7, 11, 14, 15. n = 15."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22.3",
+     "question": "Find A.M., G.M., H.M., median and mode (wherever possible) for: 3.2, 6, 10, 12, 12, &minus;20, 25, 28, 30.8",
+     "answer": "A.M. &asymp; 11.89, G.M.: not possible, H.M.: not possible, Median = 12, Mode = 12"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22.4",
+     "question": "If W = {148, 145, 160, 157, 156, 160, 160, 165}, show that the sum of all deviations of W about its A.M. is zero.",
+     "answer": "Sum of deviations = 0"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Pythagoras' Theorem",
+   "totalQuestions": 30,
+   "sections": [
+    {
+     "code": "EX23.1",
+     "name": "Exercise 23.1",
+     "count": 18
+    },
+    {
+     "code": "REV23",
+     "name": "Review Exercise 23",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX23.1",
+     "question": "Following are the length of sides of triangle, verify that the triangle is right triangle. a=16, b=30, c=34",
+     "answer": "The triangle is a right triangle."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REV23",
+     "question": "Encircle the correct option: Diagonal of a rectangle measures 6.5cm. If its width is 2.5cm, its length is (a) 9cm (b) 4cm (c) 6cm (d) 3cm",
+     "answer": "(c) 6cm"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Ratio and Proportion",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "EX24.1",
+     "name": "Exercise 24.1",
+     "count": 5
+    },
+    {
+     "code": "EX24.2",
+     "name": "Exercise 24.2",
+     "count": 6
+    },
+    {
+     "code": "REX24",
+     "name": "Review Exercise 24",
+     "count": 12
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX24.1",
+     "question": "In &Delta;ABC, DE &parallel; AB. Find mCE if mBD = 6 cm, mDC = 12 cm and mAE = 5 cm.",
+     "answer": "mCE = 10 cm"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX24.2",
+     "question": "In the adjacent figure, AD is the bisector of &angle;A of &Delta;ABC. Find the value of x if mAB = x + 9, mAC = 11 &minus; x, mCD = 2x + 3, mBD = 3x + 2. Also specify the type of triangle.",
+     "answer": "x = 1; &Delta;ABC is an isosceles triangle"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REX24",
+     "question": "Encircle the correct option: In a proportion, the product of means is equal to ___ of extremes. (a) sum (b) difference (c) quotient (d) product",
+     "answer": "(d) product"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Chords of a Circle",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX25.1",
+     "name": "Exercise 25.1",
+     "count": 5
+    },
+    {
+     "code": "EX25.2",
+     "name": "Exercise 25.2",
+     "count": 6
+    },
+    {
+     "code": "EX25.3",
+     "name": "Exercise 25.3",
+     "count": 14
+    },
+    {
+     "code": "REX25",
+     "name": "Review Exercise 25",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX25.1",
+     "question": "Can a circle pass through three collinear points? Explain with reason.",
+     "answer": "No, a circle cannot pass through three collinear points."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX25.2",
+     "question": "Show that the diameters of a circle bisect each other.",
+     "answer": "All diameters of a circle pass through the centre and are bisected by it."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX25.3",
+     "question": "Prove that two congruent chords of two congruent circles are equidistant from their centres.",
+     "answer": "Two congruent chords of congruent circles are equidistant from their respective centres."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REX25",
+     "question": "Encircle the correct option: All circles are always ___. (a) congruent (b) similar (c) tangent (d) none of these",
+     "answer": "(b) similar"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Tangents of a Circle",
+   "totalQuestions": 44,
+   "sections": [
+    {
+     "code": "EX26.1",
+     "name": "Exercise 26.1",
+     "count": 6
+    },
+    {
+     "code": "EX26.2",
+     "name": "Exercise 26.2",
+     "count": 19
+    },
+    {
+     "code": "EX26.3",
+     "name": "Exercise 26.3",
+     "count": 8
+    },
+    {
+     "code": "REX26",
+     "name": "Review Exercise 26",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX26.1",
+     "question": "If the tangent at point A on a circle makes an angle of 90&deg; with radius OA, find the angle between the tangent and a chord AB through A, where the chord makes an angle of 30&deg; with the radius OA.",
+     "answer": "Angle between tangent and chord = 60&deg;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX26.2",
+     "question": "Find x in figure (a): Two tangents from external point P to a circle. One tangent = 5 cm, the other = x.",
+     "answer": "x = 5 cm"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX26.3",
+     "question": "If the length of the segment joining the centres of two circles is equal to the sum of their radii, show that the circles touch externally.",
+     "answer": "The circles touch externally. (Proved)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REX26",
+     "question": "Encircle the correct option: If a point is outside the circle, then from this point we can draw ___ tangent(s) to the circle. (a) one (b) two (c) three (d) none",
+     "answer": "(b) two"
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Chords and Arcs",
+   "totalQuestions": 16,
+   "sections": [
+    {
+     "code": "EX27_1",
+     "name": "Exercise 27.1",
+     "count": 6
+    },
+    {
+     "code": "REX27",
+     "name": "Review Exercise 27",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX27_1",
+     "question": "Prove that equal chords of a circle subtend equal angles at the centre.",
+     "answer": "Equal chords subtend equal angles at the centre. (Proved)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REX27",
+     "question": "Encircle the correct option: If two chords of a circle are equal, then they subtend ___ at the centre. (a) equal angles (b) unequal angles (c) supplementary angles (d) complementary angles",
+     "answer": "(a) equal angles"
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Angle in a Segment of a Circle",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX28_1",
+     "name": "Exercise 28.1",
+     "count": 5
+    },
+    {
+     "code": "EX28_2",
+     "name": "Exercise 28.2",
+     "count": 5
+    },
+    {
+     "code": "REX28",
+     "name": "Review Exercise 28",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX28_1",
+     "question": "Prove that the angle in a semicircle is a right angle.",
+     "answer": "The angle in a semicircle is a right angle (90&deg;)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX28_2",
+     "question": "In the given figure, find the value of x, where &angle;AOB = 100&deg; and x is the angle subtended by arc AB at point C on the major arc.",
+     "answer": "x = 50&deg;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "REX28",
+     "question": "Encircle the correct option: The angle in a semicircle is ___. (a) 60&deg; (b) 90&deg; (c) 120&deg; (d) 180&deg;",
+     "answer": "(b) 90&deg;"
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "title": "Practical Geometry-Circles",
+   "totalQuestions": 49,
+   "sections": [
+    {
+     "code": "EX29.1",
+     "name": "Exercise 29.1",
+     "count": 5
+    },
+    {
+     "code": "EX29.2",
+     "name": "Exercise 29.2",
+     "count": 8
+    },
+    {
+     "code": "EX29.3",
+     "name": "Exercise 29.3",
+     "count": 5
+    },
+    {
+     "code": "EX29.4",
+     "name": "Exercise 29.4",
+     "count": 6
+    },
+    {
+     "code": "EX29.5",
+     "name": "Exercise 29.5",
+     "count": 5
+    },
+    {
+     "code": "REX29",
+     "name": "Review Exercise 29",
+     "count": 20
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX29.1",
+     "question": "Locate the centre of a given circle.",
+     "answer": "The centre is found at the intersection of perpendicular bisectors of any two chords."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX29.2",
+     "question": "Circumscribe a circle about a triangle with AB = 6cm, BC = 5cm, AC = 7cm.",
+     "answer": "The circumscribed circle (circumcircle) is drawn with the circumcentre as centre and the circumradius as radius."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX29.3",
+     "question": "Draw a tangent to an arc without its centre, where P is the middle point of the arc.",
+     "answer": "The tangent at P is perpendicular to the radius at P."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX29.4",
+     "question": "Draw two tangents to a circle of radius 3cm which meet at an angle of 60&deg;.",
+     "answer": "Two tangents from an external point meeting at 60&deg; are constructed."
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "title": "Introduction to Trigonometry",
+   "totalQuestions": 55,
+   "sections": [
+    {
+     "code": "EX30.1",
+     "name": "Exercise 30.1",
+     "count": 6
+    },
+    {
+     "code": "EX30.2",
+     "name": "Exercise 30.2",
+     "count": 3
+    },
+    {
+     "code": "EX30.3",
+     "name": "Exercise 30.3",
+     "count": 7
+    },
+    {
+     "code": "EX30.4",
+     "name": "Exercise 30.4",
+     "count": 15
+    },
+    {
+     "code": "EX30.5",
+     "name": "Exercise 30.5",
+     "count": 5
+    },
+    {
+     "code": "REX30",
+     "name": "Review Exercise 30",
+     "count": 19
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX30.1",
+     "question": "Convert 120&deg; to radians.",
+     "answer": "2&pi;/3 radians"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX30.2",
+     "question": "Find the length of an arc of a circle of radius 5 cm subtending an angle of 2&pi;/5 at the centre.",
+     "answer": "l = 2&pi; cm"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX30.3",
+     "question": "Find the six trigonometric ratios for the angle &theta; in standard position whose terminal side passes through the point P(6, 8).",
+     "answer": "sin &theta; = 4/5, cos &theta; = 3/5, tan &theta; = 4/3, csc &theta; = 5/4, sec &theta; = 5/3, cot &theta; = 3/4"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX30.4",
+     "question": "Prove that: sin&sup2;&theta; + cos&sup2;&theta; = 1",
+     "answer": "Proof: By Pythagorean identity"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

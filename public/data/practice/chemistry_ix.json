@@ -1,0 +1,174 @@
+{
+  "subjectId": "chemistry_ix",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "A sample of glucose has a mass of 90 g. Given that its molecular formula is C6H12O6, how many moles of glucose does the sample contain?",
+      "options": [
+        "1.0 mol",
+        "0.25 mol",
+        "0.5 mol",
+        "2.0 mol"
+      ],
+      "correctAnswer": "(c) 0.5 mol",
+      "answer": "Molar mass of glucose = 6(12) + 12(1) + 6(16) = 72 + 12 + 96 = 180 g/mol. Number of moles = mass in grams / molar mass = 90 / 180 = 0.5 mol. So 90 g of glucose is exactly half a mole of the compound.",
+      "explanation": "Tests converting a mass into moles using the molar mass obtained from the molecular formula; a common mistake is to divide by the number of atoms in the formula instead of by 180."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "An atom of sodium has atomic number 11 and mass number 23. What are the numbers of protons, neutrons and electrons in the neutral atom?",
+      "options": [
+        "11 protons, 23 neutrons, 11 electrons",
+        "11 protons, 12 neutrons, 11 electrons",
+        "23 protons, 12 neutrons, 23 electrons",
+        "12 protons, 11 neutrons, 12 electrons"
+      ],
+      "correctAnswer": "(b) 11 protons, 12 neutrons, 11 electrons",
+      "answer": "For a neutral atom, the number of protons equals the atomic number, so there are 11 protons, and the number of electrons equals the number of protons, so there are 11 electrons. Neutrons = mass number - atomic number = 23 - 11 = 12. The atom therefore contains 11 protons, 12 neutrons and 11 electrons.",
+      "explanation": "Tests the relation neutrons = mass number - atomic number; a common mistake is to read the mass number 23 as the number of protons."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "An element has the electronic configuration 2, 8, 6. In which group and period of the periodic table is this element placed?",
+      "options": [
+        "Group IVA, Period 3",
+        "Group VIA, Period 2",
+        "Group VIIIA, Period 3",
+        "Group VIA, Period 3"
+      ],
+      "correctAnswer": "(d) Group VIA, Period 3",
+      "answer": "The configuration 2, 8, 6 shows three occupied shells, so the element lies in Period 3. The valence shell contains 6 electrons, which places the element in Group VIA; it is sulphur (Z = 16). This matches the chart of elements 11 to 16, where S(16) is listed as Group VIA, Period 3, a non-metal with 6 valence electrons.",
+      "explanation": "Tests converting an electronic configuration into a position in the periodic table; a common mistake is to count only the valence electrons and forget that the number of shells fixes the period."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "The electronegativity values of two combining atoms are 0.9 and 3.0. Which type of bond is formed between them?",
+      "options": [
+        "Ionic bond",
+        "Non-polar covalent bond",
+        "Polar covalent bond",
+        "Coordinate covalent bond"
+      ],
+      "correctAnswer": "(a) Ionic bond",
+      "answer": "The electronegativity difference is 3.0 - 0.9 = 2.1. A difference greater than 1.7 means the electron pair is transferred almost completely to the more electronegative atom, so an ionic bond is formed. Differences between 0.4 and 1.7 give polar covalent bonds, and a near-zero difference gives a non-polar covalent bond.",
+      "explanation": "Tests applying the electronegativity-difference rule for bond type; a common mistake is to assume that any two different atoms form a polar covalent bond."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A gas occupies 300 cm3 at a pressure of 2 atm. At constant temperature, what volume will it occupy when the pressure is reduced to 0.5 atm?",
+      "options": [
+        "75 cm3",
+        "1200 cm3",
+        "600 cm3",
+        "150 cm3"
+      ],
+      "correctAnswer": "(b) 1200 cm3",
+      "answer": "By Boyle law, P1V1 = P2V2 at constant temperature. Substituting, 2 x 300 = 0.5 x V2, so 600 = 0.5 V2 and V2 = 600 / 0.5 = 1200 cm3. The pressure falls to one-quarter of its original value, so the volume becomes four times larger, as expected for an inverse relation.",
+      "explanation": "Tests the inverse pressure-volume relation; a common mistake is to divide by the new pressure ratio the wrong way round, which gives 75 cm3."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "What mass of NaCl is needed to prepare 250 cm3 of a 0.5 M sodium chloride solution? (Molar mass of NaCl = 58.5 g/mol)",
+      "options": [
+        "14.6 g",
+        "29.3 g",
+        "7.3 g",
+        "3.7 g"
+      ],
+      "correctAnswer": "(c) 7.3 g",
+      "answer": "The volume is 250 cm3 = 250 / 1000 = 0.25 dm3 (litre). Moles of NaCl required = molarity x volume = 0.5 x 0.25 = 0.125 mol. Mass = moles x molar mass = 0.125 x 58.5 = 7.3 g, to two significant figures.",
+      "explanation": "Tests converting molarity and volume into a mass of solute; a common mistake is to forget converting cm3 into dm3, which gives a mass ten times too large."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "A current of 2 A is passed through an electrolytic cell for 30 minutes. What quantity of electricity, in coulombs, passes through the cell?",
+      "options": [
+        "3600 C",
+        "60 C",
+        "1800 C",
+        "72000 C"
+      ],
+      "correctAnswer": "(a) 3600 C",
+      "answer": "Time = 30 minutes = 30 x 60 = 1800 s. Quantity of electricity Q = I x t = 2 x 1800 = 3600 C. This is 3600 / 96500 = 0.037 Faraday, far less than the 96500 C that deposits one gram equivalent.",
+      "explanation": "Tests Q = I x t with a time conversion; a common mistake is to use 30 directly instead of 1800 s, which gives 60 C."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "Which pair of elements would you expect to show the most similar chemical properties?",
+      "options": [
+        "Na and Mg",
+        "Mg and Ca",
+        "Cl and Ar",
+        "K and Fe"
+      ],
+      "correctAnswer": "(b) Mg and Ca",
+      "answer": "Chemical properties depend mainly on the number of valence electrons. Mg and Ca both belong to Group IIA, the alkaline earth metals, and both have 2 valence electrons, so they react in a similar way. Na is in Group IA, Cl is in Group VIIA, Ar is a noble gas and Fe is a transition metal, so none of the other pairs shares a group.",
+      "explanation": "Tests the link between group, valence electrons and chemical similarity; a common mistake is to choose elements that are merely close together in the table."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "Benzene has the molecular formula C6H6. Show how its empirical formula and the value of n are obtained, and state the relation used.",
+      "answer": "The molecular mass of benzene = 6(12) + 6(1) = 72 + 6 = 78. The simplest whole-number ratio of carbon to hydrogen is 6:6, which reduces to 1:1, so the empirical formula is CH. The empirical formula mass = 12 + 1 = 13. Then n = molecular mass / empirical formula mass = 78 / 13 = 6, and molecular formula = n x empirical formula = 6 x CH = C6H6.",
+      "explanation": "Tests deriving an empirical formula and the multiplier n; a common error is to treat CH as the final formula and ignore the molecular mass."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "Using the 2n^2 rule, find the maximum number of electrons the M shell can hold, and explain why the M shell of potassium holds only 8 electrons.",
+      "answer": "For the M shell n = 3, so the maximum number of electrons is 2 x 3^2 = 2 x 9 = 18. Potassium has atomic number 19 and its configuration is 2, 8, 8, 1, so its M shell holds only 8 electrons. The nineteenth electron enters the N shell (the 4s level) because that level is lower in energy than the 3d level that would complete the M shell. The 2n^2 value is therefore a maximum capacity, not the number of electrons always present in that shell.",
+      "explanation": "Tests the 2n^2 capacity rule together with the observed potassium configuration; a common mistake is to expect 18 electrons in the M shell of every Period 3 element."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "Explain why the atomic radius decreases across a period from Na to Cl but increases down a group from Li to Cs.",
+      "answer": "Across a period from Na to Cl, protons are added to the nucleus while the extra electrons enter the same shell, so the shielding effect stays roughly constant. The effective nuclear charge therefore increases and pulls the outer electrons closer, so the atomic radius decreases. Down a group from Li to Cs, new shells are added and the shielding effect increases, so the valence electrons feel a smaller effective nuclear charge. The atom becomes larger as the number of occupied shells grows.",
+      "explanation": "Tests the shielding and effective nuclear charge reasoning behind periodic trends; a common error is to claim that atoms become larger across a period because more electrons are added."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "Water boils at 100 C, while hydrogen sulphide (H2S), the hydride of the element below oxygen in Group VIA, boils at about -60 C. Explain this large difference in boiling point.",
+      "answer": "Both compounds are hydrides of Group VIA elements, but only water forms hydrogen bonds, because its hydrogen atoms are attached to a small, highly electronegative oxygen atom that also carries lone pairs. Each water molecule can therefore be linked to neighbouring molecules, and a large amount of energy is needed to separate them, which gives a boiling point of 100 C. In H2S the sulphur atom is larger and less electronegative, so hydrogen bonding is absent and only weaker intermolecular forces hold the molecules together, giving a boiling point of about -60 C.",
+      "explanation": "Tests interpreting a boiling point difference as evidence of hydrogen bonding; a common mistake is to explain it only by the greater mass of H2S."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A pressure cooker cooks food faster than an open pot. Explain this observation using the concept of boiling point.",
+      "answer": "A pressure cooker is sealed, so steam cannot escape and the pressure inside rises above normal atmospheric pressure. The boiling point of a liquid increases when the external pressure increases, because the vapour pressure must reach a higher value before bubbles can form. Water inside the cooker therefore boils above 100 C, and food cooks faster at this higher temperature. The opposite effect occurs on high mountains, where the lower atmospheric pressure makes water boil below 100 C.",
+      "explanation": "Tests the relation between external pressure and boiling point; a common mistake is to say that the cooker simply makes the flame hotter."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "25 g of sugar is dissolved in 175 g of water. Calculate the mass/mass percentage of the resulting solution and state how much sugar is present in 100 g of that solution.",
+      "answer": "Mass of solution = mass of solute + mass of solvent = 25 g + 175 g = 200 g. Mass percent = (mass of solute / mass of solution) x 100 = (25 / 200) x 100 = 12.5%. The solution is therefore 12.5% w/w, so each 100 g of solution contains 12.5 g of sugar and 87.5 g of water.",
+      "explanation": "Tests the w/w percentage formula; a common mistake is to divide by the mass of water (175 g) instead of the mass of the whole solution, which wrongly gives 14.3%."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "A dry cell is called a primary cell and a lead storage battery is called a secondary cell. Explain the difference and give the voltage of each cell.",
+      "answer": "A primary cell cannot be recharged because its electrode reactions are not easily reversed. The dry cell is of this type: it has a zinc anode, a graphite cathode surrounded by MnO2 and an NH4Cl paste electrolyte, and it delivers about 1.5 V. A secondary cell can be recharged by passing current in the reverse direction; in the lead storage battery the anode is Pb, the cathode is PbO2 and the electrolyte is dilute H2SO4. Each lead cell produces 2 V, so six cells joined together give the 12 V of a car battery. The dry cell is discarded once it runs down, whereas the lead battery can be charged and used again.",
+      "explanation": "Tests the distinction between non-rechargeable and rechargeable cells; a common mistake is to assume that every cell can be recharged."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "Explain why fluorine can displace chlorine from chlorides, but chlorine cannot displace fluorine from fluorides.",
+      "answer": "The reactivity of the halogens decreases down the group in the order F > Cl > Br > I. Fluorine lies above chlorine in Group VIIA and is the most reactive halogen, so it removes electrons from chlorides and displaces chlorine. Chlorine is less reactive than fluorine, so it cannot replace fluorine in its compounds; displacement only works when the attacking halogen is the more reactive one. For the same reason chlorine can displace bromine from bromides, while bromine cannot displace chlorine.",
+      "explanation": "Tests using the halogen reactivity trend to predict displacement; a common mistake is to think that any halogen can displace any other."
+    }
+  ]
+}

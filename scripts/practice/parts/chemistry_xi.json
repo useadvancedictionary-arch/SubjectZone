@@ -1,0 +1,174 @@
+{
+  "subjectId": "chemistry_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "Nitrogen and hydrogen are mixed in a closed vessel in the ratio of 1 mol of N₂ to 2 mol of H₂ and the reaction N₂(g) + 3H₂(g) → 2NH₃(g) is allowed to go to completion. Which statement correctly describes the mixture?",
+      "options": [
+        "Hydrogen is the limiting reactant and 1.33 mol of ammonia is formed.",
+        "Nitrogen is the limiting reactant and 2.0 mol of ammonia is formed.",
+        "Hydrogen is the limiting reactant and 2.0 mol of ammonia is formed.",
+        "Neither reactant is limiting, so both are used up and 2.0 mol of ammonia is formed."
+      ],
+      "correctAnswer": "(a) Hydrogen is the limiting reactant and 1.33 mol of ammonia is formed.",
+      "answer": "The balanced equation requires 3 mol of H₂ for every 1 mol of N₂, so 1 mol of N₂ would need 3 mol of H₂, but only 2 mol is present; hydrogen is therefore the limiting reactant and nitrogen is in excess. Ammonia is formed in the ratio 2 mol NH₃ per 3 mol H₂, so n(NH₃) = 2 × (2/3) = 1.33 mol. Of the 1 mol of N₂, 0.67 mol reacts and 0.33 mol is left unreacted.",
+      "explanation": "The product is fixed by the reactant that runs out first, not by the reactant present in the larger amount; option (c) wrongly transfers the 2:2 ratio of the equation to hydrogen alone."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "Sodium reacts with water as shown: 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). When 34.5 g of sodium is added to excess water, 15.0 dm³ of hydrogen is collected at STP. Calculate the theoretical volume of hydrogen and the percentage yield of the experiment.",
+      "answer": "The number of moles of sodium is 34.5 g ÷ 23 g mol⁻¹ = 1.50 mol. The equation shows that 2 mol of Na produce 1 mol of H₂, so n(H₂) = 1.50/2 = 0.75 mol. The theoretical volume at STP is therefore 0.75 × 22.4 dm³ = 16.8 dm³. Percent yield = (actual yield/theoretical yield) × 100 = (15.0/16.8) × 100 = 89.3%.",
+      "explanation": "The item combines a mole ratio, the molar volume of 22.4 dm³ at STP and the percent-yield formula; a common error is to use a 1:1 ratio and report 33.6 dm³ as the theoretical volume."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Using Eₙ = −13.6/n² eV for the hydrogen atom, the energy of the electron in the second orbit is:",
+      "options": [
+        "−13.6 eV",
+        "−3.40 eV",
+        "−6.80 eV",
+        "−1.51 eV"
+      ],
+      "correctAnswer": "(b) −3.40 eV",
+      "answer": "Substituting n = 2 into Eₙ = −13.6/n² eV gives E₂ = −13.6/2² = −13.6/4 = −3.40 eV. The negative sign shows that the electron is bound to the nucleus and its energy is lower than that of a free electron at rest. As n increases the energy becomes less negative, so the third orbit lies above the second at −1.51 eV.",
+      "explanation": "The principal quantum number must be squared, so dividing by n instead of n² gives the incorrect −6.80 eV; option (d) is the value for n = 3."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "The energy of an electron in the nth Bohr orbit of hydrogen is Eₙ = −13.6/n² eV. Calculate the energy of the photon emitted when the electron falls from the fourth orbit to the second orbit, and name the spectral series and the region of the spectrum to which this line belongs.",
+      "answer": "The energies of the two orbits are E₄ = −13.6/4² = −0.85 eV and E₂ = −13.6/2² = −3.40 eV. The photon carries the difference between the two levels, so its energy is ΔE = E₄ − E₂ = −0.85 − (−3.40) = 2.55 eV. The transition ends on the second orbit (n₁ = 2), so the line belongs to the Balmer series, which lies in the visible region. Hydrogen therefore emits a visible photon of energy 2.55 eV in this jump.",
+      "explanation": "Both levels are negative, so the emitted photon energy is the difference between them and is positive; subtracting in the wrong order gives a negative energy for the photon."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "Helium (molar mass 4 g mol⁻¹) and argon (molar mass 40 g mol⁻¹) are kept in separate vessels at the same temperature. Which statement about the two gases is correct?",
+      "options": [
+        "The helium atoms have both the greater average kinetic energy and the greater average speed.",
+        "Both gases have the same average kinetic energy per atom, but helium atoms move faster on average.",
+        "Both gases have the same average speed, because equal temperatures give equal average kinetic energies.",
+        "The argon atoms move faster on average because each argon atom is heavier."
+      ],
+      "correctAnswer": "(b) Both gases have the same average kinetic energy per atom, but helium atoms move faster on average.",
+      "answer": "The kinetic molecular theory states that the average kinetic energy of the molecules of a gas is directly proportional to the absolute temperature and is the same for all gases at the same temperature, so helium and argon atoms have equal average kinetic energy. Since ½mv² is the same for both, the lighter helium atom must have the greater average speed. Graham's law expresses the same result, the rate of diffusion being inversely proportional to sqrt(M), so helium diffuses faster than argon although the two gases are at the same temperature.",
+      "explanation": "Equal average kinetic energy does not mean equal average speed; at a fixed temperature the speed varies as 1/sqrt(M), so the lighter gas is always the faster one."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A weather balloon is filled with 3.0 dm³ of gas at 27 °C and 760 torr at ground level. It rises to an altitude where the temperature is −23 °C and the pressure is 380 torr. Assuming that no gas escapes, calculate the volume of the balloon at that altitude.",
+      "answer": "The temperatures must be converted to kelvin: T₁ = 27 + 273 = 300 K and T₂ = −23 + 273 = 250 K, while P₁ = 760 torr and P₂ = 380 torr. Because the amount of gas is constant, P₁V₁/T₁ = P₂V₂/T₂, so V₂ = P₁V₁T₂/(P₂T₁). Substitution gives V₂ = (760 × 3.0 × 250)/(380 × 300) = 570 000/114 000 = 5.0 dm³. The balloon therefore expands from 3.0 dm³ to 5.0 dm³.",
+      "explanation": "Halving the pressure doubles the volume while cooling from 300 K to 250 K contracts it by the factor 250/300, and together these changes give 3.0 × 2 × (5/6) = 5.0 dm³; using Celsius temperatures is the usual error."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "Ammonia is made by the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92.4 kJ mol⁻¹. Which change, applied on its own to a mixture at equilibrium, would increase the equilibrium amount of ammonia?",
+      "options": [
+        "Raising the temperature at constant pressure.",
+        "Increasing the pressure at constant temperature.",
+        "Adding a catalyst to the reaction mixture.",
+        "Removing nitrogen from the reaction mixture."
+      ],
+      "correctAnswer": "(b) Increasing the pressure at constant temperature.",
+      "answer": "The forward reaction is exothermic, so raising the temperature shifts the equilibrium in the endothermic reverse direction and lowers the yield of ammonia. Four moles of gas on the left give two moles on the right, so Δn = −2 and an increase in pressure shifts the equilibrium towards the side with fewer gas molecules, that is towards ammonia. A catalyst lowers the activation energy and shortens the time needed to reach equilibrium but leaves the position of equilibrium and the yield unchanged. Removing nitrogen lowers the concentration of a reactant and shifts the equilibrium backwards.",
+      "explanation": "Two features of the equation decide the answer: the negative ΔH makes low temperature favourable for yield, and the negative Δn makes high pressure favourable; the catalyst affects only the rate."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "Phosphorus pentachloride dissociates according to PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At a certain temperature, 2.0 mol of PCl₅ is placed in a 5.0 dm³ vessel and the mixture is allowed to reach equilibrium, at which point 1.0 mol of chlorine is present. Calculate Kc for the reaction and state its unit.",
+      "answer": "The equilibrium concentration of chlorine is [Cl₂] = 1.0 mol ÷ 5.0 dm³ = 0.20 mol dm⁻³. One mole of PCl₃ is formed for every mole of Cl₂, so [PCl₃] = 0.20 mol dm⁻³, while the PCl₅ left is 2.0 − 1.0 = 1.0 mol, giving [PCl₅] = 0.20 mol dm⁻³. Hence Kc = [PCl₃][Cl₂]/[PCl₅] = (0.20 × 0.20)/0.20 = 0.20. Since Δn = (1 + 1) − 1 = +1, the units of Kc are (mol dm⁻³)¹, that is mol dm⁻³.",
+      "explanation": "Amounts in moles must be divided by the vessel volume before substitution, and the PCl₅ remaining at equilibrium is found by subtracting the amount that dissociated."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "In the reaction HCO₃⁻(aq) + H₂O(l) ⇌ H₂CO₃(aq) + OH⁻(aq), which are the two conjugate acid-base pairs?",
+      "options": [
+        "HCO₃⁻/CO₃²⁻ and H₂O/H₃O⁺",
+        "H₂CO₃/HCO₃⁻ and H₂O/OH⁻",
+        "HCO₃⁻/OH⁻ and H₂CO₃/H₂O",
+        "H₂CO₃/CO₃²⁻ and H₃O⁺/OH⁻"
+      ],
+      "correctAnswer": "(b) H₂CO₃/HCO₃⁻ and H₂O/OH⁻",
+      "answer": "In this reaction the hydrogen carbonate ion accepts a proton from water, so it is the base and the species obtained by adding one proton to it, H₂CO₃, is its conjugate acid; the first pair is therefore H₂CO₃/HCO₃⁻. Water donates the proton and so acts as the acid, and the species left after it loses one proton, OH⁻, is its conjugate base, giving the second pair H₂O/OH⁻. Members of a conjugate pair always differ by exactly one proton, which is why HCO₃⁻ cannot be paired with CO₃²⁻ here and H₂CO₃ cannot be paired with CO₃²⁻.",
+      "explanation": "The pairs are read across the equation, acid on the left with its conjugate base on the right; pairing HCO₃⁻ with CO₃²⁻ describes the reaction in which it loses a proton instead."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "A solution is prepared by dissolving 4.0 g of sodium hydroxide in water and diluting the solution to 500 cm³ at 25 °C. Assuming that the base is completely ionized, calculate the hydroxide ion concentration, the pOH and the pH of the solution.",
+      "answer": "The amount of sodium hydroxide is 4.0 g ÷ 40 g mol⁻¹ = 0.10 mol, so its molarity is 0.10 mol ÷ 0.500 dm³ = 0.20 mol dm⁻³. Since NaOH is completely ionized, NaOH → Na⁺ + OH⁻, the hydroxide ion concentration equals the molarity, [OH⁻] = 0.20 mol dm⁻³, and pOH = −log₁₀(0.20) = 0.70. At 25 °C, pH + pOH = 14, so pH = 14 − 0.70 = 13.30, the strongly basic value expected for 0.2 M sodium hydroxide.",
+      "explanation": "For a base it is easier to find pOH first and then use pH + pOH = 14; a common mistake is to treat 0.20 mol dm⁻³ as [H⁺] and report pH 0.70."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "mcq",
+      "question": "Four 0.10 mol kg⁻¹ aqueous solutions are prepared, of glucose, sucrose, sodium chloride and calcium chloride. Assuming complete dissociation of the two salts, which solution has the highest boiling point?",
+      "options": [
+        "0.10 mol kg⁻¹ glucose",
+        "0.10 mol kg⁻¹ sucrose",
+        "0.10 mol kg⁻¹ sodium chloride",
+        "0.10 mol kg⁻¹ calcium chloride"
+      ],
+      "correctAnswer": "(d) 0.10 mol kg⁻¹ calcium chloride",
+      "answer": "Elevation of boiling point is a colligative property, so it depends on the number of dissolved particles and not on their identity, the elevation for a non-electrolyte being ΔTb = Kb m and that for an electrolyte being multiplied by the van't Hoff factor i. Glucose and sucrose are molecular solutes and give one particle per formula unit (i = 1), sodium chloride gives two ions (i = 2) and calcium chloride gives three ions (i = 3). At the same molality calcium chloride therefore furnishes the largest number of particles and produces the greatest elevation, that is the highest boiling point.",
+      "explanation": "Colligative properties count particles rather than formula units, so ignoring the dissociation of the salts leads to the wrong choice."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "sq",
+      "question": "Ethanol (C₂H₅OH) and water are completely miscible. A sample of the mixture contains 92.0 g of ethanol and 144.0 g of water. Calculate (i) the molality of ethanol in the mixture and (ii) the mole fraction of ethanol.",
+      "answer": "The molar masses are 46.0 g mol⁻¹ for C₂H₅OH and 18.0 g mol⁻¹ for H₂O, so n(ethanol) = 92.0 ÷ 46.0 = 2.00 mol and n(water) = 144.0 ÷ 18.0 = 8.00 mol. The mass of the solvent is 144.0 g = 0.1440 kg, so the molality of ethanol is 2.00 mol ÷ 0.1440 kg = 13.9 mol kg⁻¹. The total amount of substance is 2.00 + 8.00 = 10.00 mol, hence the mole fraction of ethanol is 2.00/10.00 = 0.20, and that of water is 0.80. Both fractions add up to exactly 1.",
+      "explanation": "Molality uses the mass of the solvent alone while the mole fraction uses the total moles, so treating the whole 236 g as solvent is the usual slip."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "mcq",
+      "question": "For which of the following reactions is ΔH equal to ΔE?",
+      "options": [
+        "C(s) + O₂(g) → CO₂(g)",
+        "2SO₂(g) + O₂(g) → 2SO₃(g)",
+        "N₂(g) + 3H₂(g) → 2NH₃(g)",
+        "CaCO₃(s) → CaO(s) + CO₂(g)"
+      ],
+      "correctAnswer": "(a) C(s) + O₂(g) → CO₂(g)",
+      "answer": "At constant pressure ΔH = ΔE + PΔV, and for an ideal gas PΔV = Δn_g RT, where Δn_g is the change in the number of moles of gas, so ΔH equals ΔE only when Δn_g = 0. In C(s) + O₂(g) → CO₂(g) one mole of gas is converted into one mole of gas, so Δn_g = 0 and the two quantities are equal. The other reactions have Δn_g = −1, −2 and +1 respectively, so their ΔH values differ from ΔE by RT, 2RT and RT. Solids must not be counted when the gaseous moles are compared.",
+      "explanation": "The distinction disappears at constant volume or when the number of gaseous moles is unchanged; counting a solid product as a mole of gas is the usual error."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "sq",
+      "question": "A gas confined by a piston is compressed from 15.0 dm³ to 4.0 dm³ against a constant external pressure of 3.20 atm, and during the process 1.15 kJ of heat leaves the system. Taking 1 atm dm³ = 101.3 J, calculate the work done on the gas and the change in internal energy.",
+      "answer": "The volume change is ΔV = 4.0 − 15.0 = −11.0 dm³, so the pressure-volume work is w = −PΔV = −(3.20 atm)(−11.0 dm³) = +35.2 atm dm³. Converting the unit, w = 35.2 × 101.3 J = 3566 J = +3.57 kJ, and the positive sign shows that work is done on the gas during compression. Heat leaves the system, so q = −1.15 kJ, and by the first law ΔE = q + w = −1.15 + 3.57 = +2.42 kJ.",
+      "explanation": "The sign of w follows from w = −PΔV, so compression gives positive work while the book's expansion example gives negative work; the internal energy rises even though heat is released because more work enters the gas."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "mcq",
+      "question": "Which statement about the Daniell cell, Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s), is correct?",
+      "options": [
+        "Electrons travel through the external circuit from the copper electrode to the zinc electrode.",
+        "Zn²⁺ ions are reduced and deposited as zinc at the zinc electrode.",
+        "The salt bridge allows ions to move between the half cells and keeps both solutions electrically neutral.",
+        "The copper rod is the anode because the copper half cell is the positive terminal."
+      ],
+      "correctAnswer": "(c) The salt bridge allows ions to move between the half cells and keeps both solutions electrically neutral.",
+      "answer": "Zinc is oxidised at the anode, Zn → Zn²⁺ + 2e⁻, and copper(II) ions are reduced at the cathode, Cu²⁺ + 2e⁻ → Cu, so the electrons released by zinc travel through the external wire from Zn to Cu and not in the opposite direction. The salt bridge completes the circuit by carrying ions, for example K⁺ towards the copper half cell and Cl⁻ towards the zinc half cell, which keeps both solutions electrically neutral as the cell operates. The copper electrode is the positive terminal of the cell, but it is the cathode because reduction takes place there.",
+      "explanation": "Anode and cathode are fixed by the reactions, oxidation at the anode and reduction at the cathode, not by the sign of the terminal; in a galvanic cell the positive terminal is the cathode."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "sq",
+      "question": "The standard electrode potentials are E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V. Explain what these values show about the relative reducing power of zinc and copper and about the reaction that takes place when a zinc strip is dipped in copper(II) sulphate solution.",
+      "answer": "A more negative standard electrode potential means a greater tendency to lose electrons, so zinc (E° = −0.76 V) is a much stronger reducing agent than copper, whose positive value of +0.34 V shows that Cu²⁺ tends to gain electrons. Zinc, being the more reactive metal, therefore displaces copper from the solution: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The cell built from the two half cells has E°cell = E°cathode − E°anode = 0.34 − (−0.76) = +1.10 V, and the positive value shows that this displacement is spontaneous. Zinc lies above hydrogen in the electrochemical series and also displaces hydrogen from dilute acids, whereas copper does not.",
+      "explanation": "The sign of E° indicates whether a species is preferentially oxidised or reduced, and a positive cell emf confirms that the redox reaction as written is feasible."
+    }
+  ]
+}

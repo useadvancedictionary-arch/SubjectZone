@@ -1,0 +1,2618 @@
+{
+ "subjectId": "sindhi_xii",
+ "grade": "class_xii",
+ "subject": "Sindhi Lazmi",
+ "dataFile": "/data/class_xii_sindhi.json",
+ "totalChapters": 49,
+ "totalQuestionsSolved": 297,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "بولي ۾ آن جون ادبي خوبيون",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 4
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    },
+    {
+     "code": "E",
+     "name": "E",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "بولي ۾ آن جون ادبي خوبيون ا آهن؟",
+     "answer": "بولي ۾ آن جون ادبي خوبيون هي آهن: 1) بولي ۾ جذباتي اثر، 2) بولي ۾ موسيقيت، 3) بولي تصويري صلاحيت، 4) بولي ۾ سادگي ۽ وضاحت."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: بولي، ادبي، خوبيون",
+     "answer": "بولي = ٻولي / زبان؛ ادبي = ساहितئڪ / ادب سان لاڳاپيل؛ خوبيون = خوبصورتِيون / خاصيتون"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "بولي جي __________ ۾ ادبي قدر هوندو آهي. (خوبين / خرابين)",
+     "answer": "خوبين"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'بولي' جو مطلب بيان ڪريو جملي ۾ استعمال ڪريو.",
+     "answer": "بولي جو مطلب آهي ڪنهن خاص علائقي يا قوم جي ڳالهائڻ واري زبان. جملو: سنڌي بولي تمام مٺي آهي."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "شاهه جو شعر ۾ شاعري",
+   "totalQuestions": 7,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    },
+    {
+     "code": "E",
+     "name": "E",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "شاهه عبداللطيف ڀٽائي جي شاعري ۾ ڪهڙيون خاصيتون آهن؟",
+     "answer": "شاهه جي شاعري ۾ هي خاصيتون آهن: 1) سادي ۽ عام فهم ٻولي، 2) صوفיאנہ پيغام، 3) سنڌي لوڪ ڪهاڻين جو استعمال، 3) موسيقي سان گڏيل ڪلام."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: شاعري، ڪلام، صوفيانہ",
+     "answer": "شاعري = شعر گوئي؛ ڪلام = گفتار / شعر؛ صوفيانہ = تصوف سان لاڳاپيل"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "شاهه جو ڪلام __________ ٻولي ۾ آهي. (مشڪل / سادي)",
+     "answer": "سادي"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'شاعري' جو مطلب بيان ڪريو.",
+     "answer": "شاعري جو مطلب آهي جذبات ۽ خيالن کي خوبصورت انداز ۾ بيان ڪرڻ."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "پاكستاني قوميت جو مقصد",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "پاكستاني قوميت جو مقصد ڇا آهي؟",
+     "answer": "پاكستاني قوميت جو مقصد آهي ته سڀني مسلمانن کي هڪ ئي قوم طور متحد ڪرڻ ۽ اسلامي رهنمايي تحت زندگي گذارڻ."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: قوميت، مقصد، متحد",
+     "answer": "قوميت = nationality؛ مقصد = هدف / ارادو؛ متحد = گڏيل / united"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "پاڪستاني قوميت __________ نظريي تي ٻڌل آهي. (عربي / اسلامي)",
+     "answer": "اسلامي"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'قوميت' جو مطلب بيان ڪريو ۽ جملي ۾ استعمال ڪريو.",
+     "answer": "قوميت جو مطلب آهي هڪ ئي ملڪ يا علائقي ۾ رهڻ وارا ماڻهو. جملو: پاڪستاني قوميت اسان جي سڃاڻپ آهي."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "پورهيتن جو ڏينهن",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "پورهيتن جو ڏينهن ڇو ملهايو ويندو آهي؟",
+     "answer": "پورهيتن جو ڏينهن 1 مئي تي ملهايو ويندو آهي. هي ڏينهن مزدورن ۽ محنت ڪندڙ ماڻهن جي حقن جي ياد ۾ ملهايو ويندو آهي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: پورهيت، محنت، حق",
+     "answer": "پورهيت = مزدور / worker؛ محنت = ڪوشش / labor؛ حق = entitlement / right"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "پورهيتن جو ڏينهن __________ مئي تي ملهايو ويندو آهي. (1 / 14)",
+     "answer": "1"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'پورهيت' جو مطلب بيان ڪريو.",
+     "answer": "پورهيت جو مطلب آهي اهو ماڻهو جيڪو پنهنجي محنت سان روزي ڪمائيندو آهي."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "دنیا جو وڏي ۾ وڏو شاعر شاهه عبداللطيف ڀٽائي رح",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "شاهه عبداللطيف ڀٽائي کي دنيا جو وڏو شاعر و چيو ويندو آهي؟",
+     "answer": "شاهه کي دنيا جو وڏو شاعر ان ڪري چيو ويندو آهي ڇوته هن جو ڪلام عالمي سطح تي مشهور آهي ۽ ان ۾ انساني قدر شامل آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: شاعر، رسالو، سورٺو",
+     "answer": "شاعر = poet؛ رسالو = poetic collection؛ سورٺو = chapter / surs"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "شاهه جي رسالي ۾ __________ سورٺا آهن. (20 / 30)",
+     "answer": "30"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'رسالو' جو مطلب بيان ڪريو.",
+     "answer": "رسالو جو مطلب آهي شعرن جو مجموعو. شاهه جو رسالو سنڌي شاعري جو سڀ کان وڏو مجموعو آهي."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "عام سني شاعري",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "عام سنڌي شاعري ا آهي؟",
+     "answer": "عام سنڌي شاعري اها شاعري آهي جيڪا عام ماڻهن ۾ مشهور آهي ۽ جيڪا لوڪ ڳائڻن ۾ ڳائي ويندي آهي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: عام، شاعري، لوڪ",
+     "answer": "عام = common / general؛ شاعري = poetry؛ لوڪ = folk / people"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "عام سنڌي شاعري __________ ماڻهن ۾ مشهور آهي. (خاص / عام)",
+     "answer": "عام"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'لوڪ شاعري' جو مطلب بيان ڪريو.",
+     "answer": "لوڪ شاعري جو مطلب آهي عوامي شاعري جيڪا عام ماڻهو ڳائيندا آهن."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "انسان شين جي دنيا ۾",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "انسان شين جي دنيا ۾ ڪيئن رهندو آهي؟",
+     "answer": "انسان شين جي دنيا ۾ پنهنجي عقل ۽ سوچ ذريعي رهندو آهي. هو شين کي سمجهي و ۽ انهن سان تعلق قائم ڪري ٿو."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: انسان، شين، دنيا",
+     "answer": "انسان = human being؛ شين = things / objects؛ دنيا = world"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "انسان __________ ۽ شعور رکي ٿو. (عقل / جسم)",
+     "answer": "عقل"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'دنيا' جو مطلب بيان ڪريو.",
+     "answer": "دنيا جو مطلب آهي اهو جهان جنهن ۾ اسان رهندا آهيون."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "سنڌ جو ثقافتي ورثو",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "سنڌ جو ثقافتي ورثو ڇا آهي؟",
+     "answer": "سنڌ جو ثقافتي ورثو شامل آهي: سني ٻولي، سنڌي ادب، سنڌي موسيقي، سنڌي رسم و رواج، ۽ سنڌي تاريخ."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: ثقافت، ورثو، محفوظ",
+     "answer": "ثقافت = culture؛ ورثو = heritage؛ محفوظ = preserved / safe"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "سنڌ جي ثقافت __________ سالن جي تاريخ رکي ي. (هزارين / سوين)",
+     "answer": "هزارين"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'ثقافت' جو مطلب بيان ڪريو.",
+     "answer": "ثقافت جو مطلب آهي ڪنهن قوم جا رسم و رواج، ٻولي، ادب، طرز زندگي."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "سنڌي ناول نويسي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "سني ناول نويسي جو آغاز ڪڏهن ٿيو؟",
+     "answer": "سنڌي ناول نويسي جو آغاز ويهين صدي عيسوي ۾ ٿيو. پهريون سنڌي ناول 'ڪچي رتي' هو."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: ناول، نويسي، موضوع",
+     "answer": "ناول = novel؛ نويسي = writing؛ موضوع = topic / theme"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "پهريون سنڌي ناول '__________' هو. (ڪچي رتي / پکي)",
+     "answer": "ڪچي ڌرتي"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'ناول' جو مطلب بيان ڪريو.",
+     "answer": "ناول جو مطلب آهي هڪ ڊگهي داستان جيڪا نثر ۾ لکي ويندي آهي."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "لات",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'لات' ڪهاڻي جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'لات' ڪهاڻي جو مرڪزي خيال آهي انساني زندگي ۾ جدوجهد ۽ مشڪلاتن جو مقابلو ڪرڻ."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: لات، ڪهاڻي، خيال",
+     "answer": "لات = wave / current؛ ڪهاڻي = story؛ خيال = idea / thought"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'لات' ڪهاڻي جو مصنف __________ آهي. (جمال ابڙو / شيخ اياز)",
+     "answer": "جمال ابڙو"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'ڪهاڻي' جو مطلب بيان ڪريو.",
+     "answer": "ڪهاڻي جو مطلب آهي هڪ مختصر داستان جيڪو نثر ۾ لکيو ويندو آهي."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "امڙ مان ڪ ڪندس",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'امڙ مان ڪ ڪندس' ڪهاڻي جو موضوع ڇا آهي؟",
+     "answer": "هن ڪهاڻي جو موضوع آهي ماءُ جي محبت ۽ قرباني."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: امڙ، محبت، قرباني",
+     "answer": "امڙ = mother؛ محبت = love؛ قرباني = sacrifice"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'امڙ مان ڪ ڪندس' ڪهاڻي جو مصنف __________ آهي.",
+     "answer": "ڊاڪٽر اياز قادري"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'قرباني' جو مطلب بيان ڪريو.",
+     "answer": "قرباني جو مطلب آهي ڪنهن ٻئي لاءِ پنهنجو ڪجهه ڏيڻ يا نقصان برداشت ڪرڻ."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "چوڏو",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'چوڏو' ڪهاڻي جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'چوڏو' ڪهاڻي جو مرڪزي خيال آهي انساني زندگي ۾ اميد ۽ نااميدي جو مقابلو."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: چوڏو، اميد، نااميدي",
+     "answer": "چوڏو = full moon night؛ اميد = hope؛ نااميدي = despair"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'چوڏو' ڪهاڻي جو مصنف __________ آهي.",
+     "answer": "نجم عباسي"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'اميد' جو مطلب بيان ڪريو.",
+     "answer": "اميد جو مطلب آهي ڪنهن شيءِ جي حاصل ٿيڻ جي توقع."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "چوٿيون در",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'چوٿيون در' ڪهاي جو موضوع ڇا آهي؟",
+     "answer": "'چوٿيون در' ڪهاڻي جو موضوع آهي انساني زندگي ۾ نوان دروازا کولڻ ۽ نيا موقعي ڳولڻ."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: در، موقعو، امڪان",
+     "answer": "در = door / gateway؛ موقعو = opportunity؛ امڪان = possibility"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'چوٿيون در' ڪهاڻي جو مصنف __________ آهي.",
+     "answer": "نسيم ڪرل"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'موقعو' جو مطلب بيان ڪريو.",
+     "answer": "موقعو جو مطلب آهي ڪنهن شيءِ کي حاصل ڪر جو مناسب وقت."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "دنڪي منجهه درياهه",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'دنڪي منجهه درياهه' ڊرامي جو موضوع ڇا آهي؟",
+     "answer": "هن ڊرامي جو موضوع آهي سنڌي ماڻهن جي مهاجرت ۽ مشڪلاتون."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: ڊرامو، درياهه، مهاجرت",
+     "answer": "ڊرامو = drama / play؛ درياهه = river؛ مهاجرت = migration"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'دنڪي منجهه درياهه' ڊرامي جو مصنف __________ آهي.",
+     "answer": "علي بابا"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'ڊرامو' جو مطلب بيان ڪريو.",
+     "answer": "ڊرامو جو مطلب آهي هڪ اهڙي ادبي صنف جيڪا مکالمات ذريعي پيش ڪئي ويندي آهي."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "مولانا غلام محمد گرامي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "مولانا غلام محمد گرامي ڪير هئا؟",
+     "answer": "مولانا غلام محمد گرامي سنڌي ادب ۽ تحريڪ پاڪستان جا هڪ عظيم شخصيت هئا."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: مولانا، ادبي، شخصيت",
+     "answer": "مولانا = religious scholar؛ ادبي = literary؛ شخصيت = personality"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "مولانا غلام محمد گرامي تحريڪ __________ ۾ حصو ورتو.",
+     "answer": "پاڪستان"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'شخصيت' جو مطلب بيان ڪريو.",
+     "answer": "شخصيت جو مطلب آهي ڪنهن ماڻهوءَ جو Character ۽ ان جا ڪم."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "هُو ڏوٿي هُو ڏينهن",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'هُو ڏوٿي هُو ڏينهن' ڪهاڻي جو موضوع ڇا آهي؟",
+     "answer": "هن ڪهاي جو موضوع آهي پراڻا ڏينهن ۽ يادون."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: ڏينهن، ياد، ماضي",
+     "answer": "ڏينهن = days؛ ياد = memory؛ ماضي = past"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'هُو وٿي هُو ڏينهن' ڪهاڻي جو مصنف __________ آهي.",
+     "answer": "پير حسام الدين راشدي"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'ماضي' جو مطلب بيان ڪريو.",
+     "answer": "ماضي جو مطلب آهي گذريل وقت يا پراڻا ڏينهن."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "هڪ عجب ايڊوينچر",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'هڪ عجب ايڊوينچر' سفر نامي جو موضوع ڇا آهي؟",
+     "answer": "هن سفر نامي جو موضوع آهي هڪ عجيب ۽ حيران ڪندڙ سفر جو تجربو."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيين لفظن جا هم معنيٰ لکو: سفر، ايڊوينچر، عجيب",
+     "answer": "سفر = journey / travel؛ ايڊوينچر = adventure؛ عجيب = strange / amazing"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'هڪ عجب ايڊوينچر' سفر نامي جو مصنف __________ آهي.",
+     "answer": "الطاف شيخ"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'سفر نامو' جو مطلب بيان ڪريو.",
+     "answer": "سفر نامو جو مطلب آهي سفر جو لکيل بيان يا Diary."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "عثمان حجر جو ڏند ڪٿائين",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'عثمان حجر جو ڏند ڪائين' مضمون جو موضوع ڇا آهي؟",
+     "answer": "هن مضمون جو موضوع آهي طنز ۽ مزاح ذريعي سماجي مسئلن تي روشني وجهڻ."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: طنز، مزاح، ڏند ڪٿا",
+     "answer": "طنز = satire؛ مزاح = humor؛ ڏند ڪٿا = anecdote / tale"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'عثمان حجر جو ڏند ڪٿائين' مضمون جو مصنف __________ آهي.",
+     "answer": "علي احمد بروهي"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'طنز' جو مطلب بيان ڪريو.",
+     "answer": "طنز جو مطلب آهي ڪنهن شيءِ يا شخص تي غير مباشر تنقيد ڪرڻ."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "مان شعر چو ڪندو آهيان؟",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'مان شعر چو ڪندو آهيان؟' مضمون جو موضوع ڇا آهي؟",
+     "answer": "هن مضمون ۾ شيخ اياز پنهنجي شاعري جي فن ۽ مقصد بابت بحث ڪيو آهي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هيٺين لفظن جا هم معنيٰ لکو: شعر، شاعري، مفڪر",
+     "answer": "شعر = verse / poem؛ شاعري = poetry؛ مفڪر = thinker / philosopher"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "شيخ اياز سنڌي ادب جو سڀ کان وڏو __________ آهي.",
+     "answer": "شاعر"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "لفظ 'مفڪر' جو مطلب بيان ڪريو.",
+     "answer": "مفڪر جو مطلب آهي اهو ماڻهو جيڪو گهري سوچ ۽ فڪر رکي."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "قاضي قادن",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'قاضي قادن' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'قاضي قادن' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'قاضي قادن' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "شاهه عبدالڪريم بلڙي وارو",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'شاهه عبدالڪريم بلڙي وارو' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'شاهه عبدالڪريم بلڙي وارو' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'شاهه عبدالڪريم بلڙي وارو' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "ميون شاهه عناٽ رضوي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'ميون شاهه عناٽ رضوي' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'ميون شاهه عناٽ رضوي' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'ميون شاهه عناٽ رضوي' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "شاهه عبداللطيف ڀٽائي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'شاهه عبداللطيف ڀٽائي' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'شاهه عبداللطيف ڀٽائي' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'شاهه عبداللطيف ڀٽائي' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "خواجه محمد زمان لنواريءَ وارو",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'خواجه محمد زمان لنواريءَ وارو' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'خواجه محمد زمان لنواريءَ وارو' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'خواجه محمد زمان لنواريءَ وارو' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "سچل سرمست",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'سچل سرمست' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'سچل سرمست' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'سچل سرمست' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "سامي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'سامي' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'سامي' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'سامي' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "خليفو نبي بخش' قاسم' لغاري",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'خليفو نبي بخش' قاسم' لغاري' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'خليفو نبي بخش' قاسم' لغاري' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'خليفو نبي بخش' قاسم' لغاري' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "حمل فقير",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'حمل فقير' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'حمل فقير' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'حمل فقير' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "title": "فقير قادر بخش 'بيدل'",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'فقير قادر بخش 'بيدل'' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'فقير قادر بخش 'بيدل'' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'فقير قادر بخش 'بيدل'' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "title": "مصري شاهه",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'مصري شاهه' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'مصري شاهه' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'مصري شاهه' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "title": "جلال ڪي (لوڪ شاعري)",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'جلال ڪي (لوڪ شاعري)' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'جلال ڪي (لوڪ شاعري)' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'جلال ڪي (لوڪ شاعري)' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "title": "سيد ثابت علي شاهه (مرثيو)",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'سيد ثابت علي شاهه (مرثيو)' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'سيد ثابت علي شاهه (مرثيو)' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'سيد ثابت علي شاهه (مرثيو)' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "title": "خليفو ڪُل محمد 'ڪُل'",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'خليفو ڪُل محمد 'ڪُل'' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'خليفو ڪُل محمد 'ڪُل'' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'خليفو ڪُل محمد 'ڪُل'' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "title": "مير عبدالحسين خان 'سانگي'",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'مير عبدالحسين خان 'سانگي'' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'مير عبدالحسين خان 'سانگي'' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'مير عبدالحسين خان 'سانگي'' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "title": "حافظ محمد 'احسن' چنا",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'حافظ محمد 'احسن' چنا' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'حافظ محمد 'احسن' چنا' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'حافظ محمد 'احسن' چنا' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "title": "مولوي حاجي احمد ملاح",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'مولوي حاجي احمد ملاح' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'مولوي حاجي احمد ملاح' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'مولوي حاجي احمد ملاح' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "title": "مخدوم محمد زمان 'طالب المولي'",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'مخدوم محمد زمان 'طالب المولي'' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'مخدوم محمد زمان 'طالب المولي'' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'مخدوم محمد زمان 'طالب المولي'' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "title": "ڪشنچند 'بيوس'",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'ڪشنچند 'بيوس'' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'ڪشنچند 'بيوس'' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'ڪشنچند 'بيوس'' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "title": "شيخ اياز",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'شيخ اياز' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'شيخ اياز' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'شيخ اياز' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "title": "تنوير عباسي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'تنوير عباسي' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'تنوير عباسي' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'تنوير عباسي' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 41,
+   "title": "نياز همايوني",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'نياز همايوني' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'نياز همايوني' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'نياز همايوني' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 42,
+   "title": "امداد حسيني",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'امداد حسيني' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'امداد حسيني' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'امداد حسيني' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 43,
+   "title": "استاد بخاري",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'استاد بخاري' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'استاد بخاري' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'استاد بخاري' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 44,
+   "title": "شمشير الحيدري",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'شمشير الحيدري' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'شمشير الحيدري' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'شمشير الحيدري' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 45,
+   "title": "ابراهيم منشي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'ابراهيم منشي' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'ابراهيم منشي' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'ابراهيم منشي' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 46,
+   "title": "'سرويچ' سچواني",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "''سرويچ' سچواني' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "''سرويچ' سچواني' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "''سرويچ' سچواني' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 47,
+   "title": "ڊاڪٽر سحر امداد",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'اڪٽر سحر امداد' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'اڪٽر سحر امداد' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'اڪٽر سحر امداد' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "title": "ج - ع منگهائي",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'ج - ع منگهائي' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'ج - ع منگهائي' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'ج - ع منگهائي' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  },
+  {
+   "number": 49,
+   "title": "نوان لفظ",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "A",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "B",
+     "count": 1
+    },
+    {
+     "code": "C",
+     "name": "C",
+     "count": 1
+    },
+    {
+     "code": "D",
+     "name": "D",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "solved",
+     "sectionCode": "A",
+     "question": "'نوان لفظ' نظم جو مرڪزي خيال ڇا آهي؟",
+     "answer": "'نوان لفظ' نظم ۾ شاعر نے انساني زندگي، محبت، ۽ خدا سان لاڳاپي جا پيغام ڏنا آهن."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "B",
+     "question": "هن نظم مان ڪي اهم لفظ چونڊيو انهن جا هم معنيٰ لکو.",
+     "answer": "هن نظم ۾ اهم لفظ آهن: شاعري، محبت، زندگي. هم معنيٰ: شاعري = شعر گوئي؛ محبت = پيار؛ زندگي = حياتي."
+    },
+    {
+     "type": "solved",
+     "sectionCode": "C",
+     "question": "'نوان لفظ' نظم __________ صنف ۾ آهي. (نظم / نثر)",
+     "answer": "نظم"
+    },
+    {
+     "type": "solved",
+     "sectionCode": "D",
+     "question": "هن نظم جو هڪ بيت حفظ ڪريو ۽ ان جو مطلب بيان ڪريو.",
+     "answer": "هن نظم جو هڪ بيت: 'سنڌي شاعري شاهه جو مقام بلند آهي'. مطلب: شاهه عبداللطيف ٽائي سنڌي شاعري ۾ سڀ کان مٿاهون مقام رکي ٿو."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

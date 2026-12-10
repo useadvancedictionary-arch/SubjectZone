@@ -1,0 +1,884 @@
+{
+ "subjectId": "math_ix",
+ "grade": "class_ix",
+ "subject": "Mathematics",
+ "dataFile": "/data/class_ix_math.json",
+ "totalChapters": 16,
+ "totalQuestionsSolved": 1105,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Real and Complex Numbers",
+   "totalQuestions": 180,
+   "sections": [
+    {
+     "code": "EX1.1",
+     "name": "Exercise 1.1",
+     "count": 32
+    },
+    {
+     "code": "EX1.2",
+     "name": "Exercise 1.2",
+     "count": 33
+    },
+    {
+     "code": "EX1.3",
+     "name": "Exercise 1.3",
+     "count": 19
+    },
+    {
+     "code": "EX1.4",
+     "name": "Exercise 1.4",
+     "count": 21
+    },
+    {
+     "code": "EX1.5",
+     "name": "Exercise 1.5",
+     "count": 28
+    },
+    {
+     "code": "EX1.6",
+     "name": "Exercise 1.6",
+     "count": 16
+    },
+    {
+     "code": "RE1",
+     "name": "Review Exercise 1",
+     "count": 31
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX1.1",
+     "question": "Identify 1/5 as a rational or irrational number.",
+     "answer": "Rational number."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1.2",
+     "question": "Name the property: 1/2 + 2/3 = 2/3 + 1/2.",
+     "answer": "Commutative property of addition."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1.3",
+     "question": "Identify the radicand and index in &#8731;5.",
+     "answer": "Radicand = 5, index = 3."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1.4",
+     "question": "Simplify 3&#8309; / 3&sup2;.",
+     "answer": "3&sup3; = 27."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Logarithms",
+   "totalQuestions": 139,
+   "sections": [
+    {
+     "code": "EX2.1",
+     "name": "Exercise 2.1",
+     "count": 18
+    },
+    {
+     "code": "EX2.2",
+     "name": "Exercise 2.2",
+     "count": 17
+    },
+    {
+     "code": "EX2.3",
+     "name": "Exercise 2.3",
+     "count": 18
+    },
+    {
+     "code": "EX2.4",
+     "name": "Exercise 2.4",
+     "count": 18
+    },
+    {
+     "code": "EX2.5",
+     "name": "Exercise 2.5",
+     "count": 28
+    },
+    {
+     "code": "EX2.6",
+     "name": "Exercise 2.6",
+     "count": 13
+    },
+    {
+     "code": "RE2",
+     "name": "Review Exercise 2",
+     "count": 27
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX2.1",
+     "question": "Express 9700 in scientific notation.",
+     "answer": "9.7 &times; 10<sup>3</sup>"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.2",
+     "question": "Write 7<sup>3</sup> = 343 in logarithmic form.",
+     "answer": "log<sub>7</sub> 343 = 3"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.3",
+     "question": "Find the characteristic and mantissa of the logarithm of 8.",
+     "answer": "Characteristic = 0, Mantissa = 0.9031"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2.4",
+     "question": "By using table, find the number whose common logarithm is 3.56721.",
+     "answer": "3692"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Algebraic Expression and Formulas",
+   "totalQuestions": 112,
+   "sections": [
+    {
+     "code": "EX3.1",
+     "name": "Exercise 3.1",
+     "count": 36
+    },
+    {
+     "code": "EX3.2",
+     "name": "Exercise 3.2",
+     "count": 23
+    },
+    {
+     "code": "EX3.3",
+     "name": "Exercise 3.3",
+     "count": 24
+    },
+    {
+     "code": "EX3.4",
+     "name": "Exercise 3.4",
+     "count": 12
+    },
+    {
+     "code": "RE3",
+     "name": "Review Exercise 3",
+     "count": 17
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX3.1",
+     "question": "Examine whether 2xy<sup>2</sup> &minus; 3x<sup>2</sup> + 5y<sup>3</sup> &minus; 6 is a polynomial or not.",
+     "answer": "Polynomial."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.2",
+     "question": "Find a<sup>2</sup>+b<sup>2</sup> and ab when a+b = 8 and a&minus;b = 6.",
+     "answer": "a<sup>2</sup>+b<sup>2</sup> = 50, ab = 7"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.3",
+     "question": "Simplify &#8308;&radic;(81x<sup>&minus;8</sup>z<sup>4</sup>).",
+     "answer": "3z/x<sup>2</sup>"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3.4",
+     "question": "Rationalize the denominator of 1/(2 + &radic;3).",
+     "answer": "2 &minus; &radic;3"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Factorization",
+   "totalQuestions": 163,
+   "sections": [
+    {
+     "code": "EX4.1",
+     "name": "Exercise 4.1",
+     "count": 46
+    },
+    {
+     "code": "EX4.2",
+     "name": "Exercise 4.2",
+     "count": 16
+    },
+    {
+     "code": "EX4.3",
+     "name": "Exercise 4.3",
+     "count": 18
+    },
+    {
+     "code": "EX4.4",
+     "name": "Exercise 4.4",
+     "count": 16
+    },
+    {
+     "code": "EX4.5",
+     "name": "Exercise 4.5",
+     "count": 16
+    },
+    {
+     "code": "EX4.6",
+     "name": "Exercise 4.6",
+     "count": 11
+    },
+    {
+     "code": "EX4.7",
+     "name": "Exercise 4.7",
+     "count": 14
+    },
+    {
+     "code": "EX4.8",
+     "name": "Exercise 4.8",
+     "count": 9
+    },
+    {
+     "code": "RE4",
+     "name": "Review Exercise 4",
+     "count": 17
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX4.1",
+     "question": "Factorize 4x + 16y + 24z.",
+     "answer": "4(x + 4y + 6z)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.2",
+     "question": "Factorize a<sup>4</sup> + a<sup>2</sup>x<sup>2</sup> + x<sup>4</sup>.",
+     "answer": "(a<sup>2</sup> + x<sup>2</sup> + ax)(a<sup>2</sup> + x<sup>2</sup> &minus; ax)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.3",
+     "question": "Factorize (x<sup>2</sup> &minus; 4x &minus; 5)(x<sup>2</sup> &minus; 4x &minus; 12) &minus; 144.",
+     "answer": "(x &minus; 2)<sup>2</sup>(x &minus; 7)(x + 3)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4.4",
+     "question": "Factorize b<sup>3</sup> + 3b<sup>2</sup>c + 3bc<sup>2</sup> + c<sup>3</sup>.",
+     "answer": "(b + c)<sup>3</sup>"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Algebraic Manipulation",
+   "totalQuestions": 77,
+   "sections": [
+    {
+     "code": "EX5.1",
+     "name": "Exercise 5.1",
+     "count": 26
+    },
+    {
+     "code": "EX5.2",
+     "name": "Exercise 5.2",
+     "count": 10
+    },
+    {
+     "code": "EX5.3",
+     "name": "Exercise 5.3",
+     "count": 21
+    },
+    {
+     "code": "RE5",
+     "name": "Review Exercise 5",
+     "count": 20
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX5.1",
+     "question": "Find the HCF of 72x<sup>4</sup>y<sup>5</sup>z<sup>2</sup> and 120x<sup>3</sup>y<sup>6</sup>z<sup>8</sup> by factorization method.",
+     "answer": "HCF = 24x<sup>3</sup>y<sup>5</sup>z<sup>2</sup>"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5.2",
+     "question": "Simplify 4x/(x<sup>2</sup> + 2x + 1) + 3/(x + 1).",
+     "answer": "(7x + 3)/(x + 1)<sup>2</sup>"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5.3",
+     "question": "Find the square root of 36x<sup>2</sup> &minus; 60xy + 25y<sup>2</sup> by factorization method.",
+     "answer": "6x &minus; 5y"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE5",
+     "question": "State True or False: HCF of y<sup>2</sup> &minus; 4 and y &minus; 2 is y &minus; 2.",
+     "answer": "True"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Linear Equation and Inequalities",
+   "totalQuestions": 67,
+   "sections": [
+    {
+     "code": "EX6.1",
+     "name": "Exercise 6.1",
+     "count": 27
+    },
+    {
+     "code": "EX6.2",
+     "name": "Exercise 6.2",
+     "count": 12
+    },
+    {
+     "code": "EX6.3",
+     "name": "Exercise 6.3",
+     "count": 8
+    },
+    {
+     "code": "RE6",
+     "name": "Review Exercise 6",
+     "count": 20
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX6.1",
+     "question": "Solve the equation: &frac14;x = 5",
+     "answer": "x = 20"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.2",
+     "question": "Find the solution set: |2x + 1| = 6",
+     "answer": "{&minus;7/2, 5/2}"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6.3",
+     "question": "Find the solution set and illustrate on the number line: 2x &minus; 7 &gt; 6 + x, &forall; x &isin; N",
+     "answer": "{14, 15, 16, &hellip;} (x &gt; 13)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE6",
+     "question": "True / False: ay + b = 0, where a = 0, is a linear equation.",
+     "answer": "False"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Linear Graphs and their Applications",
+   "totalQuestions": 77,
+   "sections": [
+    {
+     "code": "EX7.1",
+     "name": "Exercise 7.1",
+     "count": 24
+    },
+    {
+     "code": "EX7.2",
+     "name": "Exercise 7.2",
+     "count": 16
+    },
+    {
+     "code": "EX7.3",
+     "name": "Exercise 7.3",
+     "count": 26
+    },
+    {
+     "code": "RE7",
+     "name": "Review Exercise 7",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX7.1",
+     "question": "Determine the x and y co-ordinate (abscissa and ordinate) of the point A(&minus;2, 2).",
+     "answer": "Abscissa = &minus;2, ordinate = 2"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.2",
+     "question": "Construct a table for the equation x + y = 6, satisfying the pair of values.",
+     "answer": "y = 6 &minus; x; y = &minus;3, &minus;2, &minus;1, 0, 1, 2, 3 &rarr; x = 9, 8, 7, 6, 5, 4, 3"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7.3",
+     "question": "Read the miles&ndash;kilometre conversion graph: convert 1 mile to kilometres.",
+     "answer": "1 mile &asymp; 1.6 km"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE7",
+     "question": "True / False: The Cartesian plane is also called the xy-plane.",
+     "answer": "True"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Quadratic Equations",
+   "totalQuestions": 70,
+   "sections": [
+    {
+     "code": "EX8.1",
+     "name": "Exercise 8.1",
+     "count": 16
+    },
+    {
+     "code": "EX8.2",
+     "name": "Exercise 8.2",
+     "count": 12
+    },
+    {
+     "code": "EX8.3",
+     "name": "Exercise 8.3",
+     "count": 14
+    },
+    {
+     "code": "EX8.4",
+     "name": "Exercise 8.4",
+     "count": 6
+    },
+    {
+     "code": "RE8",
+     "name": "Review Exercise 8",
+     "count": 22
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX8.1",
+     "question": "Solve the equation by factorization: x<sup>2</sup> + 5x + 6 = 0",
+     "answer": "x = &minus;2 or x = &minus;3"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.2",
+     "question": "Solve by the quadratic formula: x<sup>2</sup> &minus; 2x = 15",
+     "answer": "x = 5 or x = &minus;3"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.3",
+     "question": "Solve: x<sup>4</sup> &minus; 8x<sup>2</sup> &minus; 9 = 0",
+     "answer": "x = &plusmn;3 or x = &plusmn;i"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8.4",
+     "question": "Solve the radical equation: x + &radic;(x + 5) = 7",
+     "answer": "x = 4"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Congruent Triangles",
+   "totalQuestions": 31,
+   "sections": [
+    {
+     "code": "EX9.1",
+     "name": "Exercise 9.1",
+     "count": 4
+    },
+    {
+     "code": "EX9.2",
+     "name": "Exercise 9.2",
+     "count": 3
+    },
+    {
+     "code": "EX9.3",
+     "name": "Exercise 9.3",
+     "count": 4
+    },
+    {
+     "code": "EX9.4",
+     "name": "Exercise 9.4",
+     "count": 4
+    },
+    {
+     "code": "RE9",
+     "name": "Review Exercise 9",
+     "count": 16
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX9.1",
+     "question": "In the adjacent figure, m AB = m CB and &ang;A &cong; &ang;C. Prove that &Delta;ABD &cong; &Delta;CBE.",
+     "answer": "&Delta;ABD &cong; &Delta;CBE (by A.S.A.)"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.2",
+     "question": "ABC is a triangle in which m&ang;A = 35&deg; and m&ang;B = 100&deg;, BD &perp; AC. Prove that &Delta;BDC is an isosceles triangle.",
+     "answer": "&Delta;BDC is isosceles (DB &cong; DC)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.3",
+     "question": "ABC is an isosceles triangle. D is the mid-point of base BC. Prove that AD bisects &ang;A and AD &perp; BC.",
+     "answer": "AD bisects &ang;A and AD &perp; BC."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9.4",
+     "question": "Prove that the perpendiculars from the vertices of the base to opposite sides of an isosceles triangle are congruent.",
+     "answer": "The two perpendiculars are congruent."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Parallelograms and Triangles",
+   "totalQuestions": 35,
+   "sections": [
+    {
+     "code": "EX10.1",
+     "name": "Exercise 10.1",
+     "count": 5
+    },
+    {
+     "code": "EX10.2",
+     "name": "Exercise 10.2",
+     "count": 5
+    },
+    {
+     "code": "EX10.3",
+     "name": "Exercise 10.3",
+     "count": 5
+    },
+    {
+     "code": "EX10.4",
+     "name": "Exercise 10.4",
+     "count": 3
+    },
+    {
+     "code": "EX10.5",
+     "name": "Exercise 10.5",
+     "count": 3
+    },
+    {
+     "code": "RE10",
+     "name": "Review Exercise 10",
+     "count": 14
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX10.1",
+     "question": "Prove that the line joining the mid-points of two opposite sides of a parallelogram is parallel to the other sides.",
+     "answer": "The joining line is parallel to the other two sides."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.2",
+     "question": "Prove that a quadrilateral is a parallelogram if its opposite angles are congruent.",
+     "answer": "The quadrilateral is a parallelogram."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.3",
+     "question": "If the line segment joining the mid-points of two sides of a triangle is parallel to the third side and its length is 4 cm, what is the length of the third side?",
+     "answer": "8 cm"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10.4",
+     "question": "If the three medians of a triangle are congruent, prove that the triangle is equilateral.",
+     "answer": "The triangle is equilateral."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Line Bisectors and Angles Bisectors",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "EX11.1",
+     "name": "Exercise 11.1",
+     "count": 5
+    },
+    {
+     "code": "EX11.2",
+     "name": "Exercise 11.2",
+     "count": 3
+    },
+    {
+     "code": "EX11.3",
+     "name": "Exercise 11.3",
+     "count": 3
+    },
+    {
+     "code": "RE11",
+     "name": "Review Exercise 11",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX11.1",
+     "question": "Prove that the point of intersection of the right bisectors of any two sides of a triangle is equidistant from all the vertices of the triangle.",
+     "answer": "The point is equidistant from all three vertices."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11.2",
+     "question": "Prove that in an acute triangle the circumcentre falls in the interior of the triangle.",
+     "answer": "The circumcentre lies inside an acute triangle."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11.3",
+     "question": "Two isosceles triangles have a common base; prove that the line joining the vertices bisects the common base at right angle.",
+     "answer": "The line joining the vertices is the right bisector of the common base."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE11",
+     "question": "Prove that, if two altitudes of a triangle are congruent, the triangle is an isosceles.",
+     "answer": "The triangle is isosceles."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Sides and Angles of a Triangle",
+   "totalQuestions": 14,
+   "sections": [
+    {
+     "code": "EX12.1",
+     "name": "Exercise 12.1",
+     "count": 3
+    },
+    {
+     "code": "RE12",
+     "name": "Review Exercise 12",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX12.1",
+     "question": "O is an interior point of the &Delta;ABC. Show that m OA + m OB + m OC &gt; &frac12;(m AB + m BC + m CA).",
+     "answer": "OA + OB + OC &gt; &frac12;(AB + BC + CA)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE12",
+     "question": "True or False: The sum of the two sides of a triangle is greater than the third side.",
+     "answer": "True"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Practical Geometry - Triangles",
+   "totalQuestions": 40,
+   "sections": [
+    {
+     "code": "EX13.1",
+     "name": "Exercise 13.1",
+     "count": 11
+    },
+    {
+     "code": "EX13.2",
+     "name": "Exercise 13.2",
+     "count": 11
+    },
+    {
+     "code": "EX13.3",
+     "name": "Exercise 13.3",
+     "count": 4
+    },
+    {
+     "code": "RE13",
+     "name": "Review Exercise 13",
+     "count": 14
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX13.1",
+     "question": "Construct &Delta;PQR such that m PQ = m QR = 4.6 cm and m&ang;Q = 35&deg;.",
+     "answer": "Construction of an isosceles triangle with equal sides 4.6 cm and included angle 35&deg;."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX13.2",
+     "question": "Take a triangle and draw the medians; prove that they are concurrent.",
+     "answer": "The three medians are concurrent (at the centroid)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX13.3",
+     "question": "Construct a rectangle whose adjacent sides are 2.5 cm and 5 cm respectively. Construct a square having area equal to the given rectangle.",
+     "answer": "Square of side &radic;(2.5 &times; 5) = &radic;12.5 &asymp; 3.54 cm."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE13",
+     "question": "Fill in the blank: The side of a right triangle opposite to the right angle is ________.",
+     "answer": "hypotenuse"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Theorems Related with Area",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "EX14.1",
+     "name": "Exercise 14.1",
+     "count": 8
+    },
+    {
+     "code": "RE14",
+     "name": "Review Exercise 14",
+     "count": 14
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX14.1",
+     "question": "In the given figure ABCD is a parallelogram and EFCD is a rectangle, also AL &perp; DC. Prove that (i) &#9632;ABCD = &#9632;EFCD, (ii) &#9632;ABCD = mDC &times; mAL.",
+     "answer": "(i) &#9632;ABCD = &#9632;EFCD. (ii) &#9632;ABCD = mDC &times; mAL."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE14",
+     "question": "True or False: Area of a closed figure means the region enclosed by the bounding lines of the figure.",
+     "answer": "True"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Projection of a side of a Triangle",
+   "totalQuestions": 13,
+   "sections": [
+    {
+     "code": "EX15.1",
+     "name": "Exercise 15.1",
+     "count": 4
+    },
+    {
+     "code": "EX15.2",
+     "name": "Exercise 15.2",
+     "count": 4
+    },
+    {
+     "code": "RE15",
+     "name": "Review Exercise 15",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX15.1",
+     "question": "Find the length of AB and the area of &Delta;ABC when mAC = 3 cm, mBC = 6 cm and m&ang;C = 120&deg;.",
+     "answer": "mAB = 3&radic;7 cm, Area = 9&radic;3 / 2 cm<sup>2</sup>."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX15.2",
+     "question": "In &Delta;ABC, m&ang;A = 30&deg;, prove that (mBC)<sup>2</sup> = (mAC)<sup>2</sup> + (mAB)<sup>2</sup> &minus; &radic;3(mAB)(mAC).",
+     "answer": "(mBC)<sup>2</sup> = (mAC)<sup>2</sup> + (mAB)<sup>2</sup> &minus; &radic;3(mAB)(mAC)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE15",
+     "question": "Fill in the blank: In a right-angled &Delta;ABC, (mAB)<sup>2</sup> + ________ = (mAC)<sup>2</sup>.",
+     "answer": "(mBC)<sup>2</sup>"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Introduction to Coordinate Geometry/Analytical Geometry",
+   "totalQuestions": 45,
+   "sections": [
+    {
+     "code": "EX16.1",
+     "name": "Exercise 16.1",
+     "count": 9
+    },
+    {
+     "code": "EX16.2",
+     "name": "Exercise 16.2",
+     "count": 11
+    },
+    {
+     "code": "EX16.3",
+     "name": "Exercise 16.3",
+     "count": 9
+    },
+    {
+     "code": "RE16",
+     "name": "Review Exercise 16",
+     "count": 16
+    }
+   ],
+   "samples": [
+    {
+     "type": "sq",
+     "sectionCode": "EX16.1",
+     "question": "Using the distance formula find the distance between the points (&minus;4, 5) and (6, 6).",
+     "answer": "d = &radic;101 units."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX16.2",
+     "question": "Show that the points P(&minus;3, &minus;4), Q(2, 6) and R(0, 2) are collinear.",
+     "answer": "The points P, Q and R are collinear."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX16.3",
+     "question": "Find the mid-point of the pair of points A(2, 6) and B(&minus;4, 8) using the mid-point formula.",
+     "answer": "Mid-point = (&minus;1, 7)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "RE16",
+     "question": "True or False: R is the mid-point of PQ if R is lying between P and Q.",
+     "answer": "True"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

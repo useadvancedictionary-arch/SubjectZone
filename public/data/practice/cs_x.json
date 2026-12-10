@@ -1,0 +1,174 @@
+{
+  "subjectId": "cs_x",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "Study this algorithm: Step 1 Start; Step 2 Read A and B; Step 3 If A > B print A + B, else print A × B; Step 4 End. What is printed when A = 6 and B = 9?",
+      "options": [
+        "15",
+        "54",
+        "9",
+        "3"
+      ],
+      "correctAnswer": "(b) 54",
+      "answer": "With A = 6 and B = 9 the condition A > B is false, so the else branch is followed and the algorithm prints A × B = 6 × 9 = 54. The sum 15 would be printed only if 6 were the greater number, while 3 is the difference and 9 is merely the value of B; the algorithm prints neither of those.",
+      "explanation": "Traces a decision step instead of asking what an algorithm is; students who add the two inputs out of habit choose 15."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "A student changes a single line of a source file and must then translate the whole file again before the program can run, because translation is done all at once rather than line by line. Which translator is being used?",
+      "options": [
+        "an interpreter",
+        "a compiler",
+        "an assembler",
+        "a debugger"
+      ],
+      "correctAnswer": "(b) a compiler",
+      "answer": "A compiler translates the entire source code at once into object code, so after any edit the complete file has to be translated again before execution. An interpreter works line by line, translating and running each statement in turn, so it does not require a separate whole-file translation step. An assembler converts assembly mnemonics into machine code, and a debugger only helps to locate faults while the program runs.",
+      "explanation": "Applies the all-at-once versus line-by-line distinction to a study workflow instead of asking for the definition of each translator."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "What does this fragment display: int x = 4; then cout << x++ << endl; then cout << ++x << endl;",
+      "options": [
+        "4 then 6",
+        "5 then 6",
+        "4 then 5",
+        "5 then 5"
+      ],
+      "correctAnswer": "(a) 4 then 6",
+      "answer": "The first statement uses post-increment, so the current value 4 is sent to cout and x is increased to 5 only afterwards. The second statement uses pre-increment, which raises x to 6 before the value is printed, so 6 is displayed. The two lines of output are therefore 4 and 6.",
+      "explanation": "Separates post-increment from pre-increment across two statements, where the result is unambiguous; choosing 5 then 6 means the post-increment was treated as if it happened before printing."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "What is printed by cout << 10 % 3 + 10 / 3; when all the operands are integers?",
+      "options": [
+        "3.33",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "(c) 4",
+      "answer": "The % and / operators have the same precedence and are evaluated from left to right, so 10 % 3 gives the remainder 1 and 10 / 3 between two integers gives 3, because the fractional part is dropped. The addition then produces 1 + 3 = 4. The value 3.33 would appear only if the division kept its fraction, which integer division does not.",
+      "explanation": "Combines operator precedence with integer division; the answer 3.33 or 3 comes from ignoring one of the two operators."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "What is printed by this loop: int i = 1; while (i <= 5) { cout << i * i << \" \"; i += 2; }",
+      "options": [
+        "1 4 9 16 25",
+        "1 9 25",
+        "1 3 5",
+        "1 2 3 4 5"
+      ],
+      "correctAnswer": "(b) 1 9 25",
+      "answer": "The counter starts at 1 and grows by 2 each time, so the value tested is 1, then 3, then 5; the next value 7 fails the test i <= 5 and the loop ends. The squares printed are therefore 1, 9 and 25. The sequence 1 4 9 16 25 appears only if i is increased by 1 instead of 2.",
+      "explanation": "Checks that the update part of a while loop is read correctly; most errors come from reading i += 2 as i++."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A function is defined as int checkEvenOdd(int num) and later called with the statement checkEvenOdd(n). Which sentence names the two identifiers correctly?",
+      "options": [
+        "n is the formal parameter and num is the actual parameter",
+        "num is the formal parameter and n is the actual parameter",
+        "both n and num are formal parameters",
+        "both n and num are actual parameters"
+      ],
+      "correctAnswer": "(b) num is the formal parameter and n is the actual parameter",
+      "answer": "num appears in the function header, so it is the formal parameter that receives a value when the function is called. n appears in the calling statement, so it is the actual parameter whose value is passed into the function. At run time the actual parameter n supplies the value, which is copied into the formal parameter num.",
+      "explanation": "Applies the formal versus actual distinction to a concrete call; the two are easily mixed up because both names stand for the same value at run time."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "The two inputs of a NAND gate are A = 1 and B = 0. What is the output, and why?",
+      "options": [
+        "1, because a NAND gate gives 0 only when all its inputs are 1",
+        "0, because one of the inputs is 0",
+        "0, because the two inputs are different",
+        "1, because a NAND gate behaves exactly like an AND gate"
+      ],
+      "correctAnswer": "(a) 1, because a NAND gate gives 0 only when all its inputs are 1",
+      "answer": "A NAND gate is an AND gate followed by a NOT gate. With A = 1 and B = 0 the AND part produces 0, and the NOT part complements it to 1. Equivalently, the output of a NAND gate is 0 only when every input is 1, so with one input at 0 the result must be 1.",
+      "explanation": "Tests the NAND truth table with reasoning attached; the common error is to treat NAND as an ordinary AND gate and answer 0."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "A sprite must keep gliding across the Stage again and again until the user clicks the stop sign. Which Control block fits this requirement?",
+      "options": [
+        "repeat 10",
+        "forever",
+        "wait 1 seconds",
+        "if ... then"
+      ],
+      "correctAnswer": "(b) forever",
+      "answer": "The forever block repeats the blocks inside it without any stopping condition, so the glide continues until the program is stopped manually with the stop sign. repeat 10 would stop the sprite after ten repetitions, wait only pauses the script for a given time, and if ... then is a decision rather than a loop.",
+      "explanation": "Contrasts an endless loop with a fixed-count loop in a concrete requirement; repeat 10 is chosen by students who overlook the words until the user stops it."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "An array is declared to hold the marks of 8 students, and the marks are stored starting from index 0. Which index holds the last student's marks, and why is an index needed at all?",
+      "answer": "Because indices begin at 0, the eight elements occupy indices 0 to 7, so the last student's marks are stored at index 7 and not at index 8. The index uniquely identifies an element and lets the program reach that element directly instead of walking through the whole array. Using index 8 would point one position past the stored data, outside the array.",
+      "explanation": "Tests zero-based counting and the purpose of direct access; the usual error is to use the number of elements (8) as the last index."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "Using the C++ rules for naming variables, decide whether each of these names is valid and give the reason: total_marks, 2ndMark, float, my age.",
+      "answer": "total_marks is valid because it starts with a letter and contains only letters and an underscore. 2ndMark is invalid because a variable name cannot begin with a digit. float is invalid because it is the reserved word of a data type, and a reserved word cannot be used as a name. my age is invalid because a name cannot contain whitespace.",
+      "explanation": "Checks the naming rules one by one on concrete examples; students often accept names that start with a digit or contain a space."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "Describe the output produced on screen by the single statement: cout << \"Name\\tAge\\nAli\\t15\";",
+      "answer": "First the characters Name are printed. The \\t escape sequence then moves the cursor to the next tab stop, so Age appears on the same line, separated horizontally from Name. The \\n sequence moves the cursor to the beginning of the next line, where Ali is printed, and the second \\t shifts the cursor to the next tab stop before 15 is printed. The result is two lines with the second column roughly aligned.",
+      "explanation": "Requires combining the vertical effect of \\n with the horizontal effect of \\t; a common mistake is to expect \\t to start a new line."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "Inside a helper function the programmer wants the entire program to stop at once. Should exit() or return be used here, and what would the other statement do?",
+      "answer": "exit() should be used, because it closes the whole program immediately from wherever it is called, no matter which function contains the call. A return statement only sends a value back to the calling function and ends the current function, after which the rest of the program continues to run. That is why return inside a deeply called function ends just that function, while the program lives on.",
+      "explanation": "Contrasts closing the program with leaving a single function; students often confuse the two when both appear near the end of a program."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A loop prints the numbers 1 to 10, but the programmer wants 5 to be left out while the loop still reaches 10. Which jump statement should be used, and what goes wrong if the other jump statement is used instead?",
+      "answer": "continue should be used where the printing happens when the counter equals 5: it sends control back to the top of the loop, so only that one iteration is cut short and the loop carries on with 6. If break were used at that point, control would leave the loop altogether, so 6 to 10 would never be printed. continue therefore skips one iteration, whereas break abandons the loop.",
+      "explanation": "Tests the difference between skipping an iteration and leaving the loop; a frequent mistake is to expect break to skip only the matching value."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A programmer declares int total inside a function and then tries to print total from main, and the compiler reports an error. Explain the reason using the idea of local variables.",
+      "answer": "Any variable declared inside a function definition is local to that function: it is created when the function is called and destroyed when the function ends. Its name is therefore visible only within that function, so main cannot see total at all. To make the value available outside, the function should return it, or the variable must be declared outside all functions so that every function can access it.",
+      "explanation": "Checks the lifetime and visibility of local variables rather than their definition; students often assume a name declared anywhere is usable everywhere."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "A circuit has to produce the complement of A AND B. Describe how to build it from basic gates, and give the equivalent expression obtained from De Morgan's theorem.",
+      "answer": "Feed A and B into an AND gate and pass that output through a NOT gate, which gives NOT (A AND B). De Morgan's theorem states that NOT (A AND B) = (NOT A) OR (NOT B), so the same output can be built by inverting A and B separately and combining the two inverted signals in an OR gate. The two arrangements are logically equivalent, which is why the NAND gate is called a universal gate.",
+      "explanation": "Asks for the gate-level translation of De Morgan's second form; students often keep the final gate as AND instead of changing it to OR."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "The Scratch Stage is 480 by 360 pixels with its centre at (0, 0). A script sends the sprite to x = 250, y = 100. What problem arises, and what value should be used instead?",
+      "answer": "The x coordinate ranges from -240 to +240 and the y coordinate from -180 to +180, so x = 250 lies outside the Stage on the right-hand side, even though y = 100 is within the vertical range. The sprite cannot take up that position on the visible Stage. Reducing x to 240 or less, for example x = 240 with y = 100, keeps the sprite at the right edge but still on the Stage.",
+      "explanation": "Tests the actual coordinate ranges of the Stage rather than the purpose of the go to x-y block; students often remember only that the centre is (0, 0)."
+    }
+  ]
+}

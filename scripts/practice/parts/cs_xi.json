@@ -1,0 +1,174 @@
+{
+  "subjectId": "cs_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "A bank is replacing its cheque-clearing software. The rules are fixed by the regulator, all requirements are written and approved before work starts, and auditors expect complete documentation for every phase. Which development approach fits this project best?",
+      "options": [
+        "Agile, because short sprints let the bank change requirements while coding is in progress",
+        "Waterfall, because each phase is finished and documented before the next one begins",
+        "A single sprint of black-box testing, because testing can replace requirement analysis",
+        "Maintenance, because an existing system is being replaced"
+      ],
+      "correctAnswer": "(b) Waterfall, because each phase is finished and documented before the next one begins",
+      "answer": "Waterfall is linear and sequential: requirements, design, coding, testing and deployment are completed one after the other, requirements are frozen early and each phase leaves a document behind. That matches a regulator-fixed scope where the documentation itself is an audit requirement. Agile is iterative and suits projects whose requirements are uncertain and whose customer can give feedback between sprints, which is not the case here. Maintenance is not a development model at all; it is the work done on software after it has been delivered.",
+      "explanation": "Applies the stability-of-requirements and documentation criteria to a concrete project instead of asking for a definition of each model."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "A laptop on a college LAN already knows the IP address of the file server, but before it can send an Ethernet frame on the local cable it needs the server's hardware address. Which protocol supplies that mapping?",
+      "options": [
+        "ARP, which maps a known IP address to a MAC address on a LAN",
+        "ICMP, which carries echo requests and replies",
+        "TCP, which numbers and acknowledges segments",
+        "IP, which routes packets between networks"
+      ],
+      "correctAnswer": "(a) ARP, which maps a known IP address to a MAC address on a LAN",
+      "answer": "The MAC address is the 48-bit physical address burned into the network interface card, and it is the address the Data Link layer uses to deliver a frame inside one local network. ARP is the protocol that takes the IP address the laptop already has and returns the matching MAC address, so the frame can be addressed to the right card. ICMP is used by tools such as ping, TCP is a transport protocol concerned with reliable delivery, and IP performs logical addressing and routing between networks rather than resolving hardware addresses.",
+      "explanation": "Turns the MAC versus IP distinction into the question of which protocol performs the lookup; students often answer IP because IP addresses are the ones they can see."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "A technician runs ping and the summary reads: Packets: Sent = 4, Received = 3, Lost = 1 (25% loss). Which protocol and OSI layer are involved, and what does this result tell the technician about the connection?",
+      "answer": "Ping uses ICMP Echo Request and Echo Reply messages, which travel inside IP packets at the Network layer (Layer 3) of the OSI model. The three replies prove that the local link, the IP configuration and the route are working, that the name was resolved to an address and that the destination is reachable, while the round-trip times reported show the latency. The single lost probe means one quarter of the requests never came back, which points to an intermittent or congested path rather than a dead connection. The technician should repeat the test and compare the loss and timings before deciding that the link is faulty.",
+      "explanation": "Reads a partly successful result rather than a perfect one; students often treat any reply at all as proof that the network is fully healthy."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Binary search is run on the sorted list A = [3, 8, 12, 19, 24, 31, 40, 55], using positions 1 to 8, to find the value 24. At which position is it reported, and how many elements are examined on the way?",
+      "options": [
+        "Position 5, after three elements have been examined",
+        "Position 5, after all eight elements have been examined",
+        "Position 6, after two elements have been examined",
+        "The value is reported as absent, because 24 is not in the middle of the list"
+      ],
+      "correctAnswer": "(a) Position 5, after three elements have been examined",
+      "answer": "BEG = 1 and END = 8 give MID = 4, and A[4] = 19 is smaller than 24, so BEG becomes 5. The next MID is the integer part of (5 + 8) / 2 = 6, and A[6] = 31 is larger than 24, so END becomes 5. Now MID = 5 and A[5] = 24, so the position 5 is reported after the elements 19, 31 and 24 have been examined. Binary search never scans the whole list, which is why eight elements need only three comparisons.",
+      "explanation": "Tests the halving rule on fresh data; the usual errors are taking 6.5 literally as the middle position or assuming every element must be checked."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A register lists 12 names in random order. The selection method described in the chapter is used to arrange them in descending alphabetical order. What is the maximum number of comparisons needed, and how does descending order change the procedure?",
+      "answer": "Selection sort repeatedly scans the unsorted part of the list, picks the required name and swaps it into the next position, so the total comparisons are 12 × 11 / 2 = 66. For ascending order the smallest name is chosen each pass; for descending order the same procedure is used with the comparison reversed, so the alphabetically last name is placed first and the process continues towards A. Each pass needs one comparison fewer than the pass before it, and eleven passes place all twelve names. The order of the result changes but the running time does not, because the selection still scans the remaining names in every pass.",
+      "explanation": "Recomputes the chapter's 40-name figure for a new size and asks for the effect of reversing the comparison; a common slip is to use 12 × 12."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A class list of 30 names is stored in the order in which students were admitted, not in alphabetical order. A student uses binary search to look for one name, types it correctly, and is told the name is not present. Explain why the method failed and what should be done first.",
+      "answer": "Binary search reads the middle element and then discards the half that cannot contain the target, which is only valid when the list is ordered. In an unordered list the half that is thrown away may still hold the name, so the search can shrink the range to nothing and report that the target is absent. The register must therefore be sorted alphabetically first and kept in that order, and then the same BEG, MID and END procedure works. If the list is sorted only rarely, plain linear search that examines every entry is the safer choice because it needs no ordering.",
+      "explanation": "Links the sorted-data precondition to a concrete wrong answer; students often believe binary search fails only when the list is very large."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "With a = 17 and b = 5, what does the statement print(a // b, a % b, a ** 2) display?",
+      "options": [
+        "3.4 2 289",
+        "3 2 289",
+        "3 2 34",
+        "2 3 289"
+      ],
+      "correctAnswer": "(b) 3 2 289",
+      "answer": "The // operator is floor division, so 17 // 5 gives 3 and drops the remainder. The % operator returns the remainder of the integer division, and 17 = 3 × 5 + 2, so 17 % 5 is 2. The ** operator raises the left operand to the power of the right one, so 17 ** 2 is 289. The three printed values are therefore 3, 2 and 289; 3.4 comes from true division with /, and 34 would be multiplication instead of exponentiation.",
+      "explanation": "Separates floor division, modulus and exponentiation in one trace; students who read // as / or ** as * land on the wrong option."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A program contains the line marks = int(input(\"Marks: \")) and the user types the word ninety. The program stops with an error message and no later statement runs. Which type of error is this?",
+      "options": [
+        "A syntax error, because the line is not written in valid Python",
+        "A logical error, because the program finishes and prints a wrong result",
+        "A runtime error, because the code is valid but the conversion fails while the program runs",
+        "No error at all, because input() always returns a number"
+      ],
+      "correctAnswer": "(c) A runtime error, because the code is valid but the conversion fails while the program runs",
+      "answer": "input() always returns a string, so the text ninety is passed to int(), which cannot convert it into a whole number; Python raises an exception while the program is running, exactly like int(\"abc\") does. A syntax error would stop the program before it started at all, because the parser could not understand the line. A logical error is the opposite case: the program runs to the end without any message but produces a wrong result because the logic is wrong. The prompt therefore reads as valid code that fails only when the data reaches it.",
+      "explanation": "Classifies an error from its symptom; students tend to call every crash a syntax error because both stop the program."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "State exactly what is printed by this fragment, including how many lines appear and the content of the last line: for i in range(1, 4): then on the next indented line for j in range(1, 4): and then print(i, j).",
+      "answer": "range(1, 4) produces 1, 2 and 3, so the outer loop runs three times while the inner loop runs three times for each outer value, giving 3 × 3 = 9 printed lines. Each line shows the outer value and then the inner value separated by a space: 1 1, 1 2, 1 3, 2 1, 2 2, 2 3, 3 1, 3 2 and 3 3. The last line printed is therefore 3 3. The count is a product, not a sum, because the inner loop starts again from 1 every time the outer loop repeats.",
+      "explanation": "Checks whether the inner loop is seen to restart for every outer iteration; a frequent mistake is to expect only three lines."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A teacher's program must store every student's roll number together with that student's marks, and later fetch the marks when a roll number is typed. Which built-in Python data type suits this best, which type would be a poor choice, and why?",
+      "answer": "A dictionary suits this best because it stores key-value pairs such as {\"XI-07\": 78} and returns the marks directly when the roll number is used as the key. A set is a poor choice: it holds only unique items, has no keys and gives no way to attach marks to a roll number. A tuple can hold one student's (roll, marks) pair, but it is immutable and cannot be looked up by key, and a list would have to be scanned entry by entry to find the right roll number.",
+      "explanation": "Matches a stated requirement, lookup by key, to the properties of each type; students often pick a list simply because it is the first collection they learned."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A Student table has two fields that are each unique and never blank: RollNo and CNIC. The designer selects RollNo as the primary key. What is CNIC in the finished design?",
+      "options": [
+        "An alternate key, because it is a candidate key that was not chosen as the primary key",
+        "A foreign key, because it will appear in other tables",
+        "A second primary key, because it is also unique and never blank",
+        "A junction key, because it links two tables together"
+      ],
+      "correctAnswer": "(a) An alternate key, because it is a candidate key that was not chosen as the primary key",
+      "answer": "A candidate key is a field that is unique and minimal, so both RollNo and CNIC qualify. One of those candidate keys becomes the primary key chosen to identify each record, and the remaining candidate keys are called alternate keys, which leaves CNIC as an alternate key. A foreign key is different: it is a field in another table whose values must match this table's primary key. A table can have only one primary key, and a junction table stores the keys of two entities to resolve a many-to-many relationship.",
+      "explanation": "Applies the key vocabulary to a design decision; students mix up alternate keys with foreign keys because both are keys that are not the primary one."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A shopkeeper wants one chart that shows, for last year only, what share of total sales came from each of five product categories. Which chart should be chosen?",
+      "options": [
+        "A line chart, because it shows how values change over time",
+        "A pie chart, because it shows each category's share of the whole",
+        "A column chart, because it puts the category totals side by side",
+        "A grouped query, because it summarizes the records into categories"
+      ],
+      "correctAnswer": "(b) A pie chart, because it shows each category's share of the whole",
+      "answer": "The requirement is a share of one total for a single period, and a pie chart is the form that shows parts of a whole, so each category becomes one slice of the same circle. A line chart is meant for trends over time and here there is only one year, so it has nothing to plot along the time axis. A column chart compares category totals side by side but does not show their proportion of the total directly. Group by is a query operation that collapses records into categories, not a chart type, although its result is what would be charted.",
+      "explanation": "Chooses a chart from a stated purpose; students often pick a column chart whenever categories are involved, ignoring the word share."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A school database has a Class table and a Student table, and Student stores ClassID as a foreign key. A clerk tries to delete the XI-A row from Class while 40 students still refer to it. What does referential integrity require here, and which rule would let the clerk finish the deletion?",
+      "answer": "Referential integrity requires every foreign-key value to match an existing primary-key value in the related table or to be null, so no student row may point to a class that no longer exists. The DBMS checks this when rows are deleted, and the deletion of XI-A is therefore rejected or blocked while 40 students still refer to it, which prevents orphan records. If the school really wants the class removed together with its students, the cascade delete rule can be applied so the child rows referring to XI-A are deleted automatically. Otherwise the students must first be moved to another ClassID and only then may the class row be removed.",
+      "explanation": "Asks for the rule and the escape route instead of a definition of referential integrity; students often forget that deleting a parent row is blocked by default."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "In a poultry shed a controller reads the temperature, and when the reading rises above 30 degrees it switches on an exhaust fan until the air cools. Which statement labels the parts correctly?",
+      "options": [
+        "The temperature probe is the actuator and the exhaust fan is the sensor",
+        "The exhaust fan is the actuator and the temperature probe is the sensor",
+        "Both the probe and the fan are sensors, because both are wired to the controller",
+        "Both are actuators, because the controller commands both of them"
+      ],
+      "correctAnswer": "(b) The exhaust fan is the actuator and the temperature probe is the sensor",
+      "answer": "A sensor detects a change in a physical condition such as temperature and converts it into an electrical signal for the controller, which is exactly what the temperature probe does. An actuator converts an electrical command into a physical action, and switching on a fan, motor, relay, valve or pump is such an action, so the fan is the actuator. The controller is the part that compares the reading with the threshold and issues the command; it is neither sensor nor actuator.",
+      "explanation": "Applies the input/output distinction to a new pair of devices; students often call the fan a sensor because it belongs to the same measuring loop."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A town installs street lights that switch on when the ambient light falls below a set level and dim when no movement is detected. Identify the sensors and the actuator, describe how the system works, and give one benefit and one challenge.",
+      "answer": "A light sensor measures the ambient brightness and a motion sensor detects passing pedestrians or vehicles, so both are inputs to the controller. The controller compares the readings with its thresholds and sends commands over Wi-Fi, a mobile network or LoRa to the LED lamp, which is the actuator that switches on, brightens or dims; the lamp status is reported to a dashboard so the town staff can see and override it. The benefit is electricity saved, because lamps are not kept at full brightness on empty streets. The challenges are connectivity, power supply and maintenance of the field devices.",
+      "explanation": "Asks for the sense, transmit, decide, act and report chain in a fresh application; students often list devices without linking a reading to the action it causes."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "In a village school, lessons are shared through an online portal, but the electricity fails for several hours each day and many students have no device at home. Which impacts of computing does this situation show, and what does responsible use of the technology require from the school?",
+      "answer": "This is the digital divide: access to devices, internet and electricity is unequal, so the benefits of the portal are not shared by all students. It also shows the vulnerability that comes with over-dependence, because when the power or the connection fails, work that exists only online stops. Responsible use means keeping offline copies of the material, planning lessons that do not need the network every day, and providing shared devices or printed notes so that students without a device are not excluded.",
+      "explanation": "Links two named impacts to a concrete situation and asks for a remedy; students often describe only the convenience of online material and ignore who is left out."
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+ "subjectId": "english_x",
+ "grade": "class_x",
+ "subject": "Secondary Stage English",
+ "dataFile": "/data/class_x_english.json",
+ "totalChapters": 6,
+ "totalQuestionsSolved": 84,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Contributions of Notable Leaders",
+   "totalQuestions": 36,
+   "sections": [
+    {
+     "code": "U11",
+     "name": "Unit 1 Reading Comprehension",
+     "count": 22
+    },
+    {
+     "code": "U12",
+     "name": "Unit 1 Oral Communication",
+     "count": 3
+    },
+    {
+     "code": "U13",
+     "name": "Unit 1 Language Practice",
+     "count": 8
+    },
+    {
+     "code": "U14",
+     "name": "Unit 1 Writing",
+     "count": 1
+    },
+    {
+     "code": "U15",
+     "name": "Unit 1 Study Skills",
+     "count": 1
+    },
+    {
+     "code": "U16",
+     "name": "Unit 1 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U11",
+     "question": "Why did the author climb the topmost steeple?",
+     "answer": "The author climbed the topmost steeple to hear the voice of God. He thought God would be found in high, sacred places like church steeples."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U12",
+     "question": "Organize the mixed-up points about diseases and health.",
+     "answer": "The correct order is: (a) I believe that medicines from parents/grandparents are better than doctors. (b) Health is most important, we should protect it. (c) Some illnesses go away on their own. (d) This doesn't make sense, but I'll go with your idea. (e) I don't agree, doctors give us lead to other problems. (f) Yes, that makes sense. (g) We should see a doctor for health problems lasting more than 2-3 days. (h) Not treating diseases properly can lead to bigger problems."
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U13",
+     "question": "Add capital letters and punctuation: \"moreover i have seen his picture in magazines on television and in movies\"",
+     "answer": "Moreover, I have seen his picture in magazines, on television, and in movies."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U14",
+     "question": "Write a paragraph about \"The Voice of God\" poem using pre-writing strategy.",
+     "answer": "The poem \"The Voice of God\" by Louis I. Newman teaches us that God is not found in high places like steeples or mountains. The poet climbed to the topmost steeple to hear God's voice, but God told him to go down among the people. The message is clear: God lives in our communities, in our service to others, and in human connections. True spirituality is not about isolation in sacred spaces but about engaging with humanity. We should look for God in the faces of the poor, the needy, and our fello…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Labour and People's Rights",
+   "totalQuestions": 11,
+   "sections": [
+    {
+     "code": "U21",
+     "name": "Unit 2 Reading Comprehension",
+     "count": 3
+    },
+    {
+     "code": "U22",
+     "name": "Unit 2 Oral Communication",
+     "count": 1
+    },
+    {
+     "code": "U23",
+     "name": "Unit 2 Language Practice",
+     "count": 4
+    },
+    {
+     "code": "U24",
+     "name": "Unit 2 Writing",
+     "count": 1
+    },
+    {
+     "code": "U25",
+     "name": "Unit 2 Study Skills",
+     "count": 1
+    },
+    {
+     "code": "U26",
+     "name": "Unit 2 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U21",
+     "question": "What is the main message of \"Dignity of Work\"?",
+     "answer": "The main message is that all work is dignified and should be respected. The dialogue between Akhtar and his uncle shows that even simple jobs like sweeping are honorable. The Holy Prophet (PBUH) and his companions did their own work, showing that no work is beneath anyone's dignity."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U22",
+     "question": "Seek and offer advice about problems young people face.",
+     "answer": "Students work in groups. One plays a councillor, others play citizens. Citizens present problems like unemployment, education costs, health issues. Councillor and others offer advice using expressions: \"I suggest\", \"I think you should\", \"Why don't you\", \"It would be better if\"."
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U23",
+     "question": "Fill in blanks with Present Simple: \"Birds usually ______ their nests in summer.\" (build)",
+     "answer": "Birds usually build their nests in summer."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U24",
+     "question": "Write a formal email to a company manager about a job application.",
+     "answer": "Subject: Application for the Position of Sales Representative Dear Sir/Madam, I am writing to apply for the position of Sales Representative advertised in the Daily Dawn on 15th March. I have completed my Bachelor's degree in Business Administration and have two years of experience in sales. I am a hardworking and honest person with good communication skills. I can speak English, Urdu, and Sindhi fluently. I am confident that I can contribute effectively to your company's growth. I have attache…"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Practicing Positive Work Ethics",
+   "totalQuestions": 11,
+   "sections": [
+    {
+     "code": "U31",
+     "name": "Unit 3 Reading Comprehension",
+     "count": 3
+    },
+    {
+     "code": "U32",
+     "name": "Unit 3 Oral Communication",
+     "count": 1
+    },
+    {
+     "code": "U33",
+     "name": "Unit 3 Language Practice",
+     "count": 4
+    },
+    {
+     "code": "U34",
+     "name": "Unit 3 Writing",
+     "count": 1
+    },
+    {
+     "code": "U35",
+     "name": "Unit 3 Study Skills",
+     "count": 1
+    },
+    {
+     "code": "U36",
+     "name": "Unit 3 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U31",
+     "question": "Why was King Bruce sad and defeated?",
+     "answer": "King Bruce was sad and defeated because he had lost six battles against his enemies. He had tried hard to defeat them but failed every time. He felt hopeless and thought he could never win."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U32",
+     "question": "Express needs with reasons in different situations.",
+     "answer": "Students practice expressing needs with reasons. Examples: (1) \"I need a new book because mine is torn.\" (2) \"We need more trees because they clean the air.\" (3) \"I need help with homework because it's difficult.\" (4) \"The school needs a library because students love reading.\""
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U33",
+     "question": "Fill in blanks with Past Simple: \"Yesterday, I ______ to the market.\" (go)",
+     "answer": "Yesterday, I went to the market."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U34",
+     "question": "Write a summary of the poem \"The Voice of God\".",
+     "answer": "Summary: The poem \"The Voice of God\" by Louis I. Newman is about a man who searches for God in high places. He climbs a steeple but God tells him to go down among the people. The poem teaches that God is found in human service and community, not in isolation. The main theme is that true spirituality lies in helping others."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Media for Information and Reflection",
+   "totalQuestions": 10,
+   "sections": [
+    {
+     "code": "U41",
+     "name": "Unit 4 Reading Comprehension",
+     "count": 3
+    },
+    {
+     "code": "U42",
+     "name": "Unit 4 Oral Communication",
+     "count": 1
+    },
+    {
+     "code": "U43",
+     "name": "Unit 4 Language Practice",
+     "count": 3
+    },
+    {
+     "code": "U44",
+     "name": "Unit 4 Writing",
+     "count": 1
+    },
+    {
+     "code": "U45",
+     "name": "Unit 4 Study Skills",
+     "count": 1
+    },
+    {
+     "code": "U46",
+     "name": "Unit 4 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U41",
+     "question": "What are the advantages of social media?",
+     "answer": "Advantages of social media include: (1) Connecting with friends and family worldwide. (2) Sharing information quickly. (3) Learning about current events. (4) Educational content and online courses. (5) Business opportunities and marketing. (6) Entertainment and creativity."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U42",
+     "question": "Give an individual presentation on a topic of your choice.",
+     "answer": "Students prepare a 3-5 minute presentation on topics like: (1) My favorite book, (2) Environmental protection, (3) Importance of education, (4) My role model, (5) Technology in daily life. Presentation should have introduction, body with 3 points, and conclusion."
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U43",
+     "question": "Fill in blanks with Future tense: \"Tomorrow, I ______ to the library.\" (go)",
+     "answer": "Tomorrow, I will go to the library."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U44",
+     "question": "Write a cause and effect essay about pollution.",
+     "answer": "Title: Causes and Effects of Pollution Pollution is a major problem in our cities. There are several causes and effects of pollution. Causes: First, vehicles release harmful gases into the air. Second, factories dump waste into rivers. Third, people throw garbage on streets. Effects: Pollution causes health problems like asthma and cancer. It harms animals and plants. It makes our cities dirty and unpleasant. Solutions: We should use public transport, plant trees, and recycle waste. Government …"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Respecting Self and Others",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U51",
+     "name": "Unit 5 Reading Comprehension",
+     "count": 2
+    },
+    {
+     "code": "U52",
+     "name": "Unit 5 Oral Communication",
+     "count": 1
+    },
+    {
+     "code": "U53",
+     "name": "Unit 5 Language Practice",
+     "count": 2
+    },
+    {
+     "code": "U54",
+     "name": "Unit 5 Writing",
+     "count": 1
+    },
+    {
+     "code": "U55",
+     "name": "Unit 5 Study Skills",
+     "count": 1
+    },
+    {
+     "code": "U56",
+     "name": "Unit 5 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U51",
+     "question": "What was the bad dream about?",
+     "answer": "The bad dream was about a world where people didn't respect each other. In the dream, the dreamer saw people fighting, being rude, and not caring about others' feelings. Everyone was unhappy and lonely."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U52",
+     "question": "Evaluate a presentation using given criteria.",
+     "answer": "Presentation evaluation criteria: (1) Content - was it informative? (2) Organization - was it logical? (3) Delivery - was it clear and confident? (4) Language - was it correct? (5) Engagement - did it hold attention? Students give feedback using these criteria."
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U53",
+     "question": "Identify singular and plural nouns: \"The children play in the garden.\"",
+     "answer": "\"Children\" is plural (more than one child). \"Garden\" is singular (one garden)."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U54",
+     "question": "Write a letter to the editor about cleanliness in your city.",
+     "answer": "The Editor, Daily Dawn, Karachi. Subject: Cleanliness in Our City Dear Sir, I want to draw attention to the poor cleanliness in our city. Streets are full of garbage. Drains are blocked. This causes diseases and bad smell. I suggest: (1) More dustbins on streets. (2) Regular garbage collection. (3) Fines for littering. (4) Awareness campaigns. Please publish this to awaken authorities. Yours, [Name]"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Character Building",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "U61",
+     "name": "Unit 6 Reading Comprehension",
+     "count": 2
+    },
+    {
+     "code": "U62",
+     "name": "Unit 6 Oral Communication",
+     "count": 1
+    },
+    {
+     "code": "U63",
+     "name": "Unit 6 Language Practice",
+     "count": 2
+    },
+    {
+     "code": "U64",
+     "name": "Unit 6 Writing",
+     "count": 1
+    },
+    {
+     "code": "U65",
+     "name": "Unit 6 Study Skills",
+     "count": 1
+    },
+    {
+     "code": "U66",
+     "name": "Unit 6 Fun",
+     "count": 1
+    }
+   ],
+   "samples": [
+    {
+     "type": "comprehension",
+     "sectionCode": "U61",
+     "question": "What is the message of \"Speak Gently\"?",
+     "answer": "The message is to speak kindly and gently to others. Harsh words hurt people's feelings and damage relationships. Gentle words heal, comfort, and build strong bonds. We should always choose kindness in our speech."
+    },
+    {
+     "type": "oral",
+     "sectionCode": "U62",
+     "question": "Practice public speaking on a given topic.",
+     "answer": "Students prepare a 2-minute speech on topics like: (1) Importance of honesty. (2) My favorite teacher. (3) How to be a good friend. (4) Respect for parents. Practice speaking clearly, confidently, and with proper body language."
+    },
+    {
+     "type": "grammar",
+     "sectionCode": "U63",
+     "question": "Use transitional devices: \"First, ______. Second, ______. Finally, ______.\"",
+     "answer": "First, we should respect our parents. Second, we should help our teachers. Finally, we should be kind to friends."
+    },
+    {
+     "type": "writing",
+     "sectionCode": "U64",
+     "question": "Write an expository essay on \"The Importance of Education\".",
+     "answer": "Education is the foundation of success. It opens doors to opportunities. First, education gives us knowledge and skills. Second, it helps us get good jobs. Third, it makes us better citizens. Education also builds character. We learn values like honesty, respect, and responsibility. Educated people can solve problems and contribute to society. In conclusion, education is essential for personal and national progress. Every child should have access to quality education."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

@@ -1,0 +1,517 @@
+{
+ "subjectId": "physics_x",
+ "grade": "class_x",
+ "subject": "Physics",
+ "dataFile": "/data/class_x_physics.json",
+ "totalChapters": 11,
+ "totalQuestionsSolved": 226,
+ "chapters": [
+  {
+   "number": 10,
+   "title": "General Wave Properties",
+   "totalQuestions": 33,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "D",
+     "name": "Self-Assessment Questions",
+     "count": 3
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 12
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "A girl throws a small stone into a lake. Waves spread out from where the stone hits the water and travel to the bank of the lake. She notices that ten waves reach the side of the pond in a time of 5.0 s. What is the frequency of the waves?",
+     "options": [
+      "2.0 Hz"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "self",
+     "sectionCode": "D",
+     "question": "How spherical wavefronts are produced in the ripple tank?",
+     "answer": "Spherical wavefronts are produced by using a point dipper (a small spherical ball attached to the vibrator) that touches the water surface at a single point."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "Define the term transverse wave.",
+     "answer": "A transverse wave is a wave in which the particles of the medium vibrate perpendicular to the direction of wave propagation."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Wavelength of broadcasted radio wave",
+     "answer": "Given Data: Frequency f = 1300 kHz = 1.3 × 10^6 HzWave speed v = 3 × 10^8 m/s Formula: λ = v / f Calculation: λ = (3 × 10^8) / (1.3 × 10^6) = 230.77 m Result: Wavelength λ = 230.77 m"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Sound",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "D",
+     "name": "Self-Assessment Questions",
+     "count": 1
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 7
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Sound is a form of:",
+     "options": [
+      "Mechanical energy"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "self",
+     "sectionCode": "D",
+     "question": "Product of resistance and capacitance equal to?",
+     "answer": "Time (T). Unit is Seconds (s)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) How is sound produced? b) Describe compressions and rarefactions with a diagram.",
+     "answer": "a) Sound is produced by vibrating bodies that disturb adjacent air particles. b) Compressions are high-pressure, high-density regions where particles are pushed together. Rarefactions are low-pressure, low-density regions where particles spread apart."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Speed of sound in air at 50°C",
+     "answer": "Given Data: Speed at 0°C v0 = 331 m/sTemperature T = 50°C Formula: vt = 331 + 0.6 × T Calculation: vt = 331 + 0.6 × 50 = 331 + 30 = 361.0 m/s Result: Speed of sound at 50°C = 361.0 m/s"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Electromagnetic Spectrum",
+   "totalQuestions": 29,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 12
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The waves that have maximum penetrating power to treat tumors are:",
+     "options": [
+      "Gamma-rays"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Define dispersion of light. b) Describe dispersion when white light passes through a glass prism.",
+     "answer": "a) Dispersion is the splitting of composite white light into its constituent spectral colors when passing through a refracting medium. b) When white light enters a glass prism, each constituent wavelength refracts at a slightly different angle because glass refractive index varies with wavelength. Red (longest λ) bends least, while Violet (shortest λ) bends most, producing a VIBGYOR spectrum."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Frequency of 15.0 μm infrared radiation",
+     "answer": "Given Data: Wavelength λ = 15.0 μm = 15.0 × 10^-6 mLight speed c = 3 × 10^8 m/s Formula: f = c / λ Calculation: f = (3 × 10^8) / (15.0 × 10^-6) = 2 × 10^13 Hz Result: Frequency f = 2 × 10^13 Hz"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Geometrical Optics",
+   "totalQuestions": 38,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 15
+    },
+    {
+     "code": "D",
+     "name": "Self-Assessment Questions",
+     "count": 5
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 12
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "In a concave mirror, the image size depends upon:",
+     "options": [
+      "Position of the object"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "self",
+     "sectionCode": "D",
+     "question": "Why narrow beam of white light is used in the experiment?",
+     "answer": "A narrow beam minimizes spherical aberration and overlapping spectral bands, yielding sharp, clear spectrum lines."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Define reflection of light. b) Diagram on plane surface. c) Define Normal, Angle of Incidence, Angle of Reflection. d) Express laws of reflection.",
+     "answer": "a) Reflection is the bouncing back of light rays when they strike a polished surface. b) Plane mirror setup showing incident ray, normal, and reflected ray. c) i) Normal: Perpendicular line drawn to surface at point of incidence. ii) Angle of Incidence (i): Angle between incident ray and normal. iii) Angle of Reflection (r): Angle between reflected ray and normal. d) Laws: 1) θi = θr. 2) Incident ray, reflected ray, and normal lie in the same plane."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Thumb pin in front of convex mirror",
+     "answer": "Given Data: Object distance p = 15 cmFocal length f = -20 cm (convex mirror has virtual focus) Formula: 1 / f = 1 / p + 1 / q => 1 / q = 1 / f - 1 / p Calculation: 1 / q = 1 / (-20) - 1 / 15 = -3/60 - 4/60 = -7/60q = -60 / 7 = -8.57 cm Result: Image position q = 8.57 cm behind mirror (Virtual, Erect, Diminished)"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Electrostatics",
+   "totalQuestions": 21,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 7
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The force between two point charges is inversely proportional to:",
+     "options": [
+      "Square of distance between them"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Define electrostatics. b) Describe electrostatic induction with an experiment.",
+     "answer": "a) Electrostatics is the branch of physics that deals with electric charges at rest and their forces/fields. b) Bring a negatively charged rubber rod near an insulated neutral metal sphere. Free electrons in the sphere are repelled to the far side, leaving positive charge on the near side. Grounding the far side removes electrons, leaving the sphere permanently positively charged without direct contact."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Force between two charges 2 μC and 3 μC separated by 0.5 m",
+     "answer": "Given Data: q1 = 2 μC = 2 × 10^-6 C, q2 = 3 μC = 3 × 10^-6 C, r = 0.5 m, k = 9 × 10^9 N·m²/C² Formula: F = k q1 q2 / r² Calculation: F = (9 × 10^9 × 2 × 10^-6 × 3 × 10^-6) / (0.5)² = 0.054 / 0.25 = 0.216 N Result: Electrostatic force F = 0.216 N (Repulsive)"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Current Electricity",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 13
+    },
+    {
+     "code": "D",
+     "name": "Self-Assessment Questions",
+     "count": 1
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 2
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The rate of flow of electric charge is called:",
+     "options": [
+      "Electric current"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "self",
+     "sectionCode": "D",
+     "question": "What is non-ohmic device? Give examples.",
+     "answer": "A device that does not obey Ohm's Law (V-I graph is non-linear). Examples: Filament bulbs, semiconductor diodes, thermistors, vacuum tubes."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Define electric current (I) and write its SI unit. b) Distinguish between conventional current and electronic current.",
+     "answer": "a) Electric current is the rate of flow of electric charge through a conductor (I = Q / t). SI unit is Ampere (A). b) Conventional current flows from positive to negative terminal (flow of positive charge). Electronic current flows from negative to positive terminal (actual flow of free electrons)."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Voltage drop across 50 kΩ resistor carrying 300 μA current",
+     "answer": "Given Data: Resistance R = 50 kΩ = 50 × 10^3 ΩCurrent I = 300 μA = 300 × 10^-6 A Formula: V = I × R Calculation: V = (300 × 10^-6) × (50 × 10^3) = 15 V Result: Voltage drop V = 15 Volts"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Electromagnetism",
+   "totalQuestions": 20,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 9
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 7
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Which statement is true about magnetic poles?",
+     "options": [
+      "A single magnetic pole does not exist"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "To generate maximum voltage in a wire moving in magnetic field, move wire in what direction?",
+     "answer": "Perpendicular (90°) to magnetic field lines."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: Force on 15 cm wire carrying 4 A current at 30° to 0.8 T field",
+     "answer": "Given Data: I = 4 A, L = 15 cm = 0.15 m, B = 0.8 T, θ = 30° Formula: F = B I L sin θ Calculation: F = 0.8 × 4 × 0.15 × sin(30°) = 0.48 × 0.5 = 0.24 N Result: Force on wire F = 0.24 N"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Introductory Electronics",
+   "totalQuestions": 11,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 7
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The process of emitting electrons from hot metal surface is called:",
+     "options": [
+      "Thermionic emission"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) What is thermionic emission? b) Factors affecting rate of emission.",
+     "answer": "a) Thermionic emission is the emission of free electrons from a heated metal filament. b) Factors: 1. Filament temperature. 2. Surface area of filament. 3. Material work function."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Information and Communication Technology (ICT)",
+   "totalQuestions": 8,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 5
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "In computer terminology, information means:",
+     "options": [
+      "Processed data"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Define ICT. b) Components of ICT system.",
+     "answer": "a) ICT refers to technologies that provide access to information through telecommunications (internet, wireless, cellphones). b) Components: Hardware, Software, Data, Procedures, People, Communication Networks."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Atomic Structure",
+   "totalQuestions": 6,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 4
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Rutherford's alpha particle scattering experiment led to discovery of:",
+     "options": [
+      "Atomic nucleus"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Describe Rutherford's α-scattering experiment. b) Postulates and limitations of Rutherford's model.",
+     "answer": "a) Fired alpha particles at thin gold foil. Most passed straight through, but few deflected at large angles. b) Postulates: Atom has tiny dense positive nucleus with electrons revolving around. Limitations: Classical physics dictates orbiting electrons emit radiation, lose energy, and spiral into nucleus; cannot explain discrete line spectra."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Nuclear Structure",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Structured Questions",
+     "count": 5
+    },
+    {
+     "code": "C",
+     "name": "Numericals",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The α-radiation is:",
+     "options": [
+      "Highly ionizing than β-radiation"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "a) Define radioactivity. b) Stable vs Unstable nucleus. c) Why some elements are radioactive?",
+     "answer": "a) Radioactivity is the spontaneous, uncontrollable disintegration of unstable atomic nuclei accompanied by emission of radiation (α, β, γ). b) Stable nuclei have balanced neutron-to-proton ratio (N/Z ~ 1 to 1.5) and do not decay. c) Unstable heavy elements (Z > 82) have excess nuclear repulsion forces, decaying spontaneously to reach stability."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "C",
+     "question": "Numerical 1: C-14 decay in 12,900-year-old wood sample (Half-life = 5730 yr, Initial = 15.3 dpm/g)",
+     "answer": "Given Data: Initial activity A0 = 15.3 dpm/gTime t = 12,900 yrHalf-life T1/2 = 5730 yr Formula: Half-lives n = t / T1/2 = 12900 / 5730 = 2.2513Activity A = A0 (1/2)^n Calculation: A = 15.3 × (0.5)^2.2513 = 15.3 × 0.2099 = 3.21 dpm/g (2.2513 half lives, ~0.21 remaining fraction, 3.2 dpm/g) Result: Remaining C-14 activity = 3.21 dpm/g"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

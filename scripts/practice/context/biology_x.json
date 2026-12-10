@@ -1,0 +1,432 @@
+{
+ "subjectId": "biology_x",
+ "grade": "class_x",
+ "subject": "Biology",
+ "dataFile": "/data/class_x_biology.json",
+ "totalChapters": 9,
+ "totalQuestionsSolved": 212,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Gaseous Exchange",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The biological functions which perform gaseous exchange:",
+     "options": [
+      "Photosynthesis",
+      "Respiration",
+      "Both a & b",
+      "Growth"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "Why the stomata generally open during day-time?",
+     "answer": "During daylight, photosynthesis occurs, so the plant needs to take in CO2 and release O2. Light also causes guard cells to accumulate potassium ions and water, becoming turgid and curving apart to open the pore. At night, without light, guard cells lose turgidity and the stomata close."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "What measures would you take to avoid respiratory disorders?",
+     "answer": "To protect the respiratory system one should: avoid smoking and second-hand smoke; avoid prolonged exposure to air pollution, dust, and industrial fumes (use masks where necessary); maintain good ventilation at home and work; avoid contact with people suffering from respiratory infections and practise good hygiene (covering mouth while coughing/sneezing, hand-washing); exercise regularly to keep lungs efficient; eat a balanced diet to support immunity; and get vaccinated against respiratory inf…"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Homeostasis",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The internal condition of an organism is referred as:",
+     "options": [
+      "Homeostasis",
+      "Internal environment",
+      "Internal metabolism",
+      "Feedback mechanism"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "Why is homeostasis required?",
+     "answer": "Homeostasis is required to keep the internal conditions of the body (temperature, water balance, pH, ion concentration, glucose level, etc.) within narrow, stable limits, because enzymes and cell processes function properly only within a specific range; without homeostasis, cells and organs would malfunction and the organism could not survive changing external conditions."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "How does skin work as a thermoregulatory organ?",
+     "answer": "The skin regulates body temperature through several mechanisms. When the body is too hot: blood vessels in the dermis dilate (vasodilation), bringing more blood close to the skin surface so heat is lost by radiation; sweat glands secrete more sweat, which evaporates from the skin surface and cools the body; hair lies flat (arrector pili muscles relax), reducing the insulating layer of trapped air. When the body is too cold: blood vessels constrict (vasoconstriction) to reduce blood flow near th…"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Coordination and Control",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 16
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 11
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The activity in relation to changes in environment is:",
+     "options": [
+      "Stimulus",
+      "Response",
+      "Both a & b",
+      "None of these"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "What do you mean by feedback system?",
+     "answer": "A feedback system is a regulatory mechanism in which the output (result) of a process influences and controls further activity of that same process, so the body can maintain a stable internal state; in negative feedback (most common in homeostasis), a change triggers a response that reverses/reduces the change, restoring balance."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "Discuss the detailed structure of the human brain.",
+     "answer": "The human brain is divided into three main regions: the forebrain, midbrain, and hindbrain. The forebrain includes the cerebrum — the largest part, divided into two hemispheres connected by the corpus callosum, responsible for reasoning, memory, intelligence, voluntary movement, and interpretation of sensory information (organized into a sensory cortex, motor cortex, and association areas); and the thalamus and hypothalamus, which relay sensory information and regulate functions like temperatur…"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Support and Movement",
+   "totalQuestions": 22,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 9
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Irritation caused by stimulus is the main cause of:",
+     "options": [
+      "Tropism",
+      "Movement",
+      "Locomotion",
+      "Arthritis"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "What are the main functions of the skeleton?",
+     "answer": "The skeleton provides support and shape to the body, protects delicate internal organs (e.g., skull protects brain, rib cage protects heart/lungs), allows movement and locomotion by providing attachment points for muscles that act as levers, produces blood cells (in bone marrow), and stores minerals such as calcium and phosphorus."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "Prove that the skeletal system is a dynamic system.",
+     "answer": "The skeletal system is dynamic (constantly active and changing) rather than a fixed, static framework, because: bone tissue is continuously remodelled throughout life — old bone matrix is broken down by cells called osteoclasts while new bone is deposited by osteoblasts, allowing bones to grow, repair after fractures, and adapt their strength in response to the stresses placed on them (e.g., bones thicken with exercise/weight-bearing activity). Bones also actively store and release minerals (ca…"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Reproduction",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The process which is essential for continuation and survival of species is:",
+     "options": [
+      "Digestion",
+      "Respiration",
+      "Reproduction",
+      "Excretion"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "Distinguish between asexual and sexual reproduction, Epigeal and Hypogeal Germination.",
+     "answer": "Asexual reproduction involves a single parent producing offspring genetically identical to itself, without fusion of gametes (e.g., budding, fragmentation, vegetative propagation). Sexual reproduction involves the fusion of male and female gametes from (usually) two parents, producing genetically varied offspring. Epigeal germination is a type of seed germination in which the cotyledons are pushed above the soil surface due to elongation of the hypocotyl (e.g., in bean/gram). Hypogeal germinati…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "Describe natural asexual reproduction in plants.",
+     "answer": "Natural asexual (vegetative) reproduction in plants occurs without the fusion of gametes, producing offspring identical to the parent, through modified plant parts such as: Roots — e.g., sweet potato roots can develop buds that grow into new plants. Stems — e.g., runners/stolons (mint, strawberry) that creep along the ground and root at nodes; rhizomes (ginger) that are underground stems producing new shoots; tubers (potato) with 'eyes' (buds) that sprout into new plants; bulbs (onion) with fle…"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Inheritance",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 9
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 5
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Branch of biology that deals with the study of heredity and variation is called:",
+     "options": [
+      "Inheritance",
+      "Heredity",
+      "Genetics",
+      "Evolution"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "What is a gene and how does it work?",
+     "answer": "A gene is a segment of DNA located on a chromosome that carries the coded instructions (in the sequence of its bases) for producing a specific protein or determining a particular trait. It works by being transcribed into messenger RNA (mRNA), which is then translated at ribosomes into a specific protein; this protein then performs a function in the cell that ultimately produces the observable trait."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "Describe the Watson and Crick model of DNA.",
+     "answer": "In 1953, James Watson and Francis Crick proposed the double helix model of DNA structure. According to this model, DNA consists of two long polynucleotide chains (strands) that are twisted around each other to form a double helix, resembling a twisted ladder. Each strand is made of a sugar (deoxyribose)-phosphate backbone on the outside, forming the 'side rails' of the ladder, connected by phosphoester bonds. The two strands are held together by hydrogen bonds between pairs of nitrogenous bases…"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Man and His Environment",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 3
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The life sustaining envelope of earth is:",
+     "options": [
+      "Biomass",
+      "Biomes",
+      "Biosphere",
+      "Atmosphere"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "What is the effect of light on ecosystem?",
+     "answer": "Light is the primary source of energy for an ecosystem, as it drives photosynthesis in green plants (producers), which converts light energy into chemical energy that flows through the food chain. Light also influences the daily and seasonal activity patterns of organisms (e.g., flowering time, migration, and behaviour such as stomatal opening) and affects the distribution and diversity of species in different habitats (e.g., forest floor vs. canopy)."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "Describe biotic factors of an ecosystem.",
+     "answer": "Biotic factors are the living components of an ecosystem, which interact with each other and with the physical environment. They are broadly classified into: Producers (autotrophs) — green plants, algae, and some bacteria that manufacture their own food through photosynthesis, forming the energy base of the ecosystem. Consumers (heterotrophs) — organisms that obtain energy by feeding on other organisms; these include primary consumers/herbivores (feeding directly on producers), secondary consum…"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Biotechnology",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 15
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The artificial manipulation, medication and recombination of DNA is:",
+     "options": [
+      "Genetic engineering",
+      "Biotechnology",
+      "Molecular biology",
+      "Genetic"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "What kind of enzymes allow scientists to cut and paste pieces of DNA together to form recombinant DNA?",
+     "answer": "Restriction enzymes are used to 'cut' DNA at specific recognition sequences, and DNA ligase is used to 'paste' (join) DNA fragments together, allowing scientists to combine DNA from different sources to form recombinant DNA."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Pharmacology",
+   "totalQuestions": 16,
+   "sections": [
+    {
+     "code": "A",
+     "name": "Multiple Choice Questions",
+     "count": 7
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 7
+    },
+    {
+     "code": "C",
+     "name": "Extensive Response Questions",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Who is called the father of antiseptic?",
+     "options": [
+      "Alexander Fleming",
+      "Edward Jenner",
+      "Lister",
+      "Oswald Schmiedeberg"
+     ],
+     "answer": ""
+    },
+    {
+     "type": "sq",
+     "sectionCode": "B",
+     "question": "Why are antibiotics not effective against viral infections?",
+     "answer": "Antibiotics work by targeting specific structures or processes found in bacterial cells, such as bacterial cell walls, ribosomes, or metabolic pathways, which are absent in viruses. Since viruses are not independent cells (they lack their own cell wall, ribosomes, and metabolism, and instead hijack the host's cellular machinery to replicate), antibiotics have no target to act upon in viruses, making them ineffective against viral infections."
+    },
+    {
+     "type": "erq",
+     "sectionCode": "C",
+     "question": "How do bacteria produce antibiotic resistance?",
+     "answer": "Bacteria develop antibiotic resistance through several mechanisms, often accelerated by overuse or misuse of antibiotics. Due to natural genetic variation, some bacteria in a population may already carry (or acquire through random mutation) genes that allow them to survive exposure to an antibiotic — for example, by producing enzymes that break down the drug, altering the drug's target site so it no longer binds effectively, pumping the antibiotic out of the cell before it can act, or changing …"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

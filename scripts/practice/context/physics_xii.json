@@ -1,0 +1,816 @@
+{
+ "subjectId": "physics_xii",
+ "grade": "class_xii",
+ "subject": "Physics",
+ "dataFile": "/data/class_xii_physics.json",
+ "totalChapters": 14,
+ "totalQuestionsSolved": 448,
+ "chapters": [
+  {
+   "number": 15,
+   "title": "Molecular Theory of Gases",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX15A",
+     "name": "Exercise 15 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX15B",
+     "name": "Exercise 15 (B) CRQs",
+     "count": 9
+    },
+    {
+     "code": "EX15C",
+     "name": "Exercise 15 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX15D",
+     "name": "Exercise 15 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX15A",
+     "question": "The relationship between temperature and average kinetic energy of particles in a gas is:",
+     "options": [
+      "temperature is inversely proportional to average kinetic energy",
+      "temperature is directly proportional to average kinetic energy",
+      "temperature is independent of average kinetic energy",
+      "temperature is proportional to the square of average kinetic energy"
+     ],
+     "answer": "(b) temperature is directly proportional to average kinetic energy"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX15B",
+     "question": "Why the earth is not in thermal equilibrium with the sun?",
+     "answer": "The sun (~5800 K) and earth differ enormously in temperature and exchange energy only by radiation across vacuum. The earth simultaneously absorbs solar radiation and emits infrared to cold space (~3 K), settling into a steady energy balance (power in = power out) &mdash; a dynamic steady state, not thermal equilibrium with either body."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX15C",
+     "question": "What is temperature? Explain the scales of temperature in detail.",
+     "answer": "Temperature is the degree of hotness or coldness of a body; it decides the direction of heat flow (hot &rarr; cold) and by KTG is proportional to the mean translational K.E. of the molecules. Scales: Celsius (freezing 0&deg;C, boiling 100&deg;C), Fahrenheit (32&deg;F, 212&deg;F), Kelvin (273.15 K, 373.15 K; absolute zero 0 K = &minus;273.15&deg;C, the SI scale). Conversions: T&#883; = T&#8342; + 273.15 and T&#8330; = (9/5)T&#8342; + 32; a 1 K change = 1&deg;C change = 1.8&deg;F. The triple poin…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX15D",
+     "question": "The freezing point of mercury is &minus;39&deg;C. Convert it into &deg;F and the comfort level temperature of 20&deg; into Kelvin.",
+     "answer": "F = (9/5)(&minus;39) + 32 = &minus;70.2 + 32 = &minus;38.2&deg;F; K = 20 + 273 = 293 K."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "First Law of Thermodynamics",
+   "totalQuestions": 29,
+   "sections": [
+    {
+     "code": "EX16A",
+     "name": "Exercise 16 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX16B",
+     "name": "Exercise 16 (B) CRQs",
+     "count": 6
+    },
+    {
+     "code": "EX16C",
+     "name": "Exercise 16 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX16D",
+     "name": "Exercise 16 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX16A",
+     "question": "What type of process occurs when a system exchanges both heat and work with its surroundings, and there is no change in internal energy?",
+     "options": [
+      "Isothermal process",
+      "Adiabatic process",
+      "Isobaric process",
+      "Isochoric process"
+     ],
+     "answer": "(a) Isothermal process"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX16B",
+     "question": "Explain the concept of the first law of thermodynamics in your own words.",
+     "answer": "Energy cannot be created or destroyed: the heat supplied to a system (&Delta;Q) equals the increase in its internal energy (&Delta;U) plus the work (&Delta;W) the system does on its surroundings, &Delta;Q = &Delta;U + &Delta;W. It is the conservation-of-energy principle applied to heat and work."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX16C",
+     "question": "Provide the mathematical expression of the first law of thermodynamics and explain each term.",
+     "answer": "&Delta;Q = &Delta;U + &Delta;W: &Delta;Q = heat added to the system (positive when supplied); &Delta;U = change in internal energy (state function, molecular K.E. + P.E.); &Delta;W = work done by the system on the surroundings (&int;P dV for a gas, positive in expansion). Heat out and work on the system carry negative signs."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX16D",
+     "question": "A gas undergoes isothermal expansion at a constant temperature of 300 K. If the gas absorbs 500 J of heat during the process, calculate the work done by the gas.",
+     "answer": "&Delta;U = 0 for an isothermal ideal-gas process &rArr; W = Q = 500 J."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Second Law of Thermodynamics",
+   "totalQuestions": 33,
+   "sections": [
+    {
+     "code": "EX17A",
+     "name": "Exercise 17 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX17B",
+     "name": "Exercise 17 (B) CRQs",
+     "count": 8
+    },
+    {
+     "code": "EX17C",
+     "name": "Exercise 17 (C) ERQs",
+     "count": 7
+    },
+    {
+     "code": "EX17D",
+     "name": "Exercise 17 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX17A",
+     "question": "A frictionless heat engine can be 100% efficient only if its exhaust temperature is:",
+     "options": [
+      "0&deg;C",
+      "Equal to its input temperature",
+      "0 K",
+      "half of its input temperature"
+     ],
+     "answer": "(c) 0 K"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX17B",
+     "question": "What are some factors that affect the efficiency of automobile engines?",
+     "answer": "The temperature span between combustion (T&#8339;) and exhaust (T&#8342;), since &eta; &le; 1 &minus; T&#8342;/T&#8339;; the compression ratio; friction and heat losses to coolant and exhaust; incomplete combustion and the fuel&ndash;air ratio. These irreversibilities keep real engines far below the Carnot limit."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX17C",
+     "question": "Give the two statements of the second law of the thermodynamics. Elaborate the concept of entropy and state the second law of thermodynamics in terms of this concept.",
+     "answer": "Kelvin&ndash;Planck: no cyclic engine converts all heat from a single reservoir into work. Clausius: heat cannot flow spontaneously from cold to hot without work. Entropy S is the state function with &Delta;S = &int;dQ/T, measuring disorder and energy unavailability. Entropy form of the second law: &Delta;S&#8343;&#8345;&#8336;&#8342;&#8331;&#8339;&#8338;&#8331; = &Delta;S&#8338;&#8337;&#8338;&#8339;&#8331;&#8336; + &Delta;S&#8338;&#8343;&#8339;&#8339; &ge; 0 for every natural process, with equ…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX17D",
+     "question": "A Carnot engine takes 2000J of heat from a reservoir at 500K does some work, and discards some heat to a reservoir at 350K. How much heat is discarded, how much work does the engine do, and what is the efficiency?",
+     "answer": "Q&#8342; = Q&#8339;(T&#8342;/T&#8339;) = 2000 &times; 350/500 = 1400 J; W = 2000 &minus; 1400 = 600 J; &eta; = 1 &minus; 350/500 = 30%."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Magnetic Fields",
+   "totalQuestions": 28,
+   "sections": [
+    {
+     "code": "EX18A",
+     "name": "Exercise 18 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX18B",
+     "name": "Exercise 18 (B) CRQs",
+     "count": 6
+    },
+    {
+     "code": "EX18C",
+     "name": "Exercise 18 (C) ERQs",
+     "count": 4
+    },
+    {
+     "code": "EX18D",
+     "name": "Exercise 18 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX18A",
+     "question": "If were verse the direction of electric current, then the direction of magnetic field will be:",
+     "options": [
+      "Same",
+      "reversed",
+      "tangent",
+      "normal"
+     ],
+     "answer": "(b) reversed"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18B",
+     "question": "Charge particles are fired in vacuum tube hit a fluorescence screen. Will it be possible to know whether they positive or negative?",
+     "answer": "Yes &mdash; with a known field applied. Let the beam cross a known magnetic field B perpendicular to v and watch which way the spot on the screen shifts: F = qv&times;B deflects positive and negative charges in opposite senses, so the deflection direction reveals the sign (a transverse electric field works likewise). With no applied field the spot alone says nothing about the sign."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX18C",
+     "question": "Can a galvanometer measure both DC and AC currents? Explain any limitations it might have with AC measurements.",
+     "answer": "It measures DC perfectly: a steady current gives a steady torque and a steady deflection proportional to I. With AC the torque reverses every half cycle (50 Hz &rArr; 100 reversals per second); the coil&#39;s inertia cannot follow, so the pointer merely flutters about zero and the mean reading is zero. Limitations: no direct AC reading and needle flutter; AC work needs a rectifier ahead of the movement or a different principle (moving-iron, hot-wire, or digital sampling)."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX18D",
+     "question": "An aluminum window has a width of 60 cm and length of 85 cm as shown in the figure. (a) When the window is closed the magnetic flux density is 1.8&times;10&#8315;&#8308; T is normal to window. (b) Calculate the magnetic flux through the window.",
+     "answer": "A = 0.60 &times; 0.85 = 0.51 m&sup2;; B normal to the pane &rArr; &Phi; = BA = 1.8&times;10&#8315;&#8308; &times; 0.51 = 9.18&times;10&#8315;&#8309; Wb."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Electromagnetic Induction",
+   "totalQuestions": 40,
+   "sections": [
+    {
+     "code": "EX19A",
+     "name": "Exercise 19 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX19B",
+     "name": "Exercise 19 (B) CRQs",
+     "count": 10
+    },
+    {
+     "code": "EX19C",
+     "name": "Exercise 19 (C) ERQs",
+     "count": 11
+    },
+    {
+     "code": "EX19D",
+     "name": "Exercise 19 (D) Numericals",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX19A",
+     "question": "Electricity production by magnetism involves",
+     "options": [
+      "the conversion of chemical energy to electrical energy.",
+      "the use of static electricity for power generation.",
+      "the movement of conductors within magnetic fields.",
+      "the absorption of solar energy by photovoltaic cells."
+     ],
+     "answer": "(c) the movement of conductors within magnetic fields."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX19B",
+     "question": "Explain Faraday&#39;s law of electromagnetic induction.",
+     "answer": "Whenever the magnetic flux linked with a circuit changes, an e.m.f. is induced in it (first law), and the induced e.m.f. equals the rate of change of flux linkage (second law): e = &minus;N d&Phi;/dt. The e.m.f. persists only while the flux changes; the minus sign is Lenz&#39;s law."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX19C",
+     "question": "How does the strength of the magnetic field affect the induced electromotive force (emf) in a coil according to Faraday&#39;s law? b. Explain the relationship between the magnetic field strength and the magnitude of the induced emf.",
+     "answer": "&Phi; = BA cos&theta;, so a stronger B means more flux linked and, for the same rate of change (of area, orientation or field), a larger d&Phi;/dt. Since e = &minus;N d&Phi;/dt, the induced e.m.f. is directly proportional to B: doubling the field strength doubles the induced e.m.f. for an otherwise identical change."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX19D",
+     "question": "Two coils are placed adjacent to each other, and a change in current in the first coil induces an emf of 0.5 V in the second coil. If the mutual inductance is 0.2 H, calculate the rate of change of current in the first coil.",
+     "answer": "dI&#8321;/dt = e&#8322;/M = 0.5/0.2 = 2.5 A/s."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "AC Circuits",
+   "totalQuestions": 36,
+   "sections": [
+    {
+     "code": "EX20A",
+     "name": "Exercise 20 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX20B",
+     "name": "Exercise 20 (B) CRQs",
+     "count": 10
+    },
+    {
+     "code": "EX20C",
+     "name": "Exercise 20 (C) ERQs",
+     "count": 8
+    },
+    {
+     "code": "EX20D",
+     "name": "Exercise 20 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX20A",
+     "question": "In alternating current, the flow of electric charge periodically reverses direction. The term for this specific phenomenon is:",
+     "options": [
+      "Alternation",
+      "Oscillation",
+      "Cycle",
+      "Resistance"
+     ],
+     "answer": "(a) Alternation"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX20B",
+     "question": "Define RMS voltage and explain its significance in AC circuits.",
+     "answer": "The r.m.s. voltage is the equivalent steady DC voltage that would dissipate the same average power in a resistor: V<sub>rms</sub> = V<sub>0</sub>/&radic;2 = 0.707 V<sub>0</sub> for a sine wave. Significance: AC meters read r.m.s., appliances are rated in r.m.s., and power formulas keep their DC form (P = V<sub>rms</sub>I<sub>rms</sub> cos&theta;)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX20C",
+     "question": "Explain the concept of phasor in the context of AC voltage. How are phasors used to represent sinusoidal voltages?",
+     "answer": "A phasor is a directed line segment of length V<sub>0</sub> rotating anticlockwise at angular speed &omega;; its projection on the vertical axis is the instantaneous voltage v = V<sub>0</sub> sin &omega;t. A sinusoid is therefore fully described by the phasor&#39;s length (amplitude) and its angle (phase). Phase differences become angles between phasors, and sinusoids of the same frequency add by vector (phasor) addition instead of trigonometry &mdash; the tool behind impedance triangles and AC…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX20D",
+     "question": "A resistor (R) of 20 ohms is connected in series with a capacitor (C) of 10 &mu;F in an AC circuit with a frequency of 50 Hz. Calculate the total impedance?",
+     "answer": "X<sub>C</sub> = 1/(2&pi;fC) = 1/(2&pi; &times; 50 &times; 10&times;10&#8315;&#8310;) = 318.3 &Omega;; Z = &radic;(R&sup2; + X<sub>C</sub>&sup2;) = &radic;(400 + 101,321) &asymp; 318.9 &Omega;."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Physics of Solids",
+   "totalQuestions": 36,
+   "sections": [
+    {
+     "code": "EX21A",
+     "name": "Exercise 21 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX21B",
+     "name": "Exercise 21 (B) CRQs",
+     "count": 9
+    },
+    {
+     "code": "EX21C",
+     "name": "Exercise 21 (C) ERQs",
+     "count": 9
+    },
+    {
+     "code": "EX21D",
+     "name": "Exercise 21 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX21A",
+     "question": "The property of a body by virtue of which it tends to regain its original size and shape when the applied force is removed is called",
+     "options": [
+      "Elasticity",
+      "Plasticity",
+      "Rigidity",
+      "Compressibility"
+     ],
+     "answer": "(a) Elasticity"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX21B",
+     "question": "Why are the springs made of steel and not of copper?",
+     "answer": "Steel is more elastic than copper: it has a larger Young&#39;s modulus and a higher elastic limit, so for the same stress it strains less and returns exactly to its shape, and it can store more elastic energy per cycle. Copper would take permanent set under the repeated deformations a spring suffers."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX21C",
+     "question": "Explain Force-Extension graph.",
+     "answer": "Plotting load against extension: first a straight line (Hooke&#39;s law) up to the proportional limit P; up to the elastic limit E the wire still returns fully; beyond E the curve bends &mdash; the yield point Y starts plastic flow, where extension grows rapidly with little extra load; the ultimate tensile strength U is the maximum load; necking follows and the wire breaks at fracture point F. The area under the curve is the work (elastic energy) stored; elastic region area is recoverable, plas…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX21D",
+     "question": "The &#39;lead&#39; in pencils is a graphite composition with a Young&#39;s modulus of 1.0 &times; 10&#8313; N/m&sup2;. Calculate the change in length of the lead in an automatic pencil if you tap it straight into the pencil with a force of 4.0 N. The lead is 0.50 mm in diameter and 60 mm long.",
+     "answer": "A = &pi;(0.25&times;10&#8315;&sup3;)&sup2; = 1.963&times;10&#8315;&#8311; m&sup2;; &Delta;L = FL/YA = (4.0 &times; 0.060)/(1.0&times;10&#8313; &times; 1.963&times;10&#8315;&#8311;) = 0.24/196.3 = 1.22&times;10&#8315;&sup3; m = 1.22 mm."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Solid State Electronics",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX22A",
+     "name": "Exercise 22 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX22B",
+     "name": "Exercise 22 (B) CRQs",
+     "count": 9
+    },
+    {
+     "code": "EX22C",
+     "name": "Exercise 22 (C) ERQs",
+     "count": 7
+    },
+    {
+     "code": "EX22D",
+     "name": "Exercise 22 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX22A",
+     "question": "A semiconductor is an element with a valence electron ______.",
+     "options": [
+      "Four",
+      "Eight",
+      "Two",
+      "One"
+     ],
+     "answer": "(a) Four"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22B",
+     "question": "Describe a p-n junction (diode) and how holes and electrons are produced in semiconductor?",
+     "answer": "A p-n junction is the boundary between p-type and n-type regions grown in one crystal. Near it, electrons diffuse n&rarr;p and holes p&rarr;n, leaving uncovered ions: a depletion region with a barrier potential (&asymp;0.7 V Si, &asymp;0.3 V Ge) that stops further diffusion at equilibrium. Carriers are produced two ways: thermally (heat breaks covalent bonds, creating electron&ndash;hole pairs in pure material) and by doping (a pentavalent atom donates a free electron, a trivalent atom leaves a…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX22C",
+     "question": "Define Intrinsic (pure) and doped semiconductors. And How the N-type and P-type semiconductors are produced",
+     "answer": "Intrinsic: chemically pure semiconductor (Si, Ge); at 0 K an insulator, at room temperature thermal bond-breaking yields equal electrons and holes; conductivity low and strongly temperature-dependent. Doped (extrinsic): deliberate impurity addition raises conductivity and fixes the majority carrier. N-type: dope with a pentavalent donor (P, As, Sb); four of its five valence electrons bond, the fifth is nearly free &mdash; electrons majority, holes minority; donor level just below the conduction…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX22D",
+     "question": "A Ge diode has a voltage drop of 04 V when 12 mA flow through it. If the same 470 Ohm is used, what battery voltage is needed?",
+     "answer": "Reading &quot;04 V&quot; as 0.4 V (Ge drop): V = I R + V<sub>D</sub> = (12&times;10&#8315;&sup3; &times; 470) + 0.4 = 5.64 + 0.4 = 6.04 V."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Digital Electronics",
+   "totalQuestions": 16,
+   "sections": [
+    {
+     "code": "EX23A",
+     "name": "Exercise 23 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX23B",
+     "name": "Exercise 23 (B) CRQs",
+     "count": 4
+    },
+    {
+     "code": "EX23C",
+     "name": "Exercise 23 (C) ERQs",
+     "count": 2
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX23A",
+     "question": "The voltage level, typically associated with a &#39;low&#39; state in digital electronic is:",
+     "options": [
+      "-5 volts",
+      "0 volts",
+      "+5 volts",
+      "+10 volts"
+     ],
+     "answer": "(b) 0 volts"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX23B",
+     "question": "Explain the significance of signal levels in digital electronics and how they are represented in terms of voltage.",
+     "answer": "Digital circuits work with two discrete signal levels rather than continuous voltages: a LOW band (e.g. 0&ndash;0.8 V in TTL) represents binary 0 and a HIGH band (e.g. 2&ndash;5 V) represents binary 1, with a forbidden gap between. Significance: any voltage inside a band means the same logic value, so noise and component spread are tolerated (noise margins), signals can be regenerated perfectly by gates, and information becomes unambiguous and storable. Levels are quoted as voltage ranges refer…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX23C",
+     "question": "Design a simple circuit using a 2-input AND gate, a switch, a lamp, and a battery. Explain how the circuit operates and the conditions under which the lamp will be illuminated.",
+     "answer": "Connect the battery across the gate&#39;s supply rails. The two switches are the inputs: each switch ties its input to the positive rail when closed (logic 1) and to ground through a resistor when open (logic 0). The AND gate&#39;s output drives the lamp (via a current-limiting resistor or transistor). Operation follows the AND truth table: (0,0), (0,1), (1,0) give output 0 &mdash; lamp dark; only (1,1), both switches closed, gives output 1 and the lamp illuminates. Thus the lamp acts as a visi…"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Relativity",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX24A",
+     "name": "Exercise 24 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX24B",
+     "name": "Exercise 24 (B) CRQs",
+     "count": 7
+    },
+    {
+     "code": "EX24C",
+     "name": "Exercise 24 (C) ERQs",
+     "count": 7
+    },
+    {
+     "code": "EX24D",
+     "name": "Exercise 24 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX24A",
+     "question": "The General Theory of Relativity was a new way of understanding of",
+     "options": [
+      "The speed of light",
+      "gravity",
+      "mass",
+      "force"
+     ],
+     "answer": "(b) gravity"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX24B",
+     "question": "Show that for values of v &lt;&lt; c, Lorentz transformation reduces to the Galilean transformation.",
+     "answer": "Lorentz: x&prime; = &gamma;(x &minus; vt), t&prime; = &gamma;(t &minus; vx/c&sup2;) with &gamma; = 1/&radic;(1 &minus; v&sup2;/c&sup2;). When v &lt;&lt; c, v&sup2;/c&sup2; &asymp; 0 so &gamma; &rarr; 1, and vx/c&sup2; &rarr; 0. Then x&prime; = x &minus; vt and t&prime; = t &mdash; exactly the Galilean transformation. Relativity therefore contains classical mechanics as its low-speed limit."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX24C",
+     "question": "State and explain the basic postulates of Einstein&#39;s special theory of relativity. Discuss length-contraction, mass variation and time-dilation.",
+     "answer": "Postulates: (1) the laws of physics are identical in all inertial frames; (2) the speed of light in vacuum, c, is the same for all inertial observers regardless of the motion of source or observer. Consequences: length contraction &mdash; a rod moving along its length measures L = L&#8320;&radic;(1 &minus; v&sup2;/c&sup2;), shorter than its proper length L&#8320;; time dilation &mdash; a moving clock ticks slower, &Delta;t = &gamma;&Delta;t&#8320;, verified by muon decay and atomic-clock flight…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX24D",
+     "question": "A rod 1 meter long is moving along its length with a velocity 0.6c. Calculate its length as it appears to an observer (a) on the earth (b) moving with the rod itself.",
+     "answer": "(a) L = L&#8320;&radic;(1 &minus; v&sup2;/c&sup2;) = 1 &times; &radic;(1 &minus; 0.36) = &radic;0.64 = 0.8 m. (b) The observer moving with the rod measures the proper length: 1 m."
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Quantum Physics",
+   "totalQuestions": 38,
+   "sections": [
+    {
+     "code": "EX25A",
+     "name": "Exercise 25 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX25B",
+     "name": "Exercise 25 (B) CRQs",
+     "count": 10
+    },
+    {
+     "code": "EX25C",
+     "name": "Exercise 25 (C) ERQs",
+     "count": 7
+    },
+    {
+     "code": "EX25D",
+     "name": "Exercise 25 (D) Numericals",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX25A",
+     "question": "If h is the Planck constant, then &hbar; is:",
+     "options": [
+      "2&pi;h",
+      "2h",
+      "h/2",
+      "h/2&pi;",
+      "2h/&pi;"
+     ],
+     "answer": "(d) h/2&pi;"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX25B",
+     "question": "Differentiate between wave and particle.",
+     "answer": "A wave is a delocalised disturbance described by wavelength and frequency; it interferes, diffracts and carries energy continuously through space. A particle is a localised object with definite position, mass and momentum; it exchanges energy and momentum in discrete collisions. Quantum physics unites the pictures: light shows particle behaviour (photons, E = hf, p = h/&lambda;) and matter shows wave behaviour (de Broglie &lambda; = h/p, electron diffraction)."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX25C",
+     "question": "Describe how energy is distributed over the wavelength range for different temperatures.",
+     "answer": "A black body emits a continuous spectrum: at each temperature the intensity rises with &lambda;, peaks at &lambda;<sub>m</sub>, then falls. Raising T raises every ordinate, so the total power (&prop; T&#8308;, Stefan&ndash;Boltzmann) grows and the peak shifts to shorter &lambda; (&lambda;<sub>m</sub>T = 2.898&times;10&#8315;&sup3; m&middot;K, Wien) &mdash; a hot body glows red, then white, then blue-white. Classical theory (Rayleigh&ndash;Jeans) matched only long wavelengths and diverged at sho…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX25D",
+     "question": "The Sun&#39;s surface temperature is 5700 K. (i) How much power is radiated by the Sun? (ii) Given that the distance to Earth is about 200 Sun radii, what is the maximum power possible from one square kilometer solar energy installation? (iii) What is the wavelength of maximum intensity of solar radiation?",
+     "answer": "Surface flux &sigma;T&#8308; = 5.67&times;10&#8315;&#8312; &times; 5700&#8308; = 5.98&times;10&#8311; W/m&sup2;. (i) P = &sigma;T&#8308; &times; 4&pi;R&sup2; = 5.98&times;10&#8311; &times; 4&pi;(6.96&times;10&#8312;)&sup2; = 3.6&times;10&sup2;&#8310; W. (ii) At Earth the flux is diluted by (R/d)&sup2; = (1/200)&sup2;: I = 5.98&times;10&#8311;/4&times;10&#8308; = 1.5&times;10&sup3; W/m&sup2;; over 1 km&sup2; (10&#8310; m&sup2;) the maximum power = 1.5&times;10&#8313; W. (iii) &lambda;<sub>m</sub…"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Atomic Physics",
+   "totalQuestions": 37,
+   "sections": [
+    {
+     "code": "EX26A",
+     "name": "Exercise 26 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX26B",
+     "name": "Exercise 26 (B) CRQs",
+     "count": 10
+    },
+    {
+     "code": "EX26C",
+     "name": "Exercise 26 (C) ERQs",
+     "count": 9
+    },
+    {
+     "code": "EX26D",
+     "name": "Exercise 26 (D) Numericals",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX26A",
+     "question": "Atomic spectra are also known as:",
+     "options": [
+      "Discrete spectra",
+      "Line spectra",
+      "Emission spectrum",
+      "Continuous spectra"
+     ],
+     "answer": "(b) Line spectra"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX26B",
+     "question": "Why do different elements have different spectra?",
+     "answer": "Each element possesses its own unique set of quantised energy levels, fixed by its nuclear charge and electron configuration. The photon energies hf = E<sub>i</sub> &minus; E<sub>f</sub>, and hence the wavelengths, of its transitions therefore differ from element to element, so every element emits and absorbs its own characteristic line spectrum &mdash; a spectral fingerprint."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX26C",
+     "question": "What are the postulates of Bohr's Model of hydrogen atom? Discuss the importance of this model to explain various series of line spectra in hydrogen atom. Do any of the assumptions of the Bohr's theory of hydrogen atom contradict with the classical Physics? Derive the expression for total energy of electron in nth Bohr orbit and show that- En&prop;1/n&sup2;.",
+     "answer": "Postulates: (i) the electron revolves in certain stationary orbits without radiating; (ii) only orbits with angular momentum mvr = nh/2&pi; are allowed; (iii) radiation is emitted or absorbed only in a jump between orbits, with hf = E<sub>i</sub> &minus; E<sub>f</sub>. Series: combining (iii) with the quantised levels E<sub>n</sub> = &minus;13.6/n&sup2; eV gives 1/&lambda; = R<sub>H</sub>(1/p&sup2; &minus; 1/n&sup2;); p = 1 Lyman (UV), p = 2 Balmer (visible), p = 3 Paschen, p = 4 Brackett, p = …"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX26D",
+     "question": "Calculate the energy of an electron in the n = 2 orbit of a hydrogen atom according to the Bohr model.",
+     "answer": "E&#8322; = &minus;13.6/2&sup2; = &minus;3.4 eV = &minus;3.4 &times; 1.602&times;10&#8315;&sup1;&#8309; = &minus;5.447&times;10&#8315;&sup1;&#8313; J."
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Nuclear Physics",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX27A",
+     "name": "Exercise 27 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX27B",
+     "name": "Exercise 27 (B) CRQs",
+     "count": 9
+    },
+    {
+     "code": "EX27C",
+     "name": "Exercise 27 (C) ERQs",
+     "count": 8
+    },
+    {
+     "code": "EX27D",
+     "name": "Exercise 27 (D) Numericals",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX27A",
+     "question": "Identify particle x in the following nuclear reaction <sup>9</sup><sub>4</sub>Be + <sup>4</sup><sub>2</sub>He &rarr; <sup>12</sup><sub>6</sub>C + x",
+     "options": [
+      "Electron",
+      "proton",
+      "neutron",
+      "photon"
+     ],
+     "answer": "(c) neutron"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX27B",
+     "question": "Why are protons and neutrons necessary for the stability of an atomic nucleus?",
+     "answer": "Protons fix the nuclear charge (the element&rsquo;s identity) but their mutual Coulomb repulsion would blow a pure-proton nucleus apart. Neutrons contribute the attractive, charge-independent strong nuclear force without adding repulsion, and they space the protons apart; the extra neutrons in heavier nuclei offset the growing Coulomb term. With both species present the Pauli principle also allows more nucleons to bind in paired levels. Stability therefore lies along a valley of definite N/Z ra…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX27C",
+     "question": "What is radioactivity? State the law of radioactive disintegration. Show that radioactive decay is exponential in nature.",
+     "answer": "Radioactivity is the spontaneous emission of &alpha;, &beta; or &gamma; radiation from unstable nuclei. Law of disintegration: the rate of decay is proportional to the number of undecayed nuclei, dN/dt = &minus;&lambda;N. Integrating, dN/N = &minus;&lambda;dt &rArr; ln(N/N&#8320;) = &minus;&lambda;t &rArr; N = N&#8320;e&#8315;&lambda;t: the number of undecayed nuclei falls exponentially, halving every T&#8321;/&#8322; = ln2/&lambda;. Activity A = &lambda;N follows the same exponential, and the …"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX27D",
+     "question": "In 9.0 days the number of radioactive nuclei decreases to one-eighth the number present initially. What is the half-life (in days) of the material?",
+     "answer": "N/N&#8320; = 1/8 = (1/2)&sup3; &rArr; 9.0 days = 3 half-lives &rArr; T&#8321;/&#8322; = 9.0/3 = 3.0 days."
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "title": "Particle Physics",
+   "totalQuestions": 19,
+   "sections": [
+    {
+     "code": "EX28A",
+     "name": "Exercise 28 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX28B",
+     "name": "Exercise 28 (B) CRQs",
+     "count": 5
+    },
+    {
+     "code": "EX28C",
+     "name": "Exercise 28 (C) ERQs",
+     "count": 4
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX28A",
+     "question": "The Standard Model classifies elementary particles into two main groups:",
+     "options": [
+      "Baryons and Leptons",
+      "Fermions and Bosons",
+      "Quarks and Gluons",
+      "Hadrons and Mesons"
+     ],
+     "answer": "(b) Fermions and Bosons"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX28B",
+     "question": "Explain the difference between bosons and fermions and their roles in mediating fundamental forces.",
+     "answer": "Fermions have half-integer spin (1/2, 3/2, ...) and obey the Pauli exclusion principle, so they build up matter: the quarks and leptons of the Standard Model. Bosons have integer spin (0, 1, 2, ...) and obey Bose&ndash;Einstein statistics, so any number can occupy the same state; the gauge bosons (photon, W&plusmn;, Z, eight gluons) are exchanged between fermions and thereby mediate the electromagnetic, weak and strong forces, while the Higgs boson (spin 0) is the quantum of the mass-giving fie…"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX28C",
+     "question": "Explain the structure of the Standard Model, including the different types of particles and their relationships. How does the model classify fundamental forces?",
+     "answer": "The Standard Model catalogues all known elementary particles: twelve fermions of matter (six quarks u, d, c, s, t, b and six leptons e, &mu;, &tau;, &nu;<sub>e</sub>, &nu;<sub>&mu;</sub>, &nu;<sub>&tau;</sub>, arranged in three generations of increasing mass), their antiparticles, and the bosons. Fermions combine into hadrons: baryons (three quarks, e.g. p, n) and mesons (quark&ndash;antiquark, e.g. &pi;, K). Forces are classified by their gauge bosons: electromagnetism by the massless photon (…"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

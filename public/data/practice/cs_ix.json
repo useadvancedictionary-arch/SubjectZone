@@ -1,0 +1,174 @@
+{
+  "subjectId": "cs_ix",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "A student is typing an assignment when the power suddenly fails, and the paragraphs that were never saved are lost. In which type of memory were those paragraphs being held?",
+      "options": [
+        "ROM",
+        "RAM",
+        "the hard disk",
+        "the BIOS chip"
+      ],
+      "correctAnswer": "(b) RAM",
+      "answer": "RAM is the volatile main memory in which the program being run and its unsaved data are held. Volatile memory keeps its contents only while the computer is powered on, so switching off or losing power erases the unsaved paragraphs. ROM and the BIOS chip are non-volatile and keep their contents permanently, while a hard disk stores files only after the user saves them.",
+      "explanation": "Tests whether the student can apply the volatile/non-volatile distinction to a real situation instead of just reciting it."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "An anti-lock braking system must finish its control task inside a fixed deadline; if the response is even slightly late, the brakes can fail. Which category of operating system is built for this kind of job?",
+      "options": [
+        "batch processing operating system",
+        "time sharing operating system",
+        "hard real time operating system",
+        "soft real time operating system"
+      ],
+      "correctAnswer": "(c) hard real time operating system",
+      "answer": "A hard real time operating system guarantees that critical tasks are completed within a strict deadline. Missing that deadline in a braking system can cause severe damage or total failure, which is exactly the hard real time condition. A soft real time system merely tolerates an occasional missed deadline with degraded performance, as in video streaming or online ticket booking, so it is not suitable here.",
+      "explanation": "Applies the hard versus soft real time distinction to a safety-critical example rather than asking for the definition."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "Using the payroll rules in the book (medical allowance 15%, conveyance allowance 22.5% and house rent 40% of basic pay), what is the gross salary of an employee whose basic pay is Rs 40,000?",
+      "options": [
+        "Rs 55,000",
+        "Rs 65,675",
+        "Rs 76,325",
+        "Rs 71,000"
+      ],
+      "correctAnswer": "(d) Rs 71,000",
+      "answer": "Medical allowance = 15% of 40,000 = 6,000; conveyance = 22.5% of 40,000 = 9,000; house rent = 40% of 40,000 = 16,000. Gross salary = basic pay + all three allowances = 40,000 + 6,000 + 9,000 + 16,000 = 71,000. Rs 65,675 is the net salary, obtained after deducting income tax of 7.5% of the gross, so it is not the gross figure.",
+      "explanation": "Requires the student to apply the allowance percentages of the payroll activity and to keep gross salary distinct from net salary."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A transmission line carries 2000 signal units every second, and each signal unit represents 3 bits. What is the bit rate of this line?",
+      "options": [
+        "667 bps",
+        "2000 bps",
+        "6000 bps",
+        "8000 bps"
+      ],
+      "correctAnswer": "(c) 6000 bps",
+      "answer": "Bit rate = baud rate × number of bits per signal unit. Here the baud rate is 2000 baud and each signal unit carries 3 bits, so the bit rate is 2000 × 3 = 6000 bps. The 2000 bps option confuses bit rate with baud rate, which are equal only when one signal unit carries exactly one bit.",
+      "explanation": "A numerical application of the bit rate/baud rate relation; the common error is to report the symbol rate as the bit rate."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A lab administrator wants every data unit to reach only the computer it is addressed to, instead of being broadcast to all connected computers. Which device should be installed for this purpose?",
+      "options": [
+        "switch",
+        "hub",
+        "amplifier",
+        "router"
+      ],
+      "correctAnswer": "(a) switch",
+      "answer": "A switch is the intelligent device that connects multiple devices in a LAN and forwards data only to the intended device, using MAC addresses. A hub is non-intelligent and broadcasts incoming data to all connected devices, which is exactly what the administrator wants to avoid. An amplifier only strengthens a weak signal, and a router connects different networks and chooses the best path for packets between them.",
+      "explanation": "Contrasts switch and hub through a requirement rather than asking for a definition of either device."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A free video converter downloaded from the internet starts opening unwanted advertisement windows in the browser, but it does not damage files or steal data. Which type of malware is this?",
+      "options": [
+        "virus",
+        "worm",
+        "spyware",
+        "adware"
+      ],
+      "correctAnswer": "(d) adware",
+      "answer": "Adware is advertising software that comes bundled with free downloads and shows unwanted advertisements and pop-up windows. It is regarded as the least harmful malware because it does not harm the system or steal data, although it can slow the computer and browsing. A virus needs an infected file to be run, a worm spreads by itself across networks, and spyware secretly monitors the user's activity.",
+      "explanation": "Requires classifying malware from its observed behaviour; students often label any unwanted program a virus."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "A web page contains an ordered list element (ol) holding two list items (li), first Keyboard and then Mouse. How will the browser display this list?",
+      "options": [
+        "Two bullet points with no numbers, reading Keyboard and Mouse",
+        "A numbered list: 1. Keyboard and 2. Mouse",
+        "The words Keyboard and Mouse on one line, separated by a space",
+        "Two headings, with Keyboard displayed larger than Mouse"
+      ],
+      "correctAnswer": "(b) A numbered list: 1. Keyboard and 2. Mouse",
+      "answer": "The ol tag creates an ordered list, so the browser numbers the items automatically in sequence, giving 1. Keyboard and 2. Mouse. Each item must sit inside li tags, which is the case here. Bullet points would require the ul (unordered) list tag, and headings of different sizes would require h1 to h6 rather than list tags.",
+      "explanation": "Checks whether the student can read a small piece of HTML and predict its output instead of only naming tags."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "A school keeps each student's address in the Students table, the Fees table and the Library table. When a student moves house, the address is corrected in only one table, so the three records no longer agree. Which database problem does this situation show?",
+      "options": [
+        "data redundancy that leads to inconsistency",
+        "a violation of the primary key rule",
+        "a wrongly chosen data type for the address field",
+        "an incorrect one-to-one relationship in the ERD"
+      ],
+      "correctAnswer": "(a) data redundancy that leads to inconsistency",
+      "answer": "The same address is stored in three places, which is data redundancy, that is, duplication of data. Because the copies are updated separately, they can disagree, and this inconsistency is the classic weakness of storing repeated data. A DBMS reduces the problem by storing the address once in a related table and linking the other tables to it. Key rules, data types and relationship types are separate issues and are not what this example demonstrates.",
+      "explanation": "Connects redundancy with the inconsistency it causes; students often treat the two terms as unrelated definitions."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "A technician reports that the CPU can no longer identify which memory location it should read from. Which internal pathway has failed, and what is its normal job?",
+      "answer": "The pathway concerned is the address bus, a collection of wires that connects the CPU with main memory and is used to identify particular memory locations. When the CPU needs a byte, it places that location's address on the address bus so that the correct cell in memory is selected. If the address bus is faulty, the CPU points to the wrong location, so data is read from or written to the wrong place. The data bus is separate: it carries the actual data, not the location information.",
+      "explanation": "Checks understanding of the address bus by asking for its role in a fault situation; a common mistake is confusing it with the data bus."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A computer with many programs open becomes unresponsive. Describe how you would use Task Manager to find and stop the program causing the problem, and say what this demonstrates about the operating system.",
+      "answer": "Open Task Manager with Ctrl+Shift+Esc (or Ctrl+Alt+Delete and then Task Manager). The Processes tab lists every running process with its CPU, memory and disk usage, so the program consuming the largest share can be identified. Select that program, or pick it from the list of open applications, and click End task to stop it. This demonstrates task management, because the operating system decides which processes run, schedules them and can stop a misbehaving one while the rest of the system keeps working.",
+      "explanation": "Links a tool the student has used to the OS function it illustrates; students often describe only the keyboard shortcut."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A batsman scores 84 runs from 48 balls. Following the method used in the book's Excel activity, write the formula that would give his strike rate in one cell and state the answer.",
+      "answer": "Strike rate is calculated as runs scored divided by balls faced, multiplied by 100, so the formula entered in a cell is =84/48*100. Excel returns 175. Therefore the batsman's strike rate is 175, meaning he scores about 1.75 runs for every ball he faces. The same formula can be written with cell references, for example =A2/B2*100 if 84 is in A2 and 48 in B2.",
+      "explanation": "A numerical variant of the strike-rate step in the activity; marks are lost when the division is not multiplied by 100."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A newsletter must have a three-column page followed by single-column text, all inside the same document. Which type of break should be inserted at the end of the three-column page, and why is a page break not enough?",
+      "answer": "A section break, specifically Next Page, should be inserted at the end of the first page. A page break only moves the following text to a new page; it cannot give that part of the document a different layout. Section breaks are used precisely to change page layout, orientation, columns or headers for part of a document, and Next Page starts the new section on a fresh page. In the new section the Columns option is then set to One, leaving the first section in three columns.",
+      "explanation": "Tests the functional difference between page breaks and section breaks, a point students frequently mix up."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A network cable has to run along a factory floor where heavy electrical machinery produces a great deal of interference. Which guided medium compared in the book would you recommend, and what is its main drawback?",
+      "answer": "Fiber optic cable is the best choice because it carries data as light and is immune to electromagnetic interference, so the machinery on the factory floor will not corrupt the signal. It also offers a very high data rate and can span kilometres, which suits a long factory floor. Its drawbacks are that it is the most expensive of the four media and its installation is difficult, requiring skilled technicians. UTP, by contrast, is the cheapest and easiest to install but suffers high interference because it has no shielding.",
+      "explanation": "Asks the student to select from a comparison table using a stated constraint; a common mistake is choosing UTP on cost alone."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A shopkeeper buys one licensed copy of a billing program and installs it on five shop computers without permission. Name the offence and explain two ways in which it harms the software developer.",
+      "answer": "This is software piracy, that is, the illegal use, copying or distribution of software. First, the developer loses the sales revenue and profit that four extra licences should have earned. Second, with less income the company has less money for research, updates, customer support and employees' salaries, which discourages innovation and may force it to raise prices for honest customers. Software is protected under copyright, so the shopkeeper can also face legal action.",
+      "explanation": "Turns a definition into a case to be judged; the weak answer is to say only that piracy is 'illegal copying' without consequences."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "A student writes an image tag that has alt set to mouse and width set to 200, but no picture appears on the page. Identify the error, give the corrected set of attributes and state what the alt attribute is for.",
+      "answer": "The image tag is missing the src attribute, which supplies the path or URL of the image file, so the browser has nothing to load. The corrected tag needs src=\"mouse.jpg\" along with alt=\"mouse\" and width=\"200\", and because img is an empty tag it takes no closing tag. The alt attribute holds alternate text that appears if the image cannot load, and it also describes the picture for users who cannot see it.",
+      "explanation": "An error-hunting item on the img tag; the usual mistake is to look for a missing closing tag instead of the missing src attribute."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "sq",
+      "question": "In an Access table the Price field has been given the Integer data type, but prices such as 12.50 are being entered. Identify the mistake and explain what the data type should allow and why the choice of data type matters.",
+      "answer": "Integer stores a number without a decimal point, so a value such as 12.50 cannot be held correctly and is rounded, truncated or rejected. The Price field needs a data type that can store numbers with a decimal part, so that the paisa value is preserved. The data type decides what kind of values a field can store and how much space they take. A correct choice keeps the stored values accurate for calculations, prevents wrong entries and saves storage space.",
+      "explanation": "A data-type selection task; the usual error is to think any numeric field can hold decimals."
+    }
+  ]
+}

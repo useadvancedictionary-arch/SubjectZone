@@ -1,0 +1,406 @@
+{
+ "subjectId": "chemistry_ix",
+ "grade": "class_ix",
+ "subject": "Chemistry",
+ "dataFile": "/data/class_ix_chemistry.json",
+ "totalChapters": 8,
+ "totalQuestionsSolved": 237,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Chapter 1",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 5
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Which branch of chemistry deals with hydrocarbons and their derivatives?",
+     "options": [
+      "Inorganic chemistry",
+      "Physical chemistry",
+      "Organic chemistry",
+      "Biochemistry"
+     ],
+     "answer": "Organic chemistry"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Differentiate between physical chemistry and analytical chemistry.",
+     "answer": "Physical chemistry deals with the relationship between composition and properties of matter, energy changes, and reaction rates. Analytical chemistry deals with techniques and methods to determine the composition of substances."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Define chemical species, ion, molecular ion, and free radical with examples.",
+     "answer": "Chemical species: Any chemical entity (atom, ion, molecule, radical) with a specific composition. Ion: An atom or group of atoms with a net charge due to loss or gain of electrons (e.g., Na+, Cl-). Molecular ion: A molecule that has gained or lost electrons, acquiring a charge (e.g., CH4+, N2). Free radical: An atom or group with an unpaired electron, highly reactive (e.g., Cl., CH3.)."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Chapter 2",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 8
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 8
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The sum of protons and neutrons in an atom is called:",
+     "options": [
+      "Atomic number",
+      "Number of nucleons",
+      "Number of electrons",
+      "Charge number"
+     ],
+     "answer": "Number of nucleons"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Draw the structure of isotopes of chlorine to justify the definition of isotopes.",
+     "answer": "Chlorine has two isotopes: Cl-35 (17 protons, 18 neutrons) and Cl-37 (17 protons, 20 neutrons). Both have the same atomic number (17) but different mass numbers (35 and 37). This justifies the definition: isotopes are atoms of the same element with the same number of protons but different number of neutrons."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Discuss Rutherford gold foil experiment in the light of structure of atom.",
+     "answer": "Rutherford bombarded a thin gold foil with alpha particles. Observations: (1) Most alpha particles passed straight through - atom is mostly empty space. (2) Some were deflected at small angles - positive charge is concentrated. (3) Very few (1 in 20,000) bounced back - a small, dense, positively charged nucleus exists at the center. Conclusion: Atom has a tiny, dense, positively charged nucleus containing most of the mass, with electrons orbiting around it at large distances."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Chapter 3",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 7
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Mendeleev periodic law was about:",
+     "options": [
+      "Atomic Number",
+      "Electronic Configuration",
+      "Atomic Radius",
+      "Atomic Mass"
+     ],
+     "answer": "Atomic Mass"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Distinguish between periods and groups.",
+     "answer": "Periods: Horizontal rows in periodic table (7 periods). Elements in a period have same number of electron shells. Groups: Vertical columns (18 groups). Elements in a group have same number of valence electrons and similar chemical properties."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Discuss in detail the long form of periodic table.",
+     "answer": "The long form (modern periodic table) is based on atomic number. It has 7 periods and 18 groups. Periods: 1st (2 elements), 2nd-3rd (8 each), 4th-5th (18 each), 6th (32), 7th (incomplete). Groups: IA-VIIIA (main group), IB-VIIIB (transition). Blocks: s-block (Groups IA, IIA), p-block (Groups IIIA-VIIIA), d-block (transition metals), f-block (lanthanides and actinides). Elements are arranged by increasing atomic number."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Chapter 4",
+   "totalQuestions": 48,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 20
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 19
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Which of the following is an ionic compound?",
+     "options": [
+      "H2O",
+      "CO2",
+      "NH3",
+      "NaCl"
+     ],
+     "answer": "NaCl"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Draw dot/cross diagrams for F with H and K.",
+     "answer": "F with H (HF): F has 7 valence electrons, H has 1. They share 1 pair: H:F with 3 lone pairs on F. F with K (KF): K transfers 1 electron to F, forming K+ and F- ions. K+ has no dots, F- has 8 dots (complete octet)."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Explain ionic bond and formation of NaCl.",
+     "answer": "Ionic bond: Electrostatic attraction between cation and anion formed by electron transfer. NaCl formation: Na (2,8,1) loses 1 electron to become Na+ (2,8). Cl (2,8,7) gains 1 electron to become Cl- (2,8,8). Na+ and Cl- attract each other through electrostatic forces, forming ionic bond. The resulting NaCl crystal lattice has each Na+ surrounded by 6 Cl- and vice versa."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Chapter 5",
+   "totalQuestions": 30,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 7
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 7
+    },
+    {
+     "code": "D",
+     "name": "Numerical",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "The fastest diffusing gas is:",
+     "options": [
+      "Hydrogen",
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide"
+     ],
+     "answer": "Hydrogen"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "What is allotropy? Give examples.",
+     "answer": "Allotropy is the existence of an element in two or more different forms (allotropes) in the same physical state. Examples: Carbon exists as diamond, graphite, and fullerene. Oxygen exists as O2 (oxygen) and O3 (ozone). Phosphorus exists as white, red, and black phosphorus."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Describe evaporation and factors affecting it.",
+     "answer": "Evaporation: Process where liquid molecules at surface gain enough energy to escape into vapour phase. It occurs at all temperatures (below boiling point). Factors: (1) Temperature - higher temp increases evaporation. (2) Surface area - larger area increases rate. (3) Humidity - lower humidity increases evaporation. (4) Wind speed - faster wind increases evaporation. (5) Nature of liquid - volatile liquids evaporate faster."
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "D",
+     "question": "Convert temperatures: (a) 100 C to K (b) 150 C to K (c) 780 K to C (d) 170 K to C.",
+     "answer": "(a) 100 C = 100 + 273 = 373 K. (b) 150 C = 150 + 273 = 423 K. (c) 780 K = 780 - 273 = 507 C. (d) 170 K = 170 - 273 = -103 C."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Chapter 6",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 15
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 13
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Alloy is a homogeneous mixture of:",
+     "options": [
+      "Two solids",
+      "Two liquids",
+      "Two gases",
+      "Solid and liquid"
+     ],
+     "answer": "Two solids"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Explain solute-solvent interaction in NaCl solution.",
+     "answer": "When NaCl dissolves in water, water molecules (polar) surround Na+ and Cl- ions. Oxygen end (negative) of water attracts Na+; hydrogen end (positive) attracts Cl-. This ion-dipole interaction overcomes ionic bonds in NaCl crystal, dissolving it."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "How to prepare dilute solution from concentrated solution?",
+     "answer": "Use dilution formula: M1V1 = M2V2. Steps: (1) Calculate volume of concentrated solution needed (V1 = M2V2/M1). (2) Measure V1 of concentrated solution. (3) Add to volumetric flask. (4) Add distilled water to make total volume V2. (5) Mix well. Example: To make 500 mL of 0.1 M from 1 M: V1 = 0.1 x 500/1 = 50 mL."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Chapter 7",
+   "totalQuestions": 23,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 6
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Alloy of Cu and Sn is:",
+     "options": [
+      "Brass",
+      "Bronze",
+      "Steel",
+      "Solder"
+     ],
+     "answer": "Bronze"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Define oxidation and reduction reactions with examples.",
+     "answer": "Oxidation: Loss of electrons or increase in oxidation number. Example: Na loses electron to become Na+ (oxidation). Reduction: Gain of electrons or decrease in oxidation number. Example: Cl2 gains electrons to become 2Cl- (reduction). OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons)."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Describe the dry cell with diagram.",
+     "answer": "Dry cell (Leclanche cell): Primary cell (non-rechargeable). Anode: Zinc container (negative terminal). Cathode: Graphite rod (positive terminal) surrounded by MnO2. Electrolyte: NH4Cl paste. Reactions: Anode: Zn to Zn2+ + 2e- (oxidation). Cathode: 2MnO2 + 2NH4+ + 2e- to Mn2O3 + 2NH3 + H2O (reduction). Voltage: 1.5V. Used in torches, radios, clocks."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Chapter 8",
+   "totalQuestions": 30,
+   "sections": [
+    {
+     "code": "A",
+     "name": "MCQs",
+     "count": 10
+    },
+    {
+     "code": "B",
+     "name": "Short Questions",
+     "count": 10
+    },
+    {
+     "code": "C",
+     "name": "Detailed Answers",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "A",
+     "question": "Which is an alkaline earth metal?",
+     "options": [
+      "Na",
+      "K",
+      "Li",
+      "Ba"
+     ],
+     "answer": "Ba"
+    },
+    {
+     "type": "short",
+     "sectionCode": "B",
+     "question": "Identify elements as Metals, Non-metals and Metalloids: C, Ca, Sb, S, Sr, Si, K, P, Ba, Ge.",
+     "answer": "Metals: Ca, Sr, K, Ba. Non-metals: C, S, P. Metalloids: Sb, Si, Ge. Metals are on left side of periodic table, non-metals on right, metalloids along the staircase line."
+    },
+    {
+     "type": "detailed",
+     "sectionCode": "C",
+     "question": "Explain importance of Silver.",
+     "answer": "Silver (Ag) importance: (1) Jewelry and decorative items. (2) Photography (AgBr, AgCl in film). (3) Electronics (conductors, switches). (4) Medicine (antimicrobial properties, wound dressings). (5) Coins and silverware. (6) Mirrors (silver coating). (7) Solar panels. (8) Water purification."
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

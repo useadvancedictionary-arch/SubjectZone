@@ -1,0 +1,174 @@
+{
+  "subjectId": "biology_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Salivary amylase is kept at 80 °C for ten minutes, cooled back to 37 °C and then mixed with starch solution. No starch is digested. Which conclusion is best supported by this result?",
+      "options": [
+        "The enzyme was only temporarily inactivated and recovers as soon as substrate is added.",
+        "Heating destroyed the tertiary structure of the enzyme, so the active site could not re-form on cooling.",
+        "The starch was hydrolysed by the heat itself, so no enzyme action was needed.",
+        "The enzyme lost a loosely bound coenzyme that can be replaced by adding more starch."
+      ],
+      "correctAnswer": "(b) Heating destroyed the tertiary structure of the enzyme, so the active site could not re-form on cooling.",
+      "answer": "Above the optimum temperature, heat breaks the hydrogen and ionic bonds that hold the tertiary structure of the protein. The chain unfolds, the active site loses its shape and the enzyme is denatured, so activity falls sharply. Denaturation of this kind is not reversed by cooling, which is why returning the tube to 37 °C does not restore catalysis. Inactivation by low temperature, by contrast, is reversible because the tertiary structure is not destroyed.",
+      "explanation": "Tests whether students distinguish reversible cold inactivation from irreversible heat denaturation; a common error is to expect activity to return after cooling."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A pancreatic acinar cell secretes unusually large amounts of digestive enzymes. Which pair of organelles would you expect to be especially abundant in such a cell?",
+      "options": [
+        "Smooth endoplasmic reticulum and peroxisomes",
+        "Rough endoplasmic reticulum and Golgi complex",
+        "Chloroplasts and a large central vacuole",
+        "Glyoxysomes and lysosomes"
+      ],
+      "correctAnswer": "(b) Rough endoplasmic reticulum and Golgi complex",
+      "answer": "Secretory proteins are made on ribosomes attached to the rough ER, which folds them and adds carbohydrate chains. The Golgi complex then modifies, sorts and packs them into secretory vesicles that fuse with the plasma membrane and release the enzymes by exocytosis. Rough ER is therefore abundant in protein-secreting cells such as pancreatic cells, and the Golgi is well developed in secretory cells.",
+      "explanation": "Links organelle abundance to cell function; a frequent mistake is to choose smooth ER, which makes lipids and steroids rather than export proteins."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "A chloroplast preparation is illuminated with far-red light that excites only photosystem I, so the electrons follow a cyclic path back to photosystem I. Which products should be detected?",
+      "options": [
+        "ATP only, with no NADPH and no oxygen released",
+        "ATP and NADPH in equal amounts, with oxygen released",
+        "NADPH only, because ATP synthase is not involved",
+        "Neither ATP nor NADPH, because water is not split"
+      ],
+      "correctAnswer": "(a) ATP only, with no NADPH and no oxygen released",
+      "answer": "In cyclic photophosphorylation only photosystem I operates. The excited electron passes to ferredoxin and returns through cytochrome b6f to photosystem I, so it is never passed on to NADP+ and water is not split. The proton gradient created by this electron flow still drives ATP synthase, so ATP is formed without NADPH or release of oxygen.",
+      "explanation": "Tests the link between the route taken by the electron and the products formed; students often assume oxygen is released whenever light is absorbed."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A virus isolated from a patient carries an RNA-dependent RNA polymerase inside its particle, and its single-stranded RNA genome cannot be translated directly by host ribosomes. What type of virus is this?",
+      "options": [
+        "A positive-sense single-stranded RNA virus",
+        "A negative-sense single-stranded RNA virus",
+        "A double-stranded DNA virus that uses reverse transcriptase",
+        "A viroid"
+      ],
+      "correctAnswer": "(b) A negative-sense single-stranded RNA virus",
+      "answer": "A negative-sense virus has an RNA genome that is complementary to mRNA, so host ribosomes cannot translate it directly. It must first be transcribed into positive-sense mRNA by an RNA-dependent RNA polymerase that the virion brings with it. Influenza, rabies and Ebola viruses are negative-sense, whereas poliovirus and dengue virus are positive-sense and can be translated at once.",
+      "explanation": "Tests the practical consequence of genome polarity; students often forget that negative-sense virions must carry their own polymerase."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "In an angiosperm embryo sac one male gamete fuses with the egg, while the second fuses with the two polar nuclei. What is the immediate product of the second fusion and what does it become?",
+      "options": [
+        "A diploid zygote, which develops into the embryo",
+        "A triploid primary endosperm nucleus, which develops into the food-storing endosperm",
+        "A haploid spore, which germinates into the female gametophyte",
+        "A diploid nucellus, which becomes the seed coat"
+      ],
+      "correctAnswer": "(b) A triploid primary endosperm nucleus, which develops into the food-storing endosperm",
+      "answer": "The fusion of a male gamete with the two polar nuclei is called triple fusion and produces a triploid primary endosperm nucleus. This nucleus divides to form the endosperm, the food-storing tissue that nourishes the developing embryo. The other male gamete fuses with the egg in syngamy to give the diploid zygote, so two fusions occur in the same embryo sac, which is why the process is called double fertilisation.",
+      "explanation": "Tests the outcome of each fusion separately; students often confuse which product is diploid and which is triploid."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "mcq",
+      "question": "On a patient's electrocardiogram the interval from the start of the P wave to the start of the QRS complex is much longer than the normal 0.1 s, although the P wave and the QRS complex themselves look normal. Which explanation fits best?",
+      "options": [
+        "The SA node has stopped generating impulses.",
+        "Conduction of the impulse through the AV node is delayed.",
+        "Ventricular repolarisation is abnormal.",
+        "The semilunar valves are leaking."
+      ],
+      "correctAnswer": "(b) Conduction of the impulse through the AV node is delayed.",
+      "answer": "The P wave records depolarisation of the atria initiated by the SA node. The P-R interval is the time taken for that depolarisation to reach the ventricles, so it reflects conduction through the AV node, which normally takes about 0.1 s. A prolonged interval with normal-looking P and QRS waves therefore points to slowed atrioventricular conduction, a form of heart block. If the SA node had stopped firing, the P wave would be missing rather than followed by a delayed QRS.",
+      "explanation": "Tests interpretation of an ECG interval instead of recall of wave names; a common error is to blame a long P-R interval on the SA node."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "mcq",
+      "question": "A body cell infected by a virus displays viral peptides on its surface. Which combination allows a cytotoxic T cell to recognise and destroy that cell?",
+      "options": [
+        "Viral peptide with MHC-I, recognised by the T-cell receptor of a CD8 cell",
+        "Viral peptide with MHC-II, recognised by the T-cell receptor of a helper T cell",
+        "Bacterial peptidoglycan with a B-cell receptor on a plasma cell",
+        "Antibody bound to the cell, recognised by complement proteins"
+      ],
+      "correctAnswer": "(a) Viral peptide with MHC-I, recognised by the T-cell receptor of a CD8 cell",
+      "answer": "When a virus multiplies inside a host cell, some of its proteins are degraded and the resulting peptides are displayed on MHC-I molecules at the cell surface. A cytotoxic T cell carries a T-cell receptor together with the CD8 marker and binds only this foreign peptide-MHC-I combination, which is the basis of MHC restriction. Once activated, the cytotoxic cell releases perforin, which forms pores in the target membrane, and granzymes, which trigger apoptosis, so the infected cell dies and the virus loses its habitat.",
+      "explanation": "Tests which MHC class and which T-cell type pair with an intracellular infection; pairing MHC-II with helper T cells is the usual confusion."
+    },
+    {
+      "chapterNumber": 14,
+      "type": "mcq",
+      "question": "For oxygen to continue diffusing from alveolar air into the blood of a pulmonary capillary, which condition must be maintained?",
+      "options": [
+        "A higher partial pressure of oxygen in the alveolar air than in the arriving blood",
+        "A higher partial pressure of carbon dioxide in the alveolar air than in the arriving blood",
+        "Equal partial pressures of oxygen on the two sides of the alveolar wall",
+        "Active transport of oxygen across the alveolar wall by capillary endothelial cells"
+      ],
+      "correctAnswer": "(a) A higher partial pressure of oxygen in the alveolar air than in the arriving blood",
+      "answer": "Gaseous exchange at the alveolar level occurs by simple diffusion and is driven by differences in partial pressure. Alveolar air has a higher partial pressure of oxygen than the deoxygenated blood arriving in the pulmonary capillaries, so oxygen diffuses through the thin, moist alveolar wall and the capillary endothelium into the blood. Ventilation continually replaces alveolar air and blood flow through the capillaries is matched to it, which keeps this gradient in place. No active transport is involved, and the process stops if the gradient is lost.",
+      "explanation": "Tests the driving force for gas exchange; students often invoke active transport or assume the capillary wall pumps oxygen."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "During a severe infection a patient's temperature climbs to 41 °C. Explain, in terms of enzyme structure, why such a temperature is dangerous, and why cooling the patient does not immediately restore the enzyme activity that was lost at the peak.",
+      "answer": "Human enzymes have an optimum near 37 °C. Above this temperature the extra thermal energy breaks the hydrogen and ionic bonds that maintain the tertiary structure, the active site loses its shape and the rate of the enzyme-catalysed reactions falls sharply. Because this unfolding is denaturation and not mere slowing, cooling the body does not refold the enzyme or bring its activity back. This is why high fever, cooking and sterilisation damage metabolism, whereas refrigeration only slows enzymes without destroying them.",
+      "explanation": "Checks the idea that denaturation is a structural, irreversible change while low-temperature inactivation is not; students often say cooling 'reactivates' a denatured enzyme."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "A castor seed is germinating in the dark and its stored oil is being converted into sugar to feed the seedling. Name the organelle that carries out this conversion and explain how its role differs from that of a peroxisome in an illuminated leaf.",
+      "answer": "The conversion happens in glyoxysomes, which are specialised peroxisomes found in the fat-storing storage tissues of germinating seeds. They contain the enzymes of the glyoxylate cycle, which turn stored fats into carbohydrates. A peroxisome in a leaf cell has a different task: it contains catalase and oxidases, detoxifies hydrogen peroxide, carries out beta-oxidation of fatty acids and takes part in photorespiration. Both are single-membrane organelles, but the glyoxysome serves a germinating seed while the leaf peroxisome serves photosynthesis.",
+      "explanation": "Tests comparison of two similar single-membrane organelles by the tissue in which each occurs and the pathway it runs."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "Maize and cactus both limit photorespiration, but they separate the supply of CO2 from the Calvin cycle in different ways. Compare where and when the first fixation of CO2 takes place in each plant.",
+      "answer": "In maize, a C4 plant, CO2 is first fixed in the mesophyll cells by PEP carboxylase, which joins it to phosphoenolpyruvate to form the 4-carbon oxaloacetate. This happens in daylight, and the carbon moves as malate to the bundle-sheath cells, where it is decarboxylated so that rubisco receives a concentrated supply of CO2 in the Kranz anatomy. In cactus, a CAM plant, the first fixation also uses PEP carboxylase but happens at night, when the stomata are open, and the product is stored as malic acid in the vacuoles. By day, when the stomata are closed to save water, the malic acid is decarboxylated and the released CO2 enters the Calvin cycle. The separation is therefore spatial in maize and temporal in cactus.",
+      "explanation": "Tests comparison of the two alternative pathways by the dimension in which CO2 supply is separated from the Calvin cycle."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "A bacterial culture carrying a prophage is exposed to ultraviolet light. Soon afterwards the cells stop dividing, make large amounts of phage protein and finally burst. Explain what the ultraviolet light triggered and trace the events that follow.",
+      "answer": "The ultraviolet light acted as a stress that induced the prophage. The phage DNA excised itself from the bacterial chromosome and entered the lytic cycle. Phage DNA then took over the host machinery: bacterial DNA was degraded and viral DNA and proteins were made using bacterial ribosomes, nucleotides, enzymes and ATP. New heads, tails and DNA were assembled into complete virions, phage lysozyme digested the bacterial wall, and the cell burst, releasing about 100 to 200 new phages. Without such stress the prophage would have been replicated quietly along with the host chromosome and passed to daughter cells.",
+      "explanation": "Tests the lysogenic-to-lytic switch rather than the lytic stages alone; a common error is to say that the ultraviolet light 'creates' phage DNA."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "A gardener finds mosses growing only in damp, shaded crevices of a wall and never on the dry, sunlit top. Explain this pattern using the structure and reproduction of bryophytes.",
+      "answer": "Bryophytes have no xylem and phloem, so water and dissolved substances move only by diffusion and capillary action from cell to cell. Without a conducting system they cannot transport water over long distances and must remain small, which restricts them to moist habitats. They also have no true roots, only rhizoids, and their biflagellate sperm must swim through a film of water to reach the egg in the archegonium. Sexual reproduction therefore fails on a dry, exposed surface, so mosses persist only where moisture is retained.",
+      "explanation": "Requires applying the absence of vascular tissue and water-dependent fertilisation to a field observation rather than reciting bryophyte characters."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "sq",
+      "question": "A tumour blocks the lymph vessels of one leg, and the leg becomes persistently swollen. Explain how lymph is normally formed and returned to the blood, and why the blockage produces swelling.",
+      "answer": "Fluid leaving the blood capillaries bathes the tissue cells as interstitial fluid. About 85 per cent of it returns into the blood at the venous end of the capillaries, and the remaining 15 per cent enters blind-ended lymph capillaries as lymph. Lymph is pushed along vessels that contain one-way valves, helped by contraction of skeletal muscles and by breathing, and finally drains through the thoracic duct or the right lymphatic duct into the subclavian veins. When the vessels are blocked this drainage fails, interstitial fluid accumulates in the tissue and the limb swells, a condition called oedema.",
+      "explanation": "Applies the formation and return of lymph to a clinical sign; students often think lymph is manufactured in the lymph nodes."
+    },
+    {
+      "chapterNumber": 13,
+      "type": "sq",
+      "question": "A person recovers from an infection with a particular bacterium and is then much less affected when the same bacterium infects again a year later. Explain which cells and events make the second response faster and stronger.",
+      "answer": "During the first infection, B cells whose receptors bind bacterial antigens are selected, proliferate and differentiate into plasma cells that secrete specific antibodies, while cytotoxic T cells destroy infected cells. Some of the selected B and T cells remain as long-lived memory cells. On re-exposure the same antigens activate these memory cells at once, so antibody and cytotoxic responses appear sooner and reach a higher level than in the first infection. Memory B and T cells therefore give the rapid protection seen after recovery, whereas innate defences such as phagocytosis and inflammation act in the same way on every exposure.",
+      "explanation": "Tests the cellular basis of the secondary response; a common mistake is to credit the faster response to phagocytes or to the first exposure itself."
+    },
+    {
+      "chapterNumber": 14,
+      "type": "sq",
+      "question": "A runner climbing a steep hill suddenly begins to breathe faster and more deeply. Explain how the body detects the need for this change and which structures adjust the rate and depth of breathing.",
+      "answer": "The working muscles consume oxygen faster and release more carbon dioxide, which dissolves in the blood as carbonic acid and liberates hydrogen ions. Chemoreceptors in the carotid bodies, the aortic bodies and the medulla oblongata detect the rise in carbon dioxide and hydrogen ion concentration. They send impulses to the respiratory centre in the medulla oblongata and pons, which increases the rate and depth of breathing. As a result more fresh air reaches the alveoli, oxygen uptake rises and the extra carbon dioxide is removed, so blood gas levels return towards normal.",
+      "explanation": "Tests reflex control of ventilation and the role of carbon dioxide rather than oxygen as the main stimulus; many students name the lungs as the controller."
+    }
+  ]
+}

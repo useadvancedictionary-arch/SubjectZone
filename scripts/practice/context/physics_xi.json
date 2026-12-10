@@ -1,0 +1,826 @@
+{
+ "subjectId": "physics_xi",
+ "grade": "class_xi",
+ "subject": "Physics",
+ "dataFile": "/data/class_xi_physics.json",
+ "totalChapters": 14,
+ "totalQuestionsSolved": 433,
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Physics and Measurements",
+   "totalQuestions": 35,
+   "sections": [
+    {
+     "code": "EX1A",
+     "name": "Exercise 1 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX1B",
+     "name": "Exercise 1 (B) CRQs",
+     "count": 12
+    },
+    {
+     "code": "EX1C",
+     "name": "Exercise 1 (C) ERQs",
+     "count": 4
+    },
+    {
+     "code": "EX1D",
+     "name": "Exercise 1 (D) Numericals",
+     "count": 9
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX1A",
+     "question": "The respective number of significant figures for the numbers 23.023, 0.0003 and 2.1×10⁻³ are:",
+     "options": [
+      "5, 1, 2",
+      "5, 1, 5",
+      "5, 5, 2",
+      "4, 4, 2"
+     ],
+     "answer": "(a) 5, 1, 2"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX1B",
+     "question": "Give an example of (I) a physical quantity which has a unit but no dimensions. (II) a physical quantity which has neither unit not dimensions. (III) a constant which has a unit. (IV) a constant which has no unit.",
+     "answer": "(I) Plane angle (or solid angle): its unit is the radian (steradian), but angle = arc/radius is a ratio of two lengths, so it is dimensionless, [M⁰L⁰T⁰]. (II) Strain (or refractive index): strain = change in length/original length, a pure ratio, so it has neither unit nor dimensions. (III) Gravitational constant G: from G = Fr²/m₁m₂ its unit is N m² kg⁻² and its dimensions are [M⁻¹L³T⁻²], so it is a constant that has a unit. (IV) Dielectric constant (relative permittivity) K: it is the ratio of…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX1C",
+     "question": "Discuss graphs and its various types by supported an example?",
+     "answer": "A graph is a visual representation of the relationship between two quantities, with the independent variable on the x-axis and the dependent variable on the y-axis. Each axis is labelled with its symbol, unit and a suitable scale, and the graph carries a title. 1. Line graph: points joined by a straight line or smooth curve. Example: for uniformly accelerated motion the velocity–time graph is the straight line v = u + at; its slope gives the acceleration and its intercept gives u. The distance–…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX1D",
+     "question": "What is the percent uncertainty in the measurement 3.67 ± 0.25 m?",
+     "answer": "Given: measured value x = 3.67 m, absolute uncertainty Δx = 0.25 m Formula: percentage uncertainty = (Δx/x) × 100% Substitution: (0.25/3.67) × 100% Calculation: 0.06812 × 100% = 6.812% Result: percentage uncertainty ≈ 6.8%"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kinematics",
+   "totalQuestions": 26,
+   "sections": [
+    {
+     "code": "EX2A",
+     "name": "Exercise 2 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX2B",
+     "name": "Exercise 2 (B) CRQs",
+     "count": 5
+    },
+    {
+     "code": "EX2C",
+     "name": "Exercise 2 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX2D",
+     "name": "Exercise 2 (D) Numericals",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX2A",
+     "question": "To get a resultant displacement of 10m, two displacement vectors of magnitude 6m and 8m should be combined:",
+     "options": [
+      "Parallel",
+      "Antiparallel",
+      "At an angle of 45°",
+      "Perpendicular to each other"
+     ],
+     "answer": "(d) Perpendicular to each other"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX2B",
+     "question": "Is the range equivalent to the horizontal distance in the projectile motion, or do they have distinct meaning? Explain",
+     "answer": "They are related but not identical. The horizontal distance travelled after time t is x = v₀cosθ·t, which grows continuously during the flight. The range is the particular horizontal distance between the point of projection and the point where the projectile returns to the same horizontal level, obtained by putting t equal to the total time of flight: R = v₀cosθ × (2v₀sinθ/g) = v₀²sin2θ/g. Thus the range is the total horizontal displacement for a complete flight, whereas horizontal distance mea…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX2C",
+     "question": "What are three equations of uniformly accelerated motion and how they are derived?",
+     "answer": "For motion in a straight line with constant acceleration a, initial velocity u and displacement s in time t, the three equations are: (1) v = u + at (2) s = ut + ½at² (3) 2as = v² − u² Derivation of (1): By definition a = (v − u)/t for constant acceleration, so v = u + at. Equivalently, a = dv/dt, and integrating from 0 to t gives v − u = at. Derivation of (2): The displacement is the area under the v–t graph, a trapezium with parallel sides u and v and width t: s = ½(u + v)t. Substituting v = …"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX2D",
+     "question": "A helicopter is ascending at the rate of 12 m/s. At a height of 80 m above the ground, a package is dropped. How long does the package take to reach the ground?",
+     "answer": "Given: u = +12 m/s (upward), a = −g = −9.8 m/s², displacement s = −80 m (ground below the release point) Formula: s = ut + ½at² Substitution: −80 = 12t − 4.9t², i.e. 4.9t² − 12t − 80 = 0 Calculation: t = [12 ± √((−12)² − 4(4.9)(−80))]/(2 × 4.9) = [12 ± √(144 + 1568)]/9.8 = [12 ± 41.38]/9.8 Positive root: t = 53.38/9.8 = 5.447 s Result: t ≈ 5.4 s"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Dynamics",
+   "totalQuestions": 29,
+   "sections": [
+    {
+     "code": "EX3A",
+     "name": "Exercise 3 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX3B",
+     "name": "Exercise 3 (B) CRQs",
+     "count": 8
+    },
+    {
+     "code": "EX3C",
+     "name": "Exercise 3 (C) ERQs",
+     "count": 4
+    },
+    {
+     "code": "EX3D",
+     "name": "Exercise 3 (D) Numericals",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX3A",
+     "question": "The rate of change of linear momentum of a body is called a:",
+     "options": [
+      "Linear force",
+      "Angular force",
+      "Power",
+      "Impulse"
+     ],
+     "answer": "(a) Linear force"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX3B",
+     "question": "State Newton's second law of motion.",
+     "answer": "Newton's second law states that the rate of change of linear momentum of a body is directly proportional to the net external force acting on it and takes place in the direction of that force. In symbols, F ∝ dp/dt, or F = k dp/dt; with SI units k = 1, so F = dp/dt = d(mv)/dt. For a body of constant mass this becomes F = ma: the acceleration produced is directly proportional to the net force and inversely proportional to the mass, and it is always along the net force. The law is a vector equatio…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX3C",
+     "question": "Explain Newton's Second Law of Motion and how it relates force, mass, and acceleration. Provide an example to illustrate the concept.",
+     "answer": "Statement. Newton's second law states that the rate of change of linear momentum of a body is directly proportional to the net external force acting on it and takes place in the direction of the force: F ∝ dp/dt, or F = k dp/dt. In SI units k = 1, so F = dp/dt = d(mv)/dt. Relation with mass and acceleration. For constant mass, dp/dt = m dv/dt = ma, hence F = ma. This single vector equation contains three ideas. (i) Force and acceleration are directly proportional for a fixed mass, so doubling F…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX3D",
+     "question": "A car weighing 9800 N is moving with a speed of 40 Km/h. On the Application of breaks it comes to rest after traveling a distance of 50 meters. Calculate the average retarding force?",
+     "answer": "Given: W = 9800 N, u = 40 km/h = 40 × 1000/3600 = 11.11 m/s, v = 0, s = 50 m, g = 9.8 m/s² Formula: m = W/g; a = (v² − u²)/2s; F = ma Substitution: m = 9800/9.8 = 1000 kg a = (0 − 11.11²)/(2 × 50) = −123.46/100 Calculation: a = −1.235 m/s² F = 1000 × (−1.235) = −1234.6 N The negative sign shows that the force acts opposite to the motion, i.e. it is a retarding force. Result: Average retarding force = 1234.6 N ≈ 1.23 × 10³ N, which agrees with the printed answer 1234.57 N."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Rotational and Circular Motion",
+   "totalQuestions": 33,
+   "sections": [
+    {
+     "code": "EX4A",
+     "name": "Exercise 4 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX4B",
+     "name": "Exercise 4 (B) CRQs",
+     "count": 7
+    },
+    {
+     "code": "EX4C",
+     "name": "Exercise 4 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX4D",
+     "name": "Exercise 4 (D) Numericals",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX4A",
+     "question": "One radian is about",
+     "options": [
+      "25°",
+      "37°",
+      "45°",
+      "57°"
+     ],
+     "answer": "(d) 57°"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX4B",
+     "question": "For an isolated rotating body, what is the relation between angular velocity and radius?",
+     "answer": "For a body rotating about a fixed axis, the linear speed of a point at radius r is v = rω, so ω = v/r: for a given linear speed the angular velocity is inversely proportional to the radius, and points farther from the axis move faster. For an isolated (torque-free) body, angular momentum L = Iω is conserved, so ω = L/I and the angular velocity is inversely proportional to the moment of inertia. Since I = Σmr² grows as the mass is moved farther from the axis, increasing the radius of the mass di…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX4C",
+     "question": "State and explain the law of conservation of angular momentum. Give two examples to illustrate it.",
+     "answer": "Statement. If no net external torque acts on a system, its total angular momentum remains constant in magnitude and direction: L = Iω = constant, or I₁ω₁ = I₂ω₂. Since torque is the rate of change of angular momentum, τ = dL/dt, zero torque means dL/dt = 0. Explanation. For a particle, angular momentum is L = r × p, with magnitude L = mvr sinθ; for a rigid body about a fixed axis, L = Iω. The law follows from Newton's second law in rotational form, just as conservation of linear momentum follow…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX4D",
+     "question": "A car mechanic applies a force of 800 N to a wrench for the purpose of loosening a bolt. He applies the force which is perpendicular to the arm of the wrench. The distance from the bolt to the mechanic's hand is 0.40 m. Find out the magnitude of the torque applied?",
+     "answer": "Given: F = 800 N, r = 0.40 m, θ = 90° (force perpendicular to the wrench arm) Formula: τ = rF sinθ Substitution: τ = 0.40 × 800 × sin90° = 0.40 × 800 × 1 Calculation: τ = 320 N·m Result: The magnitude of the torque applied is 320 N·m, which agrees with the printed answer 320 N·m."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Work, Energy and Power",
+   "totalQuestions": 34,
+   "sections": [
+    {
+     "code": "EX5A",
+     "name": "Exercise 5 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX5B",
+     "name": "Exercise 5 (B) CRQs",
+     "count": 8
+    },
+    {
+     "code": "EX5C",
+     "name": "Exercise 5 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX5D",
+     "name": "Exercise 5 (D) Numericals",
+     "count": 11
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX5A",
+     "question": "Work done by centripetal force is always:",
+     "options": [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "None of these"
+     ],
+     "answer": "(c) Zero"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX5B",
+     "question": "How does work relate to the transfer of energy?",
+     "answer": "Work is the process by which energy is transferred from one body to another by a force acting through a displacement, W = F d cos θ. When positive work W is done on a body, its energy increases by exactly W; this is the work–energy theorem, W_net = ΔK. When the body does work on something else, its energy decreases by the same amount. Work is therefore energy in transit, not energy stored in a body, and its unit (joule) is the same as that of energy. For example, pushing a trolley transfers ene…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX5C",
+     "question": "How the work done in gravitational field is independent of path",
+     "answer": "Consider a body of mass m moved slowly from a point A at height h₁ to a point B at height h₂ (h₂ > h₁) above a reference level in the earth's field, where g is constant. Path 1 — vertical: the applied force must just balance the weight, F = mg upward, and the displacement is h₂ − h₁ upward, so W₁ = mg(h₂ − h₁). Path 2 — along a smooth incline of length L making an angle θ with the horizontal: the force needed along the plane is mg sin θ and h₂ − h₁ = L sin θ, so W₂ = (mg sin θ)L = mg(h₂ − h₁) =…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX5D",
+     "question": "A man pulls a trolley through a distance of 10 m by applying a force of 50 N which makes an angle of 60° with the horizontal. Calculate the work done by the man?",
+     "answer": "Given: F = 50 N; d = 10 m; θ = 60°. Formula: W = F d cos θ. Substitution: W = 50 × 10 × cos 60° = 500 × 0.5. Calculation: W = 250 J. Result: W = 250 J, which agrees with the printed answer (250 J)."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Fluid Statics",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "EX6A",
+     "name": "Exercise 6 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX6B",
+     "name": "Exercise 6 (B) CRQs",
+     "count": 8
+    },
+    {
+     "code": "EX6C",
+     "name": "Exercise 6 (C) ERQs",
+     "count": 4
+    },
+    {
+     "code": "EX6D",
+     "name": "Exercise 6 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX6A",
+     "question": "A completely submerged object always displaces its own ________",
+     "options": [
+      "weight of fluid",
+      "volume of a fluid",
+      "density of a fluid",
+      "Area of fluid"
+     ],
+     "answer": "(b) volume of a fluid"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX6B",
+     "question": "State Pascal's principle. Describe its two applications.",
+     "answer": "Pascal's principle states that when pressure is applied to any part of a fluid enclosed in a vessel, it is transmitted equally in all directions and acts undiminished on every part of the vessel. It holds because a liquid is practically incompressible, so a pressure change at one point is passed on at once throughout the liquid. Applications: (i) Hydraulic press or lift — a small force F₁ on a small piston of area A₁ creates a pressure p = F₁/A₁, which acts on a large piston of area A₂ and prod…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX6C",
+     "question": "Discuss buoyancy in liquids and gases.",
+     "answer": "Buoyancy is the upward force that a fluid exerts on a body placed in it. It arises because the pressure in a fluid increases with depth, p = p₀ + ρgh. Consider a cylinder of cross-sectional area A and height l, wholly submerged with its axis vertical. The downward force on its top face is p₁A and the upward force on its bottom face is p₂A, where p₂ − p₁ = ρg l. The net upward force is therefore F_b = (p₂ − p₁)A = ρg l A = ρV g, which is exactly the weight of the fluid displaced by the body — Ar…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX6D",
+     "question": "In a hydraulic press a force of 20 N is applied to a piston of area 0.20 m². The area of the other piston is 2.0 m². What is (a) the pressure transmitted through the fluid; (b) the force on the piston?",
+     "answer": "Given: F₁ = 20 N; A₁ = 0.20 m²; A₂ = 2.0 m². (a) Pressure transmitted: Formula: p = F₁/A₁. Substitution: p = 20/0.20. Calculation: p = 100 Pa. Result: p = 100 Pa. (b) Force on the large piston: Formula: F₂ = pA₂ (Pascal's principle). Substitution: F₂ = 100 × 2.0. Calculation: F₂ = 200 N. Result: F₂ = 200 N. The printed answer (200 N, 100 Pa) lists the two results in the reverse of the order asked, but the values agree."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Fluid Dynamics",
+   "totalQuestions": 35,
+   "sections": [
+    {
+     "code": "EX7A",
+     "name": "Exercise 7 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX7B",
+     "name": "Exercise 7 (B) CRQs",
+     "count": 10
+    },
+    {
+     "code": "EX7C",
+     "name": "Exercise 7 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX7D",
+     "name": "Exercise 7 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX7A",
+     "question": "For an incompressible fluid, the flow rate is",
+     "options": [
+      "equal for all surfaces.",
+      "constant throughout the pipe.",
+      "greater for the larger parts of the pipe.",
+      "none of the above"
+     ],
+     "answer": "(b) constant throughout the pipe."
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX7B",
+     "question": "What is difference between streamline and turbulent flow?",
+     "answer": "In streamline (laminar) flow every particle that passes a given point follows the same path and has the same velocity as the particles before it, so the motion is smooth, orderly and can be drawn as streamlines that never cross. In turbulent flow the velocity at a point changes irregularly with time, eddies and whirlpools appear and the streamlines break up and cross one another. Laminar flow occurs at low speed, high viscosity and low Reynolds number (Re below about 1000 in a pipe); turbulent …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX7C",
+     "question": "Derive equation of continuity. Also show its physical significance.",
+     "answer": "Consider a tube of varying cross-section through which a fluid flows steadily. Let A₁ and A₂ be the areas of two sections, v₁ and v₂ the speeds of the fluid there and ρ₁ and ρ₂ the densities. In a small time Δt the mass entering at section 1 is Δm₁ = ρ₁A₁v₁Δt and the mass leaving at section 2 is Δm₂ = ρ₂A₂v₂Δt. Since the flow is steady, no fluid accumulates between the sections, so conservation of mass requires Δm₁ = Δm₂, giving ρ₁A₁v₁ = ρ₂A₂v₂. This is the equation of continuity. For an incomp…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX7D",
+     "question": "Two spherical raindrops of equal size are falling through air at a velocity of 0.08 m/s. If the drops join together forming a large spherical drop, what will be the new terminal velocity?",
+     "answer": "Given: Two equal spherical drops, each at terminal velocity v = 0.08 m/s, merge into a single spherical drop. Formula: At terminal velocity v_t ∝ r² (Stokes' law), and the volume is conserved: (4/3)πR³ = 2 × (4/3)πr³, so R = 2^(1/3) r. Substitution: v′ = v (R/r)² = 0.08 × (2^(1/3))² = 0.08 × 2^(2/3). Calculation: 2^(2/3) = 1.587, so v′ = 0.08 × 1.587 = 0.127 m/s. Result: v′ ≈ 0.13 m/s, which agrees with the printed answer (0.13 m/s)."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Electric Fields",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "EX8A",
+     "name": "Exercise 8 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX8B",
+     "name": "Exercise 8 (B) CRQs",
+     "count": 7
+    },
+    {
+     "code": "EX8C",
+     "name": "Exercise 8 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX8D",
+     "name": "Exercise 8 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX8A",
+     "question": "A 2μC point charge is located a distance “d” away from 6μC point charge, what is the ratio of F₁₂/F₂₁?",
+     "options": [
+      "1/3",
+      "3",
+      "1",
+      "12"
+     ],
+     "answer": "(c) 1"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX8B",
+     "question": "Why do most objects tend to contain nearly equal numbers of positive and negative charges?",
+     "answer": "Because electric charge is conserved and is created only in equal and opposite pairs, and because the electric force is extremely strong. Every atom contains as many protons as electrons, so an object built from atoms is neutral unless it gains or loses electrons. If a body did acquire an excess of one kind of charge, the resulting repulsion would drive the extra charges to the surface and then into the surrounding air, or would attract charges of the opposite sign from the air, until the body …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX8C",
+     "question": "Define electric charge. Discuss the fundamental properties of electric charge, including the principles of conservation of charge and quantization of charge.",
+     "answer": "Electric charge is the intrinsic property of matter that causes it to experience and exert electric forces. There are two kinds, positive (protons) and negative (electrons); like charges repel, unlike charges attract, and charge is measured in coulombs (C). Fundamental properties: 1. Two kinds of charge: positive and negative, and the force between two charges depends on the product of their magnitudes and on the distance between them. 2. Quantization: charge exists only in integral multiples o…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX8D",
+     "question": "Calculate the value of two equal charges if they repel one another with a force of 0.1 N when situated 50 cm apart in a vacuum. (b) What would be the size of the charges if they were situated in an insulating liquid whose permittivity was ten times that of a vacuum?",
+     "answer": "Given: F = 0.1 N; r = 50 cm = 0.50 m; q₁ = q₂ = q; k = 9 × 10⁹ N·m²/C²; for part (b) εᵣ = 10. Formula: F = kq²/r², so q = √(Fr²/k); in a medium F = kq²/(εᵣr²), so q′ = q√εᵣ. Substitution: q = √(0.1 × 0.50²/9 × 10⁹) = √(0.025/9 × 10⁹); q′ = 1.67 × 10⁻⁶ × √10. Calculation: q = √(2.78 × 10⁻¹²) = 1.67 × 10⁻⁶ C; q′ = 1.67 × 10⁻⁶ × 3.162 = 5.27 × 10⁻⁶ C. Result: (a) q ≈ 1.7 × 10⁻⁶ C = 1.7 μC each. (b) q′ ≈ 5.3 × 10⁻⁶ C = 5.3 μC each. These agree with the printed answers (1.7 μC, 5.3 μC). In the liqui…"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Capacitors",
+   "totalQuestions": 25,
+   "sections": [
+    {
+     "code": "EX9A",
+     "name": "Exercise 9 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX9B",
+     "name": "Exercise 9 (B) CRQs",
+     "count": 5
+    },
+    {
+     "code": "EX9C",
+     "name": "Exercise 9 (C) ERQs",
+     "count": 3
+    },
+    {
+     "code": "EX9D",
+     "name": "Exercise 9 (D) Numericals",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX9A",
+     "question": "The capacitance of a capacitor is NOT influenced by:",
+     "options": [
+      "Plate thickness",
+      "Plate area",
+      "Plate separation",
+      "Nature of the dielectric"
+     ],
+     "answer": "(a) Plate thickness"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX9B",
+     "question": "State the factors on which the capacitance of a parallel plate capacitor depends.",
+     "answer": "The capacitance of a parallel-plate capacitor is C = ε₀εᵣA/d, where A is the area of each plate, d is the separation between the plates and εᵣ is the relative permittivity (dielectric constant) of the medium between them. Hence C depends on: (i) the area of the plates — C ∝ A, so larger plates give greater capacitance; (ii) the separation between the plates — C ∝ 1/d, so bringing the plates closer increases C; (iii) the nature of the dielectric — C ∝ εᵣ, so inserting a dielectric of higher perm…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX9C",
+     "question": "Calculate combined capacitance of capacitors in series and in parallel.",
+     "answer": "Capacitors in series: Consider two capacitors C₁ and C₂ connected in series across a supply V. The same charge Q is deposited on the facing plates of the series combination, so the potential differences are V₁ = Q/C₁ and V₂ = Q/C₂. By Kirchhoff's loop rule, V = V₁ + V₂ = Q/C₁ + Q/C₂. If C_s is the single capacitance that would store the same charge Q at the same total voltage, V = Q/C_s. Therefore 1/C_s = 1/C₁ + 1/C₂, or C_s = C₁C₂/(C₁ + C₂). For n capacitors, 1/C_s = 1/C₁ + 1/C₂ + … + 1/Cₙ. Th…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX9D",
+     "question": "The capacitance of air-filled parallel-plate capacitor is 1.3 pF. If the separation of the plates is doubled and wax is inserted between them. The new capacitance is 2.6 pF. Find the dielectric constant of the wax.",
+     "answer": "Given: C_air = 1.3 pF, new separation d′ = 2d, new capacitance C′ = 2.6 pF, dielectric = wax. Formula: C_air = ε₀A/d and C′ = εᵣε₀A/d′ = εᵣε₀A/(2d) = εᵣC_air/2. Substitution: 2.6 pF = εᵣ × 1.3 pF / 2. Calculation: εᵣ = 2 × 2.6/1.3 = 4.0. Result: the dielectric constant of the wax is 4.0, which agrees exactly with the printed answer (Ans. 4.0)."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "D.C Circuits",
+   "totalQuestions": 30,
+   "sections": [
+    {
+     "code": "EX10A",
+     "name": "Exercise 10 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX10B",
+     "name": "Exercise 10 (B) CRQs",
+     "count": 8
+    },
+    {
+     "code": "EX10C",
+     "name": "Exercise 10 (C) ERQs",
+     "count": 5
+    },
+    {
+     "code": "EX10D",
+     "name": "Exercise 10 (D) Numericals",
+     "count": 7
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX10A",
+     "question": "Kirchhoff's laws are useful in determining:",
+     "options": [
+      "current flowing in a circuit",
+      "emf and voltage drops in a circuit",
+      "power in a circuit",
+      "only emf in a circuit"
+     ],
+     "answer": "(a) current flowing in a circuit"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX10B",
+     "question": "Why is the terminal voltage of a cell less than its emf?",
+     "answer": "The emf ε of a cell is the energy converted per unit charge by the source, i.e. the potential difference across its terminals when no current is drawn. Every real cell also has an internal resistance r. When the cell supplies a current I to an external circuit, that same current passes through r and produces a potential drop Ir inside the cell, which appears as heat. The terminal voltage is therefore V = ε − Ir, which is less than ε whenever I is not zero, and the deficit ε − V = Ir is called t…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX10C",
+     "question": "State the principle of working of a meter bridge. Explain how it is used to find an unknown resistance.",
+     "answer": "Principle: A metre bridge works on the principle of the Wheatstone bridge, which is balanced (zero current through the galvanometer) when the ratio of the resistances of two adjacent arms equals the ratio of the other two: P/Q = R/S. In the bridge a uniform resistance wire one metre long is stretched along a scale; the unknown resistance R is placed in the left gap and a standard resistance S in the right gap, with a cell and a galvanometer connected between the midpoints. Working: A jockey is …"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX10D",
+     "question": "The storage battery of a car has an emf of 12 V. If the internal resistance of the battery is 0.5Ω, what is the maximum current that can be drawn from the battery?",
+     "answer": "Given: emf ε = 12 V, internal resistance r = 0.5 Ω. Formula: I = ε/(R + r); the current is maximum when the external resistance R = 0 (short circuit), i.e. I_max = ε/r. Substitution: I_max = 12 V / 0.5 Ω. Calculation: I_max = 24 A. Result: the maximum (short-circuit) current is 24 A, which agrees with the printed answer (Ans: 24A). In practice such a current would damage the battery and is limited by the small resistance of the connecting cables."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Oscillations",
+   "totalQuestions": 32,
+   "sections": [
+    {
+     "code": "EX11A",
+     "name": "Exercise 11 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX11B",
+     "name": "Exercise 11 (B) CRQs",
+     "count": 5
+    },
+    {
+     "code": "EX11C",
+     "name": "Exercise 11 (C) ERQs",
+     "count": 7
+    },
+    {
+     "code": "EX11D",
+     "name": "Exercise 11 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX11A",
+     "question": "Two simple pendulums A and B with same lengths, and equal amplitude of vibrations, but the mass of A is twice the mass of B, their period are T_A and T_B and energies are E_A and E_B respectively. Choose the correct statement.",
+     "options": [
+      "T_A = T_B and E_A > E_B",
+      "T_A < T_B and E_A > E_B",
+      "T_A > T_B and E_A < E_B",
+      "T_A = T_B and E_A < E_B"
+     ],
+     "answer": "(a) T_A = T_B and E_A > E_B"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX11B",
+     "question": "Explain the concept of periodic motion to oscillatory motion. Discuss the terms period, frequency, and amplitude.",
+     "answer": "Periodic motion repeats itself exactly in equal intervals of time, such as the motion of a clock hand or a swinging pendulum. Oscillatory (vibratory) motion is a special periodic motion in which the body moves to and fro about a fixed mean (equilibrium) position, so its displacement alternately increases and decreases, as for a mass on a spring or a plucked guitar string. Every oscillatory motion is periodic, but not every periodic motion is oscillatory: uniform circular motion is periodic but …"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX11C",
+     "question": "Define simple harmonic motion (SHM). Discuss the key characteristics of a system undergoing SHM.",
+     "answer": "Simple harmonic motion (SHM) is the to-and-fro motion of a body about a fixed mean position in which its acceleration is directly proportional to its displacement from that position and is always directed towards it: a = −ω²x, or equivalently F = −kx. The minus sign expresses the restoring nature of the force. For motion starting at the mean position, the displacement is x = A sin(ωt + φ), where A is the amplitude, ω = 2π/T the angular frequency and (ωt + φ) the phase. Key characteristics: (i) …"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX11D",
+     "question": "The period of oscillation of an object in an ideal spring and mass system is 0.50 s and the amplitude is 5.0 cm. what is the speed at the equilibrium point? and the acceleration at the point of maximum extension of the spring.",
+     "answer": "Given: T = 0.50 s, A = 5.0 cm = 0.050 m. Formula: ω = 2π/T; at the equilibrium point the speed is maximum, v_max = ωA; at the point of maximum extension the acceleration is maximum, a_max = ω²A. Substitution: ω = 2π/0.50 = 12.57 rad s⁻¹. Speed at equilibrium: v_max = 12.57 × 0.050 = 0.628 m s⁻¹ = 62.8 cm s⁻¹. Acceleration at maximum extension: a_max = (12.57)² × 0.050 = 157.9 × 0.050 = 7.90 m s⁻². Result: v = 62.8 cm s⁻¹ (0.628 m s⁻¹) and a = 7.9 m s⁻², agreeing with the printed answers (62.8 c…"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Acoustics",
+   "totalQuestions": 31,
+   "sections": [
+    {
+     "code": "EX12A",
+     "name": "Exercise 12 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX12B",
+     "name": "Exercise 12 (B) CRQs",
+     "count": 5
+    },
+    {
+     "code": "EX12C",
+     "name": "Exercise 12 (C) ERQs",
+     "count": 6
+    },
+    {
+     "code": "EX12D",
+     "name": "Exercise 12 (D) Numericals",
+     "count": 10
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX12A",
+     "question": "The speed v of a wave represented by y = A sin(ωt − kx) is:",
+     "options": [
+      "k/ω",
+      "ω/k",
+      "ωk",
+      "1/ωk"
+     ],
+     "answer": "(b) ω/k"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX12B",
+     "question": "Why sound can not travel through vacuum.",
+     "answer": "Sound is a mechanical, longitudinal wave, so it must have a material medium through which to travel. A sound wave propagates by the to-and-fro vibration of molecules, which push against their neighbours and pass the disturbance on as a series of compressions and rarefactions. In a vacuum there are practically no molecules, so there is nothing to compress or rarefy and no way for the vibrational energy to be handed on. Hence no sound can travel through a vacuum. In the bell-jar experiment a ring…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX12C",
+     "question": "Define a sound wave and explain its nature as a longitudinal wave. Discuss the key properties of sound waves, such as frequency, wavelength, amplitude, and speed of propagation",
+     "answer": "A sound wave is a mechanical, longitudinal wave that travels through a material medium as a series of alternate compressions (regions of high pressure and density) and rarefactions (regions of low pressure and density), produced by a vibrating source. As the source vibrates it pushes and pulls the adjacent layer of the medium; each layer passes the disturbance to the next, so the particles oscillate to and fro about their mean positions along the direction of propagation while the wave and its …"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX12D",
+     "question": "The equation of a wave is y(x, t) = 3.5 sin {(π/3.0)x − 66t} cm where t is in seconds and x and y both are in cm. Find (a) the amplitude and (b) the wavelength of this wave.",
+     "answer": "Given: y(x, t) = 3.5 sin{(π/3.0)x − 66t}, with x and y in cm and t in s. Comparing with the standard form y = A sin(kx − ωt): A = 3.5 cm, k = π/3.0 cm⁻¹ and ω = 66 rad s⁻¹. (a) Amplitude: A = 3.5 cm. (b) Wavelength: k = 2π/λ, so λ = 2π/k = 2π/(π/3.0) = 6.0 cm. Check: f = ω/2π = 66/6.283 = 10.5 Hz and v = fλ = 10.5 × 6.0 = 63 cm s⁻¹, consistent with v = ω/k = 66/(π/3.0) = 63 cm s⁻¹. Result: (a) 3.5 cm and (b) 6.0 cm, agreeing with the printed answers [(a) 3.5 cm (b) 6.0 cm]."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Physical Optics",
+   "totalQuestions": 35,
+   "sections": [
+    {
+     "code": "EX13A",
+     "name": "Exercise 13 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX13B",
+     "name": "Exercise 13 (B) CRQs",
+     "count": 7
+    },
+    {
+     "code": "EX13C",
+     "name": "Exercise 13 (C) ERQs",
+     "count": 4
+    },
+    {
+     "code": "EX13D",
+     "name": "Exercise 13 (D) Numericals",
+     "count": 14
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX13A",
+     "question": "If the wavelength of an electromagnetic wave is about the diameter of a cricket ball, what type of radiation is it.",
+     "options": [
+      "X-ray",
+      "Ultraviolet",
+      "Radio waves",
+      "Visible light"
+     ],
+     "answer": "(c) Radio waves"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX13B",
+     "question": "In every day experience, visible light seem to travel in straight lines while radio waves do not, Explain.",
+     "answer": "Diffraction becomes appreciable only when the size of the obstacle or opening is comparable with the wavelength, since the angular spread is roughly θ ≈ λ/a. Visible light has λ ≈ 5 × 10⁻⁷ m, which is millions of times smaller than doors, windows, buildings and hills, so λ/a is practically zero and the bending at edges is unnoticeable; light therefore appears to travel in straight lines and casts sharp shadows. Broadcast radio waves have wavelengths from about a millimetre to hundreds of metres…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX13C",
+     "question": "Explain the concept of interference in physical optics. Discuss constructive and destructive interference.",
+     "answer": "Interference is the redistribution of light energy produced when two or more coherent waves superpose. According to the principle of superposition, the resultant displacement at any point is the vector sum of the displacements of the individual waves, and the intensity there is proportional to the square of the resultant amplitude. Consider two waves of the same frequency and wavelength, with a constant phase difference δ and amplitudes a₁ and a₂. The resultant amplitude satisfies A² = a₁² + a₂…"
+    },
+    {
+     "type": "numerical",
+     "sectionCode": "EX13D",
+     "question": "A monochromatic light of wavelength 6900A° is used to illuminate two parallel slits. On a screen that is 3.30 m away from the slits, interference fringes are observed. The distance between adjacent bright fringes in the centre of the pattern is 1.80 cm. what is the distance between the slits.",
+     "answer": "Given: λ = 6900 Å = 6900 × 10⁻¹⁰ m = 6.90 × 10⁻⁷ m; L = 3.30 m; fringe width Δy = 1.80 cm = 1.80 × 10⁻² m. Formula: Δy = λL/d, so d = λL/Δy. Substitution: d = (6.90 × 10⁻⁷ × 3.30)/(1.80 × 10⁻²). Calculation: λL = 2.277 × 10⁻⁶ m²; d = 2.277 × 10⁻⁶/1.80 × 10⁻² = 1.265 × 10⁻⁴ m. Result: d = 1.265 × 10⁻⁴ m ≈ 0.127 mm, in agreement with the printed answer (1.265 × 10⁻⁴ m)."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Communication",
+   "totalQuestions": 24,
+   "sections": [
+    {
+     "code": "EX14A",
+     "name": "Exercise 14 (A) MCQs",
+     "count": 10
+    },
+    {
+     "code": "EX14B",
+     "name": "Exercise 14 (B) CRQs",
+     "count": 8
+    },
+    {
+     "code": "EX14C",
+     "name": "Exercise 14 (C) ERQs",
+     "count": 6
+    }
+   ],
+   "samples": [
+    {
+     "type": "mcq",
+     "sectionCode": "EX14A",
+     "question": "In Radio and Television broadcast, the information signal is in the form of:",
+     "options": [
+      "analog signal",
+      "digital signal",
+      "Both analog & digital signals",
+      "neither analog nor digital signal"
+     ],
+     "answer": "(a) analog signal"
+    },
+    {
+     "type": "sq",
+     "sectionCode": "EX14B",
+     "question": "A male voice after modulation-transmission sounds like that of a female to the receiver. Give reason.",
+     "answer": "In modulation the audio signal of frequency f_m is superimposed on a carrier of frequency f_c, so the transmitted wave contains the carrier and the two sidebands f_c + f_m and f_c − f_m. The receiver must recover exactly f_m. If the receiver is detuned, or if the local oscillator or carrier frequency differs from that used at the transmitter, the difference frequency produced in the detector becomes f_m ± Δf instead of f_m, so every audio frequency is shifted by the same amount. A male voice ha…"
+    },
+    {
+     "type": "erq",
+     "sectionCode": "EX14C",
+     "question": "What is modulation? Why it is needed for the transmission of signals?",
+     "answer": "Modulation is the process of superimposing an information signal, called the modulating signal (audio, video or data), on a high-frequency wave called the carrier, so that some characteristic of the carrier, its amplitude, frequency or phase, varies in accordance with the information. Need for modulation: 1. Efficient radiation. An antenna radiates efficiently only when its length is comparable with a quarter of the wavelength (l = λ/4). Audio frequencies of 20 Hz to 20 kHz have wavelengths of …"
+    }
+   ]
+  }
+ ],
+ "note": "Samples are excerpts only. Read the full subject JSON when you need more context. Questions must be new: do not copy or lightly reword any existing printed question."
+}

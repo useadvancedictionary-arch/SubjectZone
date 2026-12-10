@@ -1,0 +1,174 @@
+{
+  "subjectId": "english_xi",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "In his address to the first Constituent Assembly, which principle did the Quaid-e-Azam place at the centre of the new state?",
+      "options": [
+        "That Pakistan should be governed by the rule of law, with equal rights for every citizen",
+        "That only members of one community should be allowed to hold public office",
+        "That the army should supervise the drafting of the constitution",
+        "That provincial governors should be appointed for life"
+      ],
+      "correctAnswer": "(a) That Pakistan should be governed by the rule of law, with equal rights for every citizen",
+      "answer": "The Quaid described the state as one in which every citizen would be equal in the eyes of the law, whatever their community, colour, caste or creed.",
+      "explanation": "The reading presents Jinnah as a constitutionalist. His 11 August 1947 address stresses the rule of law, democracy and equality, not privilege for one group."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "How does the unit 'Managing Change' treat happiness?",
+      "options": [
+        "As something that arrives suddenly through one large event",
+        "As something that grows from small, repeatable habits and purposeful effort",
+        "As something that depends entirely on the amount of money a person earns",
+        "As something that cannot be influenced by a person's own choices"
+      ],
+      "correctAnswer": "(b) As something that grows from small, repeatable habits and purposeful effort",
+      "answer": "Happiness is presented as the result of steady, everyday choices rather than a single dramatic event.",
+      "explanation": "The reading argues that finishing work, keeping commitments and managing change patiently build satisfaction; money removes some worries but does not by itself create happiness."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A queue at a bank counter has broken down. Which action best demonstrates civic sense?",
+      "options": [
+        "Pushing ahead because the queue is already disordered",
+        "Waiting in turn and politely asking others to re-form the line",
+        "Arguing loudly with the cashier about the delay",
+        "Leaving litter at the counter to show displeasure"
+      ],
+      "correctAnswer": "(b) Waiting in turn and politely asking others to re-form the line",
+      "answer": "Civic sense means accepting the rules that make shared spaces work, even when others are not doing so.",
+      "explanation": "The unit treats public courtesy as a duty: a civic-minded person protects order and the rights of others instead of adding to the disorder."
+    },
+    {
+      "chapterNumber": 7,
+      "type": "mcq",
+      "question": "Which statement best defines an illiterate person as the unit describes one?",
+      "options": [
+        "A person who has never attended a school",
+        "A person who cannot read or write well enough to use those skills in daily life",
+        "A person who speaks only one language",
+        "A person who has not studied beyond primary school"
+      ],
+      "correctAnswer": "(b) A person who cannot read or write well enough to use those skills in daily life",
+      "answer": "The unit defines illiteracy by what a person can actually do — read a signboard, a medicine packet or a bank form — not merely by years of schooling.",
+      "explanation": "Formal attendance is not the test; functional literacy is. This distinction is central to the unit's argument for education."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "mcq",
+      "question": "According to the unit 'Choosing Career', what is the soundest first step in choosing a career?",
+      "options": [
+        "Choosing the job that pays the most, regardless of aptitude",
+        "Following a friend's choice without examining it",
+        "Matching your interests and abilities to the demands of the work",
+        "Waiting until a relative finds a job for you"
+      ],
+      "correctAnswer": "(c) Matching your interests and abilities to the demands of the work",
+      "answer": "A suitable career is one whose daily work fits a person's interests, abilities and preparation.",
+      "explanation": "The unit asks students to examine the range of occupations and their own strengths, rather than measuring every job by salary alone."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "mcq",
+      "question": "What is rhyme in poetry?",
+      "options": [
+        "The number of stressed syllables in a line",
+        "The repetition of the same sound at the ends of lines",
+        "The repetition of a word at the start of successive lines",
+        "A comparison introduced by 'like' or 'as'"
+      ],
+      "correctAnswer": "(b) The repetition of the same sound at the ends of lines",
+      "answer": "Rhyme is the matching of end sounds in two or more lines.",
+      "explanation": "The poetry section separates rhyme from meter (measured syllables and stresses), alliteration (initial sounds) and simile (comparison)."
+    },
+    {
+      "chapterNumber": 11,
+      "type": "mcq",
+      "question": "In 'Good Timber', why does the poet call the oldest trees of the forest 'patriarchs'?",
+      "options": [
+        "Because they are the oldest and most respected trees, like the elders of a family",
+        "Because they rule the forest as a king rules his subjects",
+        "Because they are the only trees that bear fruit for others",
+        "Because they grow more quickly than the trees on the plain"
+      ],
+      "correctAnswer": "(a) Because they are the oldest and most respected trees, like the elders of a family",
+      "answer": "A patriarch is the oldest and most respected head of a family or tribe. The poet applies the word to the tallest, oldest trees, which have survived many storms and 'hold counsel with the stars', and by implication to the experienced men who have grown strong through hardship.",
+      "explanation": "The word is a metaphor drawn from family life, not a title of royal power; the poem contrasts these tested trees with the sheltered 'scrubby thing'."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "mcq",
+      "question": "When a yes/no question is reported in indirect speech, which combination of changes does the unit require?",
+      "options": [
+        "Add 'if' or 'whether' and use statement word order",
+        "Add 'that' and keep the auxiliary before the subject",
+        "Add 'to' before the verb, as in a reported command",
+        "Keep the question mark and the original tense"
+      ],
+      "correctAnswer": "(a) Add 'if' or 'whether' and use statement word order",
+      "answer": "A yes/no question is introduced by if or whether, the auxiliary is dropped and the words are put in statement order, and the tense shifts back as in other reported speech. The question mark is removed because the reporting sentence is now a statement.",
+      "explanation": "The unit's narration rules separate yes/no questions (if or whether) from wh-questions (question word plus statement order) and from commands (to + infinitive)."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "Why does the writer fear that the lake of his childhood may no longer be the place he remembers?",
+      "answer": "He fears that development and pollution have spoilt it. The unit sets an unspoiled mountain lake against a polluted city waterway, and the writer returns anxious that the clear water, forest and quiet of his childhood have been damaged by human carelessness.",
+      "explanation": "The pair of photographs and the writer's return establish the theme: nature survives only when people choose to preserve it."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "How did Gutenberg's printing press change the way knowledge reached ordinary people?",
+      "answer": "Movable type made books faster and cheaper to reproduce, so knowledge no longer depended on a few hand-copied manuscripts. Ideas could circulate widely, which the unit presents as an early stage of the same process that digital technology carries forward today.",
+      "explanation": "The passage traces a line from the printing press through later inventions to smartphones and the internet."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "Why is respect for oneself treated as the foundation for respecting others?",
+      "answer": "A person who values their own worth does not need to belittle others to feel important. Self-respect gives a stable sense of dignity, and from that comes the willingness to recognise the same dignity in other people.",
+      "explanation": "The unit links the two: respect is not a favour granted to a few, but a recognition of worth that begins with how a person regards themselves."
+    },
+    {
+      "chapterNumber": 8,
+      "type": "sq",
+      "question": "Why is Singapore called the 'City of Lions'?",
+      "answer": "The name comes from the Malay words singa (lion) and pura (city). The unit notes that marble lion statues around the city keep the name visible to visitors.",
+      "explanation": "Singapore is the 'City of Lions' described in the reading, and the name is explained through both its Malay roots and its public sculpture."
+    },
+    {
+      "chapterNumber": 10,
+      "type": "sq",
+      "question": "What does the quotation 'Patience accomplishes its object, while hurry speeds to its ruin' teach about work?",
+      "answer": "It teaches that worthwhile work needs steady, purposeful effort. Patience is not idleness; it is the discipline of continuing until the task is done, whereas haste produces mistakes and undoes what has already been achieved.",
+      "explanation": "The unit uses Saadi's quotation to argue that positive work ethics depend on patience as much as on skill."
+    },
+    {
+      "chapterNumber": 12,
+      "type": "sq",
+      "question": "What aspects of human behaviour does 'A Visit to a Small Planet' satirise?",
+      "answer": "It satirises human self-importance, the fear of anything unfamiliar, and the readiness to turn a strange visitor into a threat. Kreton's innocent remarks expose the Speldings' pretensions and the militarism of the world he has chosen to visit.",
+      "explanation": "The comedy works through contrast: the alien behaves like a curious guest while the humans behave as though the universe revolves around them."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "What does the unit's model précis of the passage on trees show about the length and content of a good précis?",
+      "answer": "The model reduces a passage of 141 words to about 51 words, close to the unit's rule that a précis should be about one-third of the original. It keeps only the central idea, that trees and good people live for others, and drops the rhetorical questions and the repeated examples of sandalwood and sugarcane. It rewrites that idea in fresh words, adds no opinion of its own, and supplies a short title.",
+      "explanation": "A précis is a compressed restatement in the writer's own words, not a set of copied sentences or a personal response; the one-third length guide and the title are part of the unit's method."
+    },
+    {
+      "chapterNumber": 9,
+      "type": "sq",
+      "question": "Why is the present way of fishing in the River Indus described as unsustainable, and what measures does the unit propose to correct it?",
+      "answer": "Too many fish, including the biggest ones, are being caught by fishermen and poachers, and environmentalists say that 90 per cent of the biggest fish have already gone from the River Indus. If the big fish are removed, there will be no baby fish in the future, so the catch cannot continue at the present rate. The unit proposes a closed season of two or three months for breeding, wider mesh nets that let young fish escape, more guards and speedboats against poachers, a share of fishery income for local communities, and a refusal by buyers and restaurants to purchase undersized fish.",
+      "explanation": "The item tests cause and effect in the reading: removing mature fish destroys future breeding, and each suggested remedy addresses one link in that chain."
+    }
+  ]
+}

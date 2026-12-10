@@ -1,0 +1,174 @@
+{
+  "subjectId": "english_x",
+  "title": "Practice Questions — Original",
+  "items": [
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "In the story of the disputed horse, the beggar in rags claimed the animal. A reader who did not know the word might think he was only asking to borrow it. Which meaning of 'claimed' fits the story?",
+      "options": [
+        "He officially said the horse belonged to him",
+        "He asked permission to ride the horse",
+        "He admitted that the horse belonged to the rich man",
+        "He offered to sell the horse to the Caliph"
+      ],
+      "correctAnswer": "(a) He officially said the horse belonged to him",
+      "answer": "'Claimed' here means that the beggar officially said the horse was his, which is why the case became a dispute over ownership. Borrowing or selling would not have created the quarrel that the Caliph had to settle, and admitting the truth would have ended it at once.",
+      "explanation": "Tests vocabulary in context; the dispute over ownership shows that 'claimed' means asserted a right, not asked a favour."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "mcq",
+      "question": "The Caliph settled the dispute over the horse without asking for a witness or a document. He made both men touch the animal and watched how it responded. What did this test rely on?",
+      "options": [
+        "The belief that a horse responds differently to the person who truly owns and handles it",
+        "The hope that one of the men would confess as soon as he saw the horse",
+        "The fear that the beggar would try to run away with the animal",
+        "The assumption that the richer man would speak more politely"
+      ],
+      "correctAnswer": "(a) The belief that a horse responds differently to the person who truly owns and handles it",
+      "answer": "The horse snorted and neighed with pleasure when the rich man touched it but winced when the beggar did, so the Caliph relied on the animal's natural response to its true master. That response, not a document or a confession, decided the case.",
+      "explanation": "Tests how a story detail supports the judgment; a common mistake is to think the Caliph decided from the men's appearance."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "mcq",
+      "question": "Which pairing of a person from the unit with the work that person did is correct?",
+      "options": [
+        "Hazrat Abu Bakr (RA) - fetched water for widows and neighbours",
+        "Hazrat Ali (RA) - earned his living by making caps",
+        "Hazrat Fatima (RA) - transcribed the Holy Quran",
+        "Emperor Aurangzeb - carried a sack of flour to a needy family"
+      ],
+      "correctAnswer": "(a) Hazrat Abu Bakr (RA) - fetched water for widows and neighbours",
+      "answer": "Hazrat Abu Bakr (RA) fetched water for widows and neighbours, which is the correct pairing. Hazrat Ali (RA) laboured in a Jew's garden and gave away his wages, Hazrat Fatima (RA) fetched water, ground corn and swept the house, and Emperor Aurangzeb transcribed the Holy Quran. Making caps belonged to Sultan Nasir-ud-din, and the sack of flour was carried by Hazrat Omar (RA).",
+      "explanation": "Tests careful recall of several examples at once; the distractors attach real deeds to the wrong people."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "A student writes about a class trip and wants natural word partnerships. Which sentence uses the correct collocation in all three places?",
+      "options": [
+        "We took a photo, had a party and caught a cold after the rain.",
+        "We made a photo, made a party and took a cold after the rain.",
+        "We took a photo, made a party and took a cold after the rain.",
+        "We made a photo, had a party and caught a cold after the rain."
+      ],
+      "correctAnswer": "(a) We took a photo, had a party and caught a cold after the rain.",
+      "answer": "The natural partnerships are 'take a photo', 'have a party' and 'catch a cold', so the first sentence is correct. The unit lists 'make a photo', 'make a party' and 'take a cold' as the wrong forms that learners often produce.",
+      "explanation": "Tests collocation, where the verb is fixed by the noun; the wrong verbs are common transfers from the learner's first language."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "mcq",
+      "question": "Which pair of articles correctly completes the sentence: 'He waited for ______ hour before he looked up at ______ moon.'?",
+      "options": [
+        "an / the",
+        "a / the",
+        "an / a",
+        "the / a"
+      ],
+      "correctAnswer": "(a) an / the",
+      "answer": "'An' is needed before 'hour' because the word begins with a vowel sound, and 'the' is needed before 'moon' because there is only one moon in the sky. The completed sentence is: He waited for an hour before he looked up at the moon.",
+      "explanation": "Tests the two article rules taught in the unit: 'an' before a vowel sound and 'the' for a unique thing."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "mcq",
+      "question": "Choose the correct passive form of the sentence: 'The company publishes the magazine every month.'",
+      "options": [
+        "The magazine is published by the company every month.",
+        "The magazine is publish by the company every month.",
+        "The magazine was published by the company every month.",
+        "The magazine published by the company every month."
+      ],
+      "correctAnswer": "(a) The magazine is published by the company every month.",
+      "answer": "In the present passive the object 'the magazine' becomes the subject and takes 'is' plus the past participle 'published'. The time phrase 'every month' keeps the tense present, so 'was published' would be wrong.",
+      "explanation": "Tests the is/are + past participle pattern; the common errors are the bare verb 'publish' and a past tense that changes the meaning."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "mcq",
+      "question": "A hospital notice reads: 'Visitors ______ report to the reception desk before entering the wards.' The rule is compulsory and gives no choice. Which modal verb completes the notice correctly?",
+      "options": [
+        "must",
+        "should",
+        "could",
+        "might"
+      ],
+      "correctAnswer": "(a) must",
+      "answer": "'Must' expresses strong obligation, which matches a compulsory rule with no choice. 'Should' would only offer advice, while 'could' and 'might' express possibility, so none of them carries the force of the notice.",
+      "explanation": "Tests the difference between obligation and advice taught with should and must; 'should' is the common wrong choice."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "mcq",
+      "question": "Choose the correct indirect form of the sentence: Sara said, 'I am ready for the test.'",
+      "options": [
+        "Sara said that she was ready for the test.",
+        "Sara said that she is ready for the test.",
+        "Sara said that I was ready for the test.",
+        "Sara said that she had ready for the test."
+      ],
+      "correctAnswer": "(a) Sara said that she was ready for the test.",
+      "answer": "In indirect speech the quotation marks are dropped, the pronoun 'I' changes to 'she' because Sara is the speaker, and the present 'am' shifts to the past 'was'. Only the first option makes all three changes correctly.",
+      "explanation": "Tests pronoun and tense shift in reported speech; keeping 'is' or 'I' is the usual mistake."
+    },
+    {
+      "chapterNumber": 1,
+      "type": "sq",
+      "question": "The Caliph is said to disguise himself and mingle with ordinary people, and he is described as concerned about their welfare. Explain how these habits explain the kind of justice he gives in the dispute over the horse.",
+      "answer": "Because the Caliph moved among ordinary people without being recognised, he could see their quarrels at first hand instead of waiting for reports from officials. His concern for their welfare made him look for the truth in a way that protected both men rather than simply punishing one. This is why he tested the horse's response and then showed mercy, asking the false claimant to beg forgiveness and letting the rich man forgive him. His justice is therefore practical and compassionate rather than merely legal.",
+      "explanation": "Links the description of the ruler to his judgment; students often treat the disguise as mere adventure and miss its purpose."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "The unit mentions Caliph Omar bin Abdul Aziz, who refused to hire a servant, and Sultan Nasir-ud-din, who earned his living by making caps. What objection about rank and dignity does the pairing of these two examples answer?",
+      "answer": "The objection is that doing your own work, especially humble work, lowers a person's dignity, and that people of high rank should be served by others. A caliph who refuses to hire a servant shows that rank does not make personal work shameful. A sultan who earns his living by making caps shows that even handwork is an honourable way to live. Together the two examples prove that dignity belongs to work itself, not to the social position of the worker, which is exactly the unit's claim that no work is beneath anyone.",
+      "explanation": "Tests inference from paired examples rather than recall of one name; students may list the men without stating what the pair proves."
+    },
+    {
+      "chapterNumber": 2,
+      "type": "sq",
+      "question": "A weather bulletin reads: 'Look! It ______ hard outside.' Complete the sentence with the correct present continuous form of 'rain', and explain why the simple present would be wrong here.",
+      "answer": "The correct completion is 'is raining': Look! It is raining hard outside. The present continuous is used because the rain is happening at the moment of speaking, and 'Look!' signals something the reader can observe now. The simple present 'it rains' would describe a regular or repeated event, such as a climate pattern, not an action in progress. It would also make the exclamation 'Look!' pointless, since a habit is not something one points to at a particular moment.",
+      "explanation": "Tests tense choice as well as form; a common mistake is to use the simple present for an action visible at the moment of speaking."
+    },
+    {
+      "chapterNumber": 3,
+      "type": "sq",
+      "question": "The spider in the cave succeeded on its seventh attempt, and Bruce later won his seventh battle. Explain what the story gains by making both numbers the same, and why the moral would be weaker if the spider had succeeded at once.",
+      "answer": "The matching numbers tie the spider's struggle to Bruce's own record of six defeats, so the insect becomes a mirror of the king and its seventh success predicts his. The story gains a clear pattern: repeated failure is followed by victory only when effort continues. If the spider had succeeded on its first attempt, there would have been no test of perseverance, and Bruce's six defeats would carry no lesson. The moral 'try and try again' depends on the repeated failure that comes before the seventh success.",
+      "explanation": "Tests how narrative detail supports the moral; a common mistake is to retell the spider story without explaining its effect."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "A student says that social media has made her distrustful because she keeps seeing stories that later prove untrue. Explain which of the unit's suggestions for responsible use answers her complaint, and why the other suggestions do not deal with it directly.",
+      "answer": "The suggestion that fits her complaint is to verify information before sharing it, because false stories spread when users forward them without checking. If she and other users confirm a report before passing it on, untrue stories lose the audience that makes them harmful. Limiting screen time, commenting kindly and protecting personal details are useful habits, but none of them tests whether a story is true. They reduce different harms, such as wasted time, rudeness and data theft, rather than the spread of false information.",
+      "explanation": "Tests the ability to match a specific solution to a specific harm instead of listing all the unit's advice."
+    },
+    {
+      "chapterNumber": 4,
+      "type": "sq",
+      "question": "The unit's critical-thinking exercise names too many cars and poor roads as causes of traffic congestion, and public transport, carpooling and better roads as possible solutions. Explain how two of these solutions attack the causes rather than only the symptoms, and why the exercise asks you to evaluate each solution before choosing one.",
+      "answer": "Public transport and carpooling reduce the number of private vehicles on the road, so they attack the cause of overcrowding rather than clearing a single jam. Better roads increase the space and smoothness available to traffic, which attacks the cause of poor roads. The exercise asks for evaluation because solutions differ in cost, speed and suitability, so a critical thinker must judge which one is best before recommending it. This is why the unit treats listing, evaluating and choosing as separate steps.",
+      "explanation": "Tests cause-and-solution reasoning and the purpose of evaluation; students often confuse a solution with a description of the problem."
+    },
+    {
+      "chapterNumber": 5,
+      "type": "sq",
+      "question": "In the letter to the editor about cleanliness, the writer describes streets full of garbage and blocked drains before proposing dustbins, regular collection, fines and awareness campaigns. Explain why this order is effective for a letter addressed to a newspaper.",
+      "answer": "The description of garbage and blocked drains presents a problem that readers can see in their own streets, together with its consequences of disease and bad smell. Only after that does the writer list remedies, so each suggestion appears as a direct answer to a concrete complaint rather than a general wish. This order also gives the editor a reason to publish the letter, because it moves from a public nuisance to feasible action. Ending with practical measures leaves the authorities with a clear demand instead of a mere complaint.",
+      "explanation": "Tests understanding of writing purpose and paragraph order; a common mistake is to list suggestions without first establishing the problem."
+    },
+    {
+      "chapterNumber": 6,
+      "type": "sq",
+      "question": "A student's SWOC analysis lists 'weak in English' and 'shy' as weaknesses, and 'scholarships' and 'online courses' as opportunities. Explain how the opportunities column can be used against the weaknesses, and why the unit keeps these two columns separate.",
+      "answer": "The opportunities column names openings outside the student that can be used to reduce the weaknesses: an online course is a chance to work on English, and a scholarship is a chance to continue study that weak results might otherwise cut short. Keeping the columns separate forces the student to distinguish what is personal and present from what the surroundings offer. Weaknesses describe the current self, opportunities describe openings for change, and challenges describe the obstacles that may block that change. Read together in a plan, the four columns turn self-assessment into action, which is the purpose the unit gives to SWOC.",
+      "explanation": "Tests application of a study skill to a concrete profile; students often copy labels without showing how the parts connect."
+    }
+  ]
+}
